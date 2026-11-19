@@ -1,0 +1,2197 @@
+{
+  "file": "etc/core.dat",
+  "slot": 11,
+  "magic": "0xf018ab3c",
+  "entries": [
+    {
+      "id": 0,
+      "phys_rank": 0,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 1,
+      "phys_rank": 1,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}It's an old fashion lock that's\nrather simple in mechanism.",
+      "trad_fan": "{SE:1,0}Está trancada.{BTN}{PAGE}Fechadura antiga, com\nmecanismo simples.                                            ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}É uma fechadura antiga, com\nmecanismo bem simples."
+    },
+    {
+      "id": 2,
+      "phys_rank": 2,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}If I had a {GRN}lock pick {/C}I could \nprobably open it.",
+      "trad_fan": "{SE:1,0}Está trancada.{BTN}{PAGE}Fechadura antiga, com\nmecanismo simples.                                     ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}Com uma {GRN}Gazua{/C}, eu\nprovavelmente a abriria."
+    },
+    {
+      "id": 3,
+      "phys_rank": 3,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}{GRN}An emblem of a sword\n{/C}is carved into the lock.",
+      "trad_fan": "{SE:1,0}Está trancada.{BTN}{PAGE}O emblema de uma espada está\ngravado na fechadura.    ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}{GRN}O emblema de uma espada\n{/C}está gravado na fechadura."
+    },
+    {
+      "id": 4,
+      "phys_rank": 4,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,26}It's locked.{BTN}{PAGE}{GRN}An emblem of a sword\n{/C}is carved into the lock.",
+      "trad_fan": "{SE:1,0}Está trancada.{BTN}{PAGE}O emblema de uma espada está\ngravado na fechadura.    ",
+      "text_pt": "{SE:1,26}Está trancada.{BTN}{PAGE}{GRN}O emblema de uma espada\n{/C}está gravado na fechadura."
+    },
+    {
+      "id": 5,
+      "phys_rank": 5,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}{GRN}An emblem of a shield\n{/C}is carved into the lock.",
+      "trad_fan": "{SE:1,0}Está trancada.{BTN}{PAGE}O emblema de um escudo   \nestá gravado na fechadura.     ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}{GRN}O emblema de um escudo\n{/C}está gravado na fechadura."
+    },
+    {
+      "id": 6,
+      "phys_rank": 6,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,26}It's locked.{BTN}{PAGE}{GRN}An emblem of an armor\n{/C}is carved into the lock.",
+      "trad_fan": "{SE:1,0}Está trancada.{BTN}{PAGE}O emblema de um escudo   \nestá gravado na fechadura.    ",
+      "text_pt": "{SE:1,26}Está trancada.{BTN}{PAGE}{GRN}O emblema de uma armadura\n{/C}está gravado na fechadura."
+    },
+    {
+      "id": 7,
+      "phys_rank": 7,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}{GRN}An emblem of an armor\n{/C}is carved into the lock.",
+      "trad_fan": "{SE:1,0}Está trancada.{BTN}{PAGE}O emblema de um elmo está\ngravado na fechadura.         ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}{GRN}O emblema de uma armadura\n{/C}está gravado na fechadura."
+    },
+    {
+      "id": 8,
+      "phys_rank": 8,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}{GRN}An emblem of a helmet\n{/C}is carved into the lock.",
+      "trad_fan": "{SE:1,0}Está trancada.                                                         ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}{GRN}O emblema de um elmo\n{/C}está gravado na fechadura."
+    },
+    {
+      "id": 9,
+      "phys_rank": 9,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.\nThe doorplate reads “001”.",
+      "trad_fan": "{SE:1,0}Está trancada.                                                             ",
+      "text_pt": "{SE:1,25}Está trancada.\nA placa na porta diz “001”."
+    },
+    {
+      "id": 10,
+      "phys_rank": 10,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.\nThe doorplate reads “003”.",
+      "trad_fan": "{SE:1,0}Está trancada.                                                             ",
+      "text_pt": "{SE:1,25}Está trancada.\nA placa na porta diz “003”."
+    },
+    {
+      "id": 11,
+      "phys_rank": 11,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}A symbol resembling a power\narea is carved into the lock.",
+      "trad_fan": "{SE:1,0}Está trancada.                                                                                ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}Um símbolo de energia está\ngravado na fechadura."
+    },
+    {
+      "id": 12,
+      "phys_rank": 12,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}The Laboratory exit door is\nlocked.",
+      "trad_fan": "{SE:1,25}A saída do laboratório está\ntrancada. ",
+      "text_pt": "{SE:1,25}A porta de saída do\nlaboratório está trancada."
+    },
+    {
+      "id": 13,
+      "phys_rank": 13,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}The Closet door is locked.",
+      "trad_fan": "{SE:1,25}A porta do armário está\ntrancada. ",
+      "text_pt": "{SE:1,25}A porta do armário está\ntrancada."
+    },
+    {
+      "id": 14,
+      "phys_rank": 14,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}The Spencer family emblem is\ncarved into the doorknob.",
+      "trad_fan": "{SE:1,0}Está trancada.                                                                         ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}O emblema da família Spencer\nestá gravado na maçaneta."
+    },
+    {
+      "id": 15,
+      "phys_rank": 15,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}The words “Power Room” is\nwritten on the door.",
+      "trad_fan": "{SE:1,0}Está trancada.                                                                ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}Na porta está escrito\n“Sala de Energia”."
+    },
+    {
+      "id": 16,
+      "phys_rank": 16,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked.{BTN}{PAGE}The doorplate reads\n“GALLERY”.",
+      "trad_fan": "{SE:1,0}Está trancada.                                              ",
+      "text_pt": "{SE:1,25}Está trancada.{BTN}{PAGE}A placa na porta diz\n“GALERIA”."
+    },
+    {
+      "id": 17,
+      "phys_rank": 17,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}It's locked from the other\nside.",
+      "trad_fan": "{SE:1,0}A porta está trancada pelo\noutro lado.        ",
+      "text_pt": "{SE:1,25}Está trancada pelo outro\nlado."
+    },
+    {
+      "id": 18,
+      "phys_rank": 18,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's locked.",
+      "trad_fan": "Está trancada.    ",
+      "text_pt": "Está trancada."
+    },
+    {
+      "id": 19,
+      "phys_rank": 19,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{SE:1,25}The sign reads,{BTN}{PAGE}“WILL NOT OPEN UNLESS IN\n{X:70}FIRST CLASS EMERGENCY”",
+      "trad_fan": "{SE:1,25}A placa diz:{BTN}{PAGE}“ABRIR SOMENTE EM CASO DE\n{X:70}EMERGêNCIA ABSOLUTA”. ",
+      "text_pt": "{SE:1,25}A placa diz:{BTN}{PAGE}“NÃO ABRIR EXCETO EM\n{X:70}EMERGÊNCIA MÁXIMA”"
+    },
+    {
+      "id": 20,
+      "phys_rank": 20,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Lock Pick{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}gazua{/C}. {SE:1,29}                      ",
+      "text_pt": "Você usou a {GRN}Gazua{/C}.{SE:1,29}"
+    },
+    {
+      "id": 21,
+      "phys_rank": 21,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the  {GRN}Old Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave\nantiga{/C}. {SE:1,29}       ",
+      "text_pt": "Você usou a {GRN}Chave Antiga{/C}.{SE:1,29}"
+    },
+    {
+      "id": 22,
+      "phys_rank": 22,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Sword Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da mansão{/C}. {SE:1,29}",
+      "text_pt": "Você usou a\n{GRN}Chave da Espada{/C}.{SE:1,29}"
+    },
+    {
+      "id": 23,
+      "phys_rank": 23,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Shield Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave\nescudo{/C}. {SE:1,29}       ",
+      "text_pt": "Você usou a\n{GRN}Chave do Escudo{/C}.{SE:1,29}"
+    },
+    {
+      "id": 24,
+      "phys_rank": 24,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Armor Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave\narmadura{/C}. {SE:1,29}   ",
+      "text_pt": "Você usou a\n{GRN}Chave da Armadura{/C}.{SE:1,29}"
+    },
+    {
+      "id": 25,
+      "phys_rank": 25,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Helmet Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave\nelmo{/C}. {SE:1,29}       ",
+      "text_pt": "Você usou a {GRN}Chave do Elmo{/C}.{SE:1,29}"
+    },
+    {
+      "id": 26,
+      "phys_rank": 26,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the\n{GRN}Key for Room 001{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da\nsala 001{/C}. {SE:1,29}         ",
+      "text_pt": "Você usou a\n{GRN}Chave do Quarto 001{/C}.{SE:1,29}"
+    },
+    {
+      "id": 27,
+      "phys_rank": 27,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the\n{GRN}Key for Room 003{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da\nsala 003{/C}. {SE:1,29}         ",
+      "text_pt": "Você usou a\n{GRN}Chave do Quarto 003{/C}.{SE:1,29}"
+    },
+    {
+      "id": 28,
+      "phys_rank": 28,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the\n{GRN}Key for the Power Area{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da\nalta tensão{/C}. {SE:1,29}               ",
+      "text_pt": "Você usou a\n{GRN}Chave da Energia{/C}.{SE:1,29}"
+    },
+    {
+      "id": 29,
+      "phys_rank": 29,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Master Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a\n{GRN}chave mestra{/C}. {SE:1,29}        ",
+      "text_pt": "Você usou a {GRN}Chave-Mestra{/C}.{SE:1,29}"
+    },
+    {
+      "id": 30,
+      "phys_rank": 30,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Closet Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave do\narmário{/C}. {SE:1,29}     ",
+      "text_pt": "Você usou a\n{GRN}Chave do Armário{/C}.{SE:1,29}"
+    },
+    {
+      "id": 31,
+      "phys_rank": 31,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Emblem Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave\nemblema{/C}. {SE:1,29}     ",
+      "text_pt": "Você usou a\n{GRN}Chave do Emblema{/C}.{SE:1,29}"
+    },
+    {
+      "id": 32,
+      "phys_rank": 32,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the\n{GRN}Control Room Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da\nsala de controle{/C}. {SE:1,29}         ",
+      "text_pt": "Você usou a\n{GRN}Chave do Controle{/C}.{SE:1,29}"
+    },
+    {
+      "id": 33,
+      "phys_rank": 33,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Mansion Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da\nMansão{/C}. {SE:1,29}     ",
+      "text_pt": "Você usou a\n{GRN}Chave da Mansão{/C}.{SE:1,29}"
+    },
+    {
+      "id": 34,
+      "phys_rank": 34,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Residence Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da\nResidência{/C}. {SE:1,29}       ",
+      "text_pt": "Você usou a\n{GRN}Chave da Residência{/C}.{SE:1,29}"
+    },
+    {
+      "id": 35,
+      "phys_rank": 35,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Laboratory Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave do\nLaboratório{/C}. {SE:1,29}     ",
+      "text_pt": "Você usou a\n{GRN}Chave do Laboratório{/C}.{SE:1,29}"
+    },
+    {
+      "id": 36,
+      "phys_rank": 36,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Gallery Key{/C}.{SE:1,29}",
+      "trad_fan": "Você usou a {GRN}chave da\nGaleria{/C}. {SE:1,29}        ",
+      "text_pt": "Você usou a\n{GRN}Chave da Galeria{/C}.{SE:1,29}"
+    },
+    {
+      "id": 37,
+      "phys_rank": 37,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You unlocked it.{SE:1,29}",
+      "trad_fan": "Você destrancou a porta. {SE:1,29}  ",
+      "text_pt": "Você destrancou a porta.{SE:1,29}"
+    },
+    {
+      "id": 38,
+      "phys_rank": 38,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's no further use for\nthis key.{BTN}{PAGE}  Discard?\n{YESNO}",
+      "trad_fan": "Você não precisa mais\ndesta chave.{BTN}{PAGE}Jogar fora?\n{YESNO}  ",
+      "text_pt": "Esta chave não tem mais\nutilidade.{BTN}{PAGE}  Descartar?\n{YESNO}"
+    },
+    {
+      "id": 39,
+      "phys_rank": 39,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You might be able to unlock it\nusing an {GRN}Old Key{/C}.{BTN}{PAGE}Use the {GRN}Old Key{/C}?\n{YESNO}",
+      "trad_fan": "Talvez eu consiga abrir\ncom a {GRN}chave antiga{/C}.{BTN}{PAGE}Usar a {GRN}chave antiga{/C}?\n{YESNO}                      ",
+      "text_pt": "Talvez dê para destrancar\ncom uma {GRN}Chave Antiga{/C}.{BTN}{PAGE}Usar a {GRN}Chave Antiga{/C}?\n{YESNO}"
+    },
+    {
+      "id": 40,
+      "phys_rank": 40,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The lock is released.",
+      "trad_fan": "A fechadura foi aberta.       ",
+      "text_pt": "A tranca foi liberada."
+    },
+    {
+      "id": 41,
+      "phys_rank": 41,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are blue herbs growing\nhere.{BTN}{PAGE}Use them?\n{YESNO}",
+      "trad_fan": "Ervas azuis crescem aqui.\nUsar?{YESNO}                ",
+      "text_pt": "Há ervas azuis crescendo\naqui.{BTN}{PAGE}Usar?\n{YESNO}"
+    },
+    {
+      "id": 42,
+      "phys_rank": 42,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The desk drawer is locked.",
+      "trad_fan": "A gaveta está\ntrancada.              ",
+      "text_pt": "A gaveta da escrivaninha\nestá trancada."
+    },
+    {
+      "id": 43,
+      "phys_rank": 43,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Use the {GRN}Old Key{/C}? {YESNO}",
+      "trad_fan": "Usar a {GRN}chave antiga{/C}?\n{YESNO}      ",
+      "text_pt": "Usar a {GRN}Chave Antiga{/C}? {YESNO}"
+    },
+    {
+      "id": 44,
+      "phys_rank": 44,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Use the {GRN}Lock Pick{/C}? {YESNO}",
+      "trad_fan": "Usar a {GRN}gazua{/C}?\n{YESNO}                     ",
+      "text_pt": "Usar a {GRN}Gazua{/C}? {YESNO}"
+    },
+    {
+      "id": 45,
+      "phys_rank": 45,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You used the {GRN}Old Key{/C}.",
+      "trad_fan": "Você usou a {GRN}chave antiga{/C}.        ",
+      "text_pt": "Você usou a {GRN}Chave Antiga{/C}."
+    },
+    {
+      "id": 46,
+      "phys_rank": 46,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "I have to hurry!",
+      "trad_fan": "Preciso me apressar…  ",
+      "text_pt": "Preciso me apressar!"
+    },
+    {
+      "id": 47,
+      "phys_rank": 47,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "I have to help Chris.",
+      "trad_fan": "Ajudar Chris.        ",
+      "text_pt": "Preciso ajudar o Chris."
+    },
+    {
+      "id": 48,
+      "phys_rank": 48,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{X:300}{CHOICE}Yes {CHOICE}No{BTN}",
+      "trad_fan": "{X:300}{CHOICE}Sim {CHOICE}Não{BTN}",
+      "text_pt": "{X:300}{CHOICE}Sim {CHOICE}Não{BTN}"
+    },
+    {
+      "id": 49,
+      "phys_rank": 49,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "This is not the time!",
+      "trad_fan": "Agora não…               ",
+      "text_pt": "Não é hora para isso!"
+    },
+    {
+      "id": 50,
+      "phys_rank": 50,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}{OP1A:0}{PAGE}{OP17}",
+      "trad_fan": "{OP2:0}{OP1A:0}{PAGE}{OP17}",
+      "text_pt": "{OP2:0}{OP1A:0}{PAGE}{OP17}"
+    },
+    {
+      "id": 51,
+      "phys_rank": 51,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Slot A",
+      "trad_fan": "{OP2:0}Slot A ",
+      "text_pt": "{OP2:0}Slot A"
+    },
+    {
+      "id": 52,
+      "phys_rank": 52,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Slot B",
+      "trad_fan": "{OP2:0}Slot B ",
+      "text_pt": "{OP2:0}Slot B"
+    },
+    {
+      "id": 53,
+      "phys_rank": 53,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}SAVE COMPLETE",
+      "trad_fan": "{OP2:0}SALVO COM SUCESSO   ",
+      "text_pt": "{OP2:0}SALVO COM SUCESSO"
+    },
+    {
+      "id": 54,
+      "phys_rank": 54,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}LOAD COMPLETE",
+      "trad_fan": "{OP2:0}DADOS CARREGADOS   ",
+      "text_pt": "{OP2:0}CARREGAMENTO CONCLUÍDO"
+    },
+    {
+      "id": 55,
+      "phys_rank": 55,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}\nSAVE FAILED",
+      "trad_fan": "{OP2:0}FALHA AO SALVAR        ",
+      "text_pt": "{OP2:0}\nFALHA AO SALVAR"
+    },
+    {
+      "id": 56,
+      "phys_rank": 56,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}\nLOAD FAILED{BTN}",
+      "trad_fan": "{OP2:0}FALHA AO CARREGAR {BTN}  ",
+      "text_pt": "{OP2:0}\nFALHA AO CARREGAR{BTN}"
+    },
+    {
+      "id": 57,
+      "phys_rank": 57,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}FORMATTING COMPLETE",
+      "trad_fan": "{OP2:0}FORMATADO         ",
+      "text_pt": "{OP2:0}FORMATAÇÃO CONCLUÍDA"
+    },
+    {
+      "id": 58,
+      "phys_rank": 58,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Memory Card in the Slot\ncontains corrupted data and{BTN}{PAGE}needs to be formatted.{BTN}{PAGE}Do you want to format?{W:1}\n{YESNO}",
+      "trad_fan": "{OP2:0}O Memory Card contém dados\ncorrompidos e precisa ser{BTN}{PAGE}formatado.{BTN}{PAGE}Deseja formatar?{W:1}\n{YESNO}",
+      "text_pt": "{OP2:0}O Memory Card no Slot\ncontém dados corrompidos e{BTN}{PAGE}precisa ser formatado.{BTN}{PAGE}Deseja formatar?{W:1}\n{YESNO}"
+    },
+    {
+      "id": 59,
+      "phys_rank": 59,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Failed to format.{BTN}",
+      "trad_fan": "{OP2:0}Falha ao formatar.{BTN}  ",
+      "text_pt": "{OP2:0}Falha ao formatar.{BTN}"
+    },
+    {
+      "id": 60,
+      "phys_rank": 60,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 61,
+      "phys_rank": 61,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 62,
+      "phys_rank": 62,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Access has been cancelled.{BTN}",
+      "trad_fan": "{OP2:0}Acesso cancelado. {BTN}    ",
+      "text_pt": "{OP2:0}O acesso foi cancelado.{BTN}"
+    },
+    {
+      "id": 63,
+      "phys_rank": 63,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in the Slot\ncan't be used for this game.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card no Slot não\npode ser usada neste jogo.{BTN}{PAGE} {BTN}                  ",
+      "text_pt": "{OP2:0}O Memory Card no Slot não\npode ser usado neste jogo.{BTN}"
+    },
+    {
+      "id": 64,
+      "phys_rank": 64,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}\nThere is no Memory Card\ninserted.{BTN}{PAGE}In order to save this game,\n8 free blocks are required.{BTN}",
+      "trad_fan": "{OP2:0}Nenhuma Memory Card inserida.{BTN}{PAGE}Para salvar esta partida,\nvocê precisa de 8 blocos{BTN}{PAGE}livres.{BTN}           ",
+      "text_pt": "{OP2:0}\nNão há nenhum Memory Card\ninserido.{BTN}{PAGE}Para salvar este jogo, são\nnecessários 8 blocos livres.{BTN}"
+    },
+    {
+      "id": 65,
+      "phys_rank": 65,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Accessing. Don't touch the Mem-\nory Card or the POWER Button.",
+      "trad_fan": "{OP2:0}Gravando. Não tire o Memory\nCard, nem desligue o GC.",
+      "text_pt": "{OP2:0}Acessando. Não toque no\nMemory Card nem no botão POWER."
+    },
+    {
+      "id": 66,
+      "phys_rank": 66,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}\nThere is not enough free space\non the Memory Card.{BTN}{PAGE}In order to save this game,\n8 free blocks are required.{BTN}",
+      "trad_fan": "{OP2:0}Espaço insuficiente na\nMemory Card.{BTN}{PAGE}Para salvar esta partida,\nvocê precisa de 8 blocos\nlivres.{BTN}                 ",
+      "text_pt": "{OP2:0}\nNão há espaço livre suficiente\nno Memory Card.{BTN}{PAGE}Para salvar este jogo, são\nnecessários 8 blocos livres.{BTN}"
+    },
+    {
+      "id": 67,
+      "phys_rank": 67,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Since the number of files\nwill exceed the limit, no{BTN}{PAGE}additional files can be created.{BTN}",
+      "trad_fan": "{OP2:0}O limite de arquivos será\nexcedido. Não é possível\ncriar novos arquivos.\n {BTN}                     ",
+      "text_pt": "{OP2:0}Como o limite de arquivos\nserá excedido, não é possível{BTN}{PAGE}criar novos arquivos.{BTN}"
+    },
+    {
+      "id": 68,
+      "phys_rank": 68,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 69,
+      "phys_rank": 69,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}{CENTER}Memory Card",
+      "trad_fan": "{OP2:0}{CENTER}Memory Card   ",
+      "text_pt": "{OP2:0}{CENTER}Memory Card"
+    },
+    {
+      "id": 70,
+      "phys_rank": 70,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}NO DATA",
+      "trad_fan": "{OP2:0}SEM DADOS      ",
+      "text_pt": "{OP2:0}SEM DADOS"
+    },
+    {
+      "id": 71,
+      "phys_rank": 71,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}C{SE:0,20}h{SE:0,20}r{SE:0,20}i{SE:0,20}s{SE:0,20}{X:184}/{SE:0,20}{OP18:18}",
+      "trad_fan": "{OP18:0}C{SE:0,20}h{SE:0,20}r{SE:0,20}i{SE:0,20}s{SE:0,20}{X:184}/{SE:0,20}{OP18:18}",
+      "text_pt": "{OP18:0}C{SE:0,20}h{SE:0,20}r{SE:0,20}i{SE:0,20}s{SE:0,20}{X:184}/{SE:0,20}{OP18:18}"
+    },
+    {
+      "id": 72,
+      "phys_rank": 72,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}J{SE:0,20}i{SE:0,20}l{SE:0,20}l{SE:0,20}{X:184}/{SE:0,20}{OP18:18}",
+      "trad_fan": "{OP18:0}J{SE:0,20}i{SE:0,20}l{SE:0,20}l{SE:0,20}{X:184}/{SE:0,20}{OP18:18}",
+      "text_pt": "{OP18:0}J{SE:0,20}i{SE:0,20}l{SE:0,20}l{SE:0,20}{X:184}/{SE:0,20}{OP18:18}"
+    },
+    {
+      "id": 73,
+      "phys_rank": 73,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}D{SE:0,20}r{SE:0,20}u{SE:0,20}g{SE:0,20} {SE:0,21}R{SE:0,20}m{SE:0,20}.{SE:0,20}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}F{SE:0,20}a{SE:0,20}r{SE:0,20}m{SE:0,20}.{SE:0,20} {SE:0,20}M{SE:0,21}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21} {SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}E{SE:0,20}n{SE:0,20}f{SE:0,20}e{SE:0,20}r{SE:0,20}m{SE:0,20}.{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 74,
+      "phys_rank": 74,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}D{SE:0,20}i{SE:0,20}n{SE:0,20}i{SE:0,20}n{SE:0,20}g{SE:0,20}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}S{SE:0,20}.{SE:0,20} {SE:0,21}J{SE:0,20}a{SE:0,21}n{SE:0,20}t{SE:0,20}a{SE:0,20}r{SE:0,20} {SE:0,20}M{SE:0,21}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}J{SE:0,20}a{SE:0,20}n{SE:0,20}t{SE:0,20}a{SE:0,20}r{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 75,
+      "phys_rank": 75,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}E{SE:0,20}.{SE:0,20}S{SE:0,20}t{SE:0,20}a{SE:0,20}i{SE:0,20}r{SE:0,20}s{SE:0,20} {SE:0,21}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}E{SE:0,20}s{SE:0,20}c{SE:0,20}.{SE:0,20} {SE:0,20}E{SE:0,20}. {SE:0,21}M{SE:0,20}a{SE:0,20}n{SE:0,21}s{SE:0,20}.{SE:0,20} {SE:0,20} {SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}a{SE:0,20}n{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}E{SE:0,20}s{SE:0,20}c{SE:0,20}.{SE:0,20} {SE:0,21}L{SE:0,20}.{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 76,
+      "phys_rank": 76,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}i{SE:0,20}n{SE:0,20}i{SE:0,20}n{SE:0,20}g{SE:0,20} {SE:0,21}A{SE:0,20}r{SE:0,20}e{SE:0,20}a{SE:0,20} {SE:0,21}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}A{SE:0,20}r{SE:0,20}e{SE:0,20}a{SE:0,20} {SE:0,21}M{SE:0,20}i{SE:0,20}n{SE:0,20}a{SE:0,20}.{SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}Á{SE:0,20}r{SE:0,20}e{SE:0,20}a{SE:0,20} {SE:0,21}d{SE:0,20}e{SE:0,20} {SE:0,21}M{SE:0,20}i{SE:0,20}n{SE:0,20}a{SE:0,20}s{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 77,
+      "phys_rank": 77,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}C{SE:0,20}a{SE:0,20}b{SE:0,20}i{SE:0,20}n{SE:0,20}{SE:0,21}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}C{SE:0,20}a{SE:0,20}b{SE:0,20}.{SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}C{SE:0,20}a{SE:0,20}b{SE:0,20}a{SE:0,20}n{SE:0,20}a{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 78,
+      "phys_rank": 78,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "/{SE:0,20} {SE:0,21}C{SE:0,20}o{SE:0,20}u{SE:0,20}r{SE:0,20}t{SE:0,20}y{SE:0,20}a{SE:0,20}r{SE:0,20}d{SE:0,20} {SE:0,21}B{SE:0,20}a{SE:0,20}s{SE:0,20}e{SE:0,20}m{SE:0,20}e{SE:0,20}n{SE:0,20}t{SE:0,20} {SE:0,21}{X:424}B{SE:0,20}2{SE:0,20}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}S{SE:0,20}u{SE:0,20}b{SE:0,20}s{SE:0,20}o{SE:0,20}l{SE:0,20}o{SE:0,20} {SE:0,20}P{SE:0,21}a{SE:0,20}t{SE:0,20}i{SE:0,20}o{SE:0,20} {SE:0,21}N{SE:0,20}-{SE:0,20}2{SE:0,20}{SE:0,22}",
+      "text_pt": "/{SE:0,20} {SE:0,21}P{SE:0,20}á{SE:0,20}t{SE:0,20}i{SE:0,20}o{SE:0,20} {SE:0,21}S{SE:0,20}2{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 79,
+      "phys_rank": 79,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}S{SE:0,20}t{SE:0,20}a{SE:0,20}i{SE:0,20}r{SE:0,20}w{SE:0,20}a{SE:0,20}y{SE:0,20} {SE:0,21}P{SE:0,20}a{SE:0,20}s{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}E{SE:0,20}s{SE:0,20}c{SE:0,20}a{SE:0,20}d{SE:0,21}a{SE:0,20}r{SE:0,20}i{SE:0,20}a{SE:0,20} {SE:0,20} {SE:0,20} {SE:0,20} {SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}E{SE:0,20}s{SE:0,20}c{SE:0,20}a{SE:0,20}d{SE:0,20}a{SE:0,20}r{SE:0,20}i{SE:0,20}a{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 80,
+      "phys_rank": 80,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}R{SE:0,20}e{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}S{SE:0,20}t{SE:0,20}o{SE:0,20}r{SE:0,20}a{SE:0,20}g{SE:0,20}e{SE:0,20}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}D{SE:0,20}e{SE:0,20}p{SE:0,20}o{SE:0,20}s{SE:0,20}.{SE:0,20} {SE:0,21}R{SE:0,20}e{SE:0,20}s{SE:0,20}.{SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}R{SE:0,20}e{SE:0,20}s{SE:0,20}i{SE:0,20}d{SE:0,20}.{SE:0,20} {SE:0,21}D{SE:0,20}e{SE:0,20}p{SE:0,20}ó{SE:0,20}s{SE:0,20}.{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 81,
+      "phys_rank": 81,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}R{SE:0,20}o{SE:0,20}o{SE:0,20}m{SE:0,20} {SE:0,21}0{SE:0,20}0{SE:0,20}3{SE:0,20} {SE:0,21}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}S{SE:0,20}a{SE:0,20}l{SE:0,20}a{SE:0,20} {SE:0,21}0{SE:0,20}0{SE:0,20}3{SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}Q{SE:0,20}u{SE:0,20}a{SE:0,20}r{SE:0,20}t{SE:0,20}o{SE:0,20} {SE:0,21}0{SE:0,20}0{SE:0,20}3{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 82,
+      "phys_rank": 82,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}L{SE:0,20}a{SE:0,20}b{SE:0,20} {SE:0,21}E{SE:0,20}n{SE:0,20}t{SE:0,20}r{SE:0,20}a{SE:0,20}n{SE:0,20}c{SE:0,20}e{SE:0,20}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}E{SE:0,20}n{SE:0,20}t{SE:0,20}r{SE:0,20}a{SE:0,20}d{SE:0,20}a{SE:0,21} {SE:0,20}L{SE:0,20}a{SE:0,20}b{SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}E{SE:0,20}n{SE:0,20}t{SE:0,20}r{SE:0,20}a{SE:0,20}d{SE:0,20}a{SE:0,20} {SE:0,21}L{SE:0,20}a{SE:0,20}b{SE:0,20}.{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 83,
+      "phys_rank": 83,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}L{SE:0,20}a{SE:0,20}b{SE:0,20} {SE:0,21}L{SE:0,20}o{SE:0,20}u{SE:0,20}n{SE:0,20}g{SE:0,20}e{SE:0,20}{SE:0,22}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}S{SE:0,20}a{SE:0,20}l{SE:0,20}a{SE:0,20} {SE:0,21}L{SE:0,20}a{SE:0,20}b{SE:0,20}.{SE:0,20}{SE:0,22}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}S{SE:0,20}a{SE:0,20}l{SE:0,20}a{SE:0,20} {SE:0,21}d{SE:0,20}o{SE:0,20} {SE:0,21}L{SE:0,20}a{SE:0,20}b{SE:0,20}.{SE:0,20}{SE:0,22}"
+    },
+    {
+      "id": 84,
+      "phys_rank": 84,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP18:0}/{SE:0,20} {SE:0,21}C{SE:0,20}L{SE:0,20}E{SE:0,20}A{SE:0,20}R{SE:0,20} {SE:0,21}/{SE:0,20}",
+      "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}T{SE:0,20}E{SE:0,20}R{SE:0,20}M{SE:0,20}.{SE:0,20} {SE:0,21}/{SE:0,20}",
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}F{SE:0,20}I{SE:0,20}M{SE:0,20} {SE:0,21}/{SE:0,20}"
+    },
+    {
+      "id": 85,
+      "phys_rank": 85,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "1{SE:0,20}.{SE:0,20}",
+      "trad_fan": "1{SE:0,20}.{SE:0,20}",
+      "text_pt": "1{SE:0,20}.{SE:0,20}"
+    },
+    {
+      "id": 86,
+      "phys_rank": 86,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "2{SE:0,20}.{SE:0,20}",
+      "trad_fan": "2{SE:0,20}.{SE:0,20}",
+      "text_pt": "2{SE:0,20}.{SE:0,20}"
+    },
+    {
+      "id": 87,
+      "phys_rank": 87,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "3{SE:0,20}.{SE:0,20}",
+      "trad_fan": "3{SE:0,20}.{SE:0,20}",
+      "text_pt": "3{SE:0,20}.{SE:0,20}"
+    },
+    {
+      "id": 88,
+      "phys_rank": 88,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "4{SE:0,20}.{SE:0,20}",
+      "trad_fan": "4{SE:0,20}.{SE:0,20}",
+      "text_pt": "4{SE:0,20}.{SE:0,20}"
+    },
+    {
+      "id": 89,
+      "phys_rank": 89,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "5{SE:0,20}.{SE:0,20}",
+      "trad_fan": "5{SE:0,20}.{SE:0,20}",
+      "text_pt": "5{SE:0,20}.{SE:0,20}"
+    },
+    {
+      "id": 90,
+      "phys_rank": 90,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Don't Save",
+      "trad_fan": "{OP2:0}Não salvar         ",
+      "text_pt": "{OP2:0}Não Salvar"
+    },
+    {
+      "id": 91,
+      "phys_rank": 91,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Don't Load",
+      "trad_fan": "{OP2:0}Não carregar   ",
+      "text_pt": "{OP2:0}Não Carregar"
+    },
+    {
+      "id": 92,
+      "phys_rank": 92,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You have neutralized the\npoison in your body. ",
+      "trad_fan": "Você neutralizou o veneno\nem seu corpo.                    ",
+      "text_pt": "Você neutralizou o veneno\nem seu corpo."
+    },
+    {
+      "id": 93,
+      "phys_rank": 93,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are blue herbs\ngrowing here.{BTN}{PAGE}You don't need to use them\nnow. ",
+      "trad_fan": "Ervas azuis crescem aqui.{BTN}{PAGE}Você não precisa delas\nagora.                   ",
+      "text_pt": "Há ervas azuis crescendo\naqui.{BTN}{PAGE}Você não precisa usá-las\nagora."
+    },
+    {
+      "id": 94,
+      "phys_rank": 94,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are green herbs growing\nhere.{BTN}{PAGE}But there's only enough for\na few uses.{BTN}{PAGE}Use them?{YESNO}",
+      "trad_fan": "Ervas verdes crescem aqui.\nNão há muitas.{BTN}{PAGE}Usar?\n{YESNO}                              ",
+      "text_pt": "Há ervas verdes crescendo\naqui.{BTN}{PAGE}Mas só há o suficiente para\nalguns usos.{BTN}{PAGE}Usar?\n{YESNO}"
+    },
+    {
+      "id": 95,
+      "phys_rank": 95,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are green herbs growing\nhere.{BTN}{PAGE}There's only enough for one\nmore use.{BTN}{PAGE}Use them?{YESNO}",
+      "trad_fan": "Ervas verdes crescem aqui.{BTN}{PAGE}Só resta o bastante para\numa dose.{BTN}{PAGE}Usar?\n{YESNO}                        ",
+      "text_pt": "Há ervas verdes crescendo\naqui.{BTN}{PAGE}Só resta o suficiente para\nmais um uso.{BTN}{PAGE}Usar?\n{YESNO}"
+    },
+    {
+      "id": 96,
+      "phys_rank": 96,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You have treated your wounds.",
+      "trad_fan": "Seus ferimentos foram\ntratados. ",
+      "text_pt": "Você tratou seus ferimentos."
+    },
+    {
+      "id": 97,
+      "phys_rank": 97,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are green herbs\ngrowing here.{BTN}{PAGE}You don't need to use them\nnow. ",
+      "trad_fan": "Ervas verdes crescem aqui.{BTN}{PAGE}Você não precisa delas\nagora.                  ",
+      "text_pt": "Há ervas verdes crescendo\naqui.{BTN}{PAGE}Você não precisa usá-las\nagora."
+    },
+    {
+      "id": 98,
+      "phys_rank": 98,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can't treat your wounds\nanymore. ",
+      "trad_fan": "Não dá para tratar mais\nos ferimentos.     ",
+      "text_pt": "Você não precisa mais tratar\nseus ferimentos."
+    },
+    {
+      "id": 99,
+      "phys_rank": 99,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's an old typewriter.\nYou can save your progress.{BTN}{PAGE}Use the {GRN}Ink Ribbon{/C}?\n{YESNO}",
+      "trad_fan": "Uma máquina de escrever.{BTN}{PAGE}Você pode salvar seu\nprogresso.{BTN}{PAGE}Usar a {GRN}Fita de Tinta{/C}?\n{YESNO}                      ",
+      "text_pt": "É uma máquina de escrever\nantiga. Permite salvar.{BTN}{PAGE}Usar uma {GRN}Fita de Tinta{/C}?\n{YESNO}"
+    },
+    {
+      "id": 100,
+      "phys_rank": 100,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's an old typewriter.{BTN}{PAGE}If I had an {GRN}Ink Ribbon{/C},\nI could save my progress. ",
+      "trad_fan": "Uma máquina de escrever.\nSem uma {GRN}Fita de Tinta{/C},{BTN}{PAGE}não posso salvar meu\nprogresso.                    ",
+      "text_pt": "É uma máquina de escrever\nantiga.{BTN}{PAGE}Se eu tivesse uma {GRN}Fita de\nTinta{/C}, poderia salvar."
+    },
+    {
+      "id": 101,
+      "phys_rank": 101,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Adjust monitor brightness.",
+      "trad_fan": "{OP2:0}Ajustar o brilho da\ntela.        ",
+      "text_pt": "{OP2:0}Ajustar o brilho da tela."
+    },
+    {
+      "id": 102,
+      "phys_rank": 102,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Change controller settings.",
+      "trad_fan": "{OP2:0}Configurar o\ncontrole.                   ",
+      "text_pt": "{OP2:0}Alterar configuração do controle."
+    },
+    {
+      "id": 103,
+      "phys_rank": 103,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Adjust BGM & SE volume.",
+      "trad_fan": "{OP2:0}Ajustar música e efeitos\nsonoros.                      ",
+      "text_pt": "{OP2:0}Ajustar volume de música e efeitos."
+    },
+    {
+      "id": 104,
+      "phys_rank": 104,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Quit game and return to title\nscreen.",
+      "trad_fan": "{OP2:0}Sair do jogo e voltar para\na tela de título.  ",
+      "text_pt": "{OP2:0}Sair do jogo e voltar à tela\nde título."
+    },
+    {
+      "id": 105,
+      "phys_rank": 105,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Return to game.",
+      "trad_fan": "{OP2:0}Continuar o jogo.    ",
+      "text_pt": "{OP2:0}Voltar ao jogo."
+    },
+    {
+      "id": 106,
+      "phys_rank": 106,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Change settings back to\ndefault?\n{CENTER}{OP15}{CHOICE}Yes  {CHOICE}No{BTN}",
+      "trad_fan": "{OP2:0}Restaurar configurações\npadrão?\n{CENTER}{OP15}{CHOICE}Sim {CHOICE}Não{BTN}   ",
+      "text_pt": "{OP2:0}Restaurar as configurações\npadrão?\n{CENTER}{OP15}{CHOICE}Sim  {CHOICE}Não{BTN}"
+    },
+    {
+      "id": 107,
+      "phys_rank": 107,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Quit game and return to title\nscreen?\n{CENTER}{OP15}{CHOICE}Yes  {CHOICE}No{BTN}",
+      "trad_fan": "{OP2:0}Sair do jogo e voltar para\na tela de título?\n{CENTER}{OP15}{CHOICE}Sim {CHOICE}Não{BTN}  ",
+      "text_pt": "{OP2:0}Sair do jogo e voltar à tela\nde título?\n{CENTER}{OP15}{CHOICE}Sim  {CHOICE}Não{BTN}"
+    },
+    {
+      "id": 108,
+      "phys_rank": 108,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}An error has occurred.\nTurn the power off and refer\nto the Nintendo GameCube™\nInstruction Booklet for\nfurther instruction.",
+      "trad_fan": "{OP2:0}Ocorreu um erro.\nDesligue o console e consulte\no manual de instruções do\nNintendo GameCube™.\n \n                                                ",
+      "text_pt": "{OP2:0}Ocorreu um erro.\nDesligue o console e consulte\no manual de instruções do\nNintendo GameCube™ para\nmais informações."
+    },
+    {
+      "id": 109,
+      "phys_rank": 109,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Please insert the Resident Evil\nGame Disc 1.",
+      "trad_fan": "{OP2:0}Insira o disco 1 de\nResident Evil™.\n\n                    ",
+      "text_pt": "{OP2:0}Insira o Disco 1 de\nResident Evil."
+    },
+    {
+      "id": 110,
+      "phys_rank": 110,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Please close the Disc Cover.",
+      "trad_fan": "{OP2:0}A tampa está aberta.\nPara continuar jogando,\nfeche a tampa.\n\n\n\n                   ",
+      "text_pt": "{OP2:0}Feche a tampa do disco."
+    },
+    {
+      "id": 111,
+      "phys_rank": 111,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}This is not the Resident Evil\nGame Disc.\nPlease insert the Resident\nEvil Game Disc.",
+      "trad_fan": "{OP2:0}Este não é o disco de\nResident Evil.\nInsira o disco correto.",
+      "text_pt": "{OP2:0}Este não é o disco de\nResident Evil.\nInsira o disco de jogo\nResident Evil."
+    },
+    {
+      "id": 112,
+      "phys_rank": 112,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Please close the Disc Cover.",
+      "trad_fan": "{OP2:0}A tampa está aberta.\nPara continuar jogando,\nfeche a tampa.\n\n\n\n                   ",
+      "text_pt": "{OP2:0}Feche a tampa do disco."
+    },
+    {
+      "id": 113,
+      "phys_rank": 113,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Game Disc could not\nbe read.\nPlease read the Nintendo\nGameCube™ instruction\nBooklet for more information.",
+      "trad_fan": "{OP2:0}Não foi possível ler o disco.\nConsulte o manual de\ninstruções do Nintendo\nGameCube™.\n                                                   ",
+      "text_pt": "{OP2:0}Não foi possível ler o disco.\nConsulte o manual de\ninstruções do Nintendo\nGameCube™ para mais\ninformações."
+    },
+    {
+      "id": 114,
+      "phys_rank": 114,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Resident Evil Game Data\ndoes not exist.{BTN}",
+      "trad_fan": "{OP2:0}Nenhum dado de Resident\nEvil™ foi encontrado.{BTN}   ",
+      "text_pt": "{OP2:0}Não existem dados salvos de\nResident Evil.{BTN}"
+    },
+    {
+      "id": 115,
+      "phys_rank": 115,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{BTN}",
+      "trad_fan": "{BTN}",
+      "text_pt": "{BTN}"
+    },
+    {
+      "id": 116,
+      "phys_rank": 116,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}",
+      "trad_fan": "{OP2:0}",
+      "text_pt": "{OP2:0}"
+    },
+    {
+      "id": 117,
+      "phys_rank": 117,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:3}",
+      "trad_fan": "{OP2:3}",
+      "text_pt": "{OP2:3}"
+    },
+    {
+      "id": 118,
+      "phys_rank": 118,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "MANSION 1F",
+      "trad_fan": "MANSãO T. ",
+      "text_pt": "MANSÃO 1º ANDAR"
+    },
+    {
+      "id": 119,
+      "phys_rank": 119,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "MANSION 1F",
+      "trad_fan": "MANSãO T. ",
+      "text_pt": "MANSÃO 1º ANDAR"
+    },
+    {
+      "id": 120,
+      "phys_rank": 120,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "MANSION 2F",
+      "trad_fan": "MANSãO 1A     ",
+      "text_pt": "MANSÃO 2º ANDAR"
+    },
+    {
+      "id": 121,
+      "phys_rank": 121,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "MANSION B1",
+      "trad_fan": "MANSãO -1     ",
+      "text_pt": "MANSÃO S1"
+    },
+    {
+      "id": 122,
+      "phys_rank": 122,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "COURTYARD",
+      "trad_fan": "PáT.",
+      "text_pt": "PÁTIO"
+    },
+    {
+      "id": 123,
+      "phys_rank": 123,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "COURTYARD B1",
+      "trad_fan": "PáTIO -1    ",
+      "text_pt": "PÁTIO S1"
+    },
+    {
+      "id": 124,
+      "phys_rank": 124,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "COURTYARD B2",
+      "trad_fan": "PáTIO -2    ",
+      "text_pt": "PÁTIO S2"
+    },
+    {
+      "id": 125,
+      "phys_rank": 125,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "RESIDENCE",
+      "trad_fan": "RESIDêNC.",
+      "text_pt": "RESIDÊNCIA"
+    },
+    {
+      "id": 126,
+      "phys_rank": 126,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "AQUA RING",
+      "trad_fan": "AQUáRIO          ",
+      "text_pt": "AQUÁRIO"
+    },
+    {
+      "id": 127,
+      "phys_rank": 127,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "LABORATORY",
+      "trad_fan": "LABORATóRIO",
+      "text_pt": "LABORATÓRIO"
+    },
+    {
+      "id": 128,
+      "phys_rank": 128,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a {GRN}map of the\n{VAR:ffff}{/C}.{BTN}{PAGE}Take it?  {YESNO}",
+      "trad_fan": "Há um mapa:\n{GRN}{VAR:ffff}{/C}.{BTN}{PAGE}Pegar?\n{YESNO}           ",
+      "text_pt": "Há um {GRN}Mapa:\n{VAR:ffff}{/C}.{BTN}{PAGE}Pegar?  {YESNO}"
+    },
+    {
+      "id": 129,
+      "phys_rank": 129,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You got the {GRN}map of the\n{VAR:ffff}{/C}.",
+      "trad_fan": "Você pegou o mapa·\n{GRN}{VAR:ffff}{/C}.     ",
+      "text_pt": "Você obteve o {GRN}Mapa:\n{VAR:ffff}{/C}."
+    },
+    {
+      "id": 130,
+      "phys_rank": 130,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Enter the survival horror.",
+      "trad_fan": "{OP2:0}Tente sobreviver em um\nmundo de terror.       ",
+      "text_pt": "{OP2:0}Entre no survival horror."
+    },
+    {
+      "id": 131,
+      "phys_rank": 131,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Enter the survival horror.",
+      "trad_fan": "{OP2:0}Tente sobreviver em um\nmundo de terror.       ",
+      "text_pt": "{OP2:0}Entre no survival horror."
+    },
+    {
+      "id": 132,
+      "phys_rank": 132,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Fear can't kill you.\nBut...",
+      "trad_fan": "{OP2:0}Talvez você não morra\nde medo. Mas...          ",
+      "text_pt": "{OP2:0}O medo não pode matar você.\nMas…"
+    },
+    {
+      "id": 133,
+      "phys_rank": 133,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Fight your fears and survive.",
+      "trad_fan": "{OP2:0}Supere seus medos para\nsobreviver. ",
+      "text_pt": "{OP2:0}Enfrente seus medos e sobreviva."
+    },
+    {
+      "id": 134,
+      "phys_rank": 134,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}In the darkness lies your\nfears.",
+      "trad_fan": "{OP2:0}Seus piores pesadelos\nespreitam na escuridão.       ",
+      "text_pt": "{OP2:0}Na escuridão habitam seus\nmedos."
+    },
+    {
+      "id": 135,
+      "phys_rank": 135,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}\nGood luck!",
+      "trad_fan": "{OP2:0}Boa sorte…     ",
+      "text_pt": "{OP2:0}\nBoa sorte!"
+    },
+    {
+      "id": 136,
+      "phys_rank": 136,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Overwrite?\n{YESNO}",
+      "trad_fan": "{OP2:0}Gravar?\n{YESNO}  ",
+      "text_pt": "{OP2:0}Sobrescrever?\n{YESNO}"
+    },
+    {
+      "id": 137,
+      "phys_rank": 137,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Return to title screen without\nsaving.   Ok?{YESNO}",
+      "trad_fan": "{OP2:0}Voltar para a tela de título\nsem salvar?{YESNO}",
+      "text_pt": "{OP2:0}Voltar à tela de título sem\nsalvar. Confirmar?{YESNO}"
+    },
+    {
+      "id": 138,
+      "phys_rank": 138,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's still plenty of kero-\nsene left.{BTN}{PAGE}Refill your fuel canteen?\n{YESNO}",
+      "trad_fan": "Ainda há bastante\nquerosene.{BTN}{PAGE}Encher o reservatório?\n{YESNO}           ",
+      "text_pt": "Ainda resta bastante\nquerosene.{BTN}{PAGE}Encher seu cantil?\n{YESNO}"
+    },
+    {
+      "id": 139,
+      "phys_rank": 139,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "About a half of the kerosene\nstill remains.{BTN}{PAGE}Refill your fuel canteen?\n{YESNO}",
+      "trad_fan": "Resta cerca de metade do\nquerosene.{BTN}{PAGE}Encher o reservatório?\n{YESNO}       ",
+      "text_pt": "Ainda resta cerca de metade\ndo querosene.{BTN}{PAGE}Encher seu cantil?\n{YESNO}"
+    },
+    {
+      "id": 140,
+      "phys_rank": 140,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's only a little bit of\nkerosene left.{BTN}{PAGE}Refill your fuel canteen?\n{YESNO}",
+      "trad_fan": "Resta muito pouco\nquerosene.{BTN}{PAGE}Encher o reservatório?\n{YESNO}            ",
+      "text_pt": "Resta apenas um pouco de\nquerosene.{BTN}{PAGE}Encher seu cantil?\n{YESNO}"
+    },
+    {
+      "id": 141,
+      "phys_rank": 141,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Not a single drop of kerosene\nremains.",
+      "trad_fan": "Não resta uma gota de\nquerosene.         ",
+      "text_pt": "Não resta uma única gota de\nquerosene."
+    },
+    {
+      "id": 142,
+      "phys_rank": 142,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's still plenty of kero-\nsene left.",
+      "trad_fan": "Ainda há bastante\nquerosene.         ",
+      "text_pt": "Ainda resta bastante\nquerosene."
+    },
+    {
+      "id": 143,
+      "phys_rank": 143,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "About a half of the kerosene\nstill remains.",
+      "trad_fan": "Resta cerca de metade do\nquerosene.     ",
+      "text_pt": "Ainda resta cerca de metade\ndo querosene."
+    },
+    {
+      "id": 144,
+      "phys_rank": 144,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's only a little bit of\nkerosene left.",
+      "trad_fan": "Resta muito pouco\nquerosene.          ",
+      "text_pt": "Resta apenas um pouco de\nquerosene."
+    },
+    {
+      "id": 145,
+      "phys_rank": 145,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Not a single drop of kerosene\nremains.",
+      "trad_fan": "Não resta uma gota de\nquerosene.         ",
+      "text_pt": "Não resta uma única gota de\nquerosene."
+    },
+    {
+      "id": 146,
+      "phys_rank": 146,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's still plenty of kero-\nsene left.{BTN}{PAGE}But your fuel canteen is\nalready full.",
+      "trad_fan": "Ainda há bastante\nquerosene.{BTN}{PAGE}Mas seu reservatório já está\ncheio.          ",
+      "text_pt": "Ainda resta bastante\nquerosene.{BTN}{PAGE}Mas seu cantil já está\ncheio."
+    },
+    {
+      "id": 147,
+      "phys_rank": 147,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "About a half of the kerosene\nis still remains.{BTN}{PAGE}But your fuel canteen is\nalready full.",
+      "trad_fan": "Resta cerca de metade do\nquerosene.{BTN}{PAGE}Mas seu reservatório já está\ncheio.      ",
+      "text_pt": "Ainda resta cerca de metade\ndo querosene.{BTN}{PAGE}Mas seu cantil já está\ncheio."
+    },
+    {
+      "id": 148,
+      "phys_rank": 148,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's only a little bit of\nkerosene left.{BTN}{PAGE}But your fuel canteen is\nalready full.",
+      "trad_fan": "Resta muito pouco\nquerosene.{BTN}{PAGE}Mas seu reservatório já está\ncheio.           ",
+      "text_pt": "Resta apenas um pouco de\nquerosene.{BTN}{PAGE}Mas seu cantil já está\ncheio."
+    },
+    {
+      "id": 149,
+      "phys_rank": 149,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Not a single drop of kerosene\nremains.",
+      "trad_fan": "Não resta uma gota de\nquerosene.         ",
+      "text_pt": "Não resta uma única gota de\nquerosene."
+    },
+    {
+      "id": 150,
+      "phys_rank": 150,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You refilled your fuel canteen\nwith kerosene.",
+      "trad_fan": "Você encheu o reservatório\ncom querosene.     ",
+      "text_pt": "Você encheu seu cantil com\nquerosene."
+    },
+    {
+      "id": 151,
+      "phys_rank": 151,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Julho 1998, Floresta Raccoon  ",
+      "text_pt": "{OP2:0}Julho de 1998, Floresta de Raccoon"
+    },
+    {
+      "id": 152,
+      "phys_rank": 152,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": false,
+      "orig": "",
+      "trad_fan": "{OP2:0}A equipe Alpha sobrevoa a zona\nflorestal ao {IF:7,13}{BR2:ffff,d5}{W:14}        ",
+      "text_pt": "{OP2:0}A Equipe Alpha sobrevoa a zona\nflorestal {IF:7,13}{BR2:ffff,d5}{W:14}"
+    },
+    {
+      "id": 153,
+      "phys_rank": 154,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": false,
+      "orig": "",
+      "trad_fan": "{OP2:0}em busca do helicóptero\nde nossos companheiros, {IF:7,13}{BR2:ffff,d6}{W:18}             ",
+      "text_pt": "{OP2:0}em busca do helicóptero de\nnossos colegas, {IF:7,13}{BR2:ffff,d6}{W:18}"
+    },
+    {
+      "id": 154,
+      "phys_rank": 156,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": false,
+      "orig": "",
+      "trad_fan": "{OP2:0}Houve assassinatos estranhos\nrecentemente em {IF:7,13}{BR2:ffff,d7}{W:13}     ",
+      "text_pt": "{OP2:0}Assassinatos bizarros ocorreram\nrecentemente em {IF:7,13}{BR2:ffff,d7}{W:13}"
+    },
+    {
+      "id": 155,
+      "phys_rank": 158,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": false,
+      "orig": "",
+      "trad_fan": "{OP2:0}Relatos inacreditáveis dizem\nque famílias foram {IF:7,13}{BR2:ffff,d8}{W:14}           ",
+      "text_pt": "{OP2:0}Há relatos chocantes de famílias\ninteiras {IF:7,13}{BR2:ffff,d8}{W:14}"
+    },
+    {
+      "id": 156,
+      "phys_rank": 161,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}A equipe Bravo foi enviada\npara investigar. ",
+      "text_pt": "{OP2:0}A Equipe Bravo foi enviada\npara investigar…"
+    },
+    {
+      "id": 157,
+      "phys_rank": 162,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}...mas perdemos todo o\ncontato. ",
+      "text_pt": "{OP2:0}…mas perdemos todo o\ncontato."
+    },
+    {
+      "id": 158,
+      "phys_rank": 163,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Olhe, Chris! ",
+      "text_pt": "{OP2:0}Olhe, Chris!"
+    },
+    {
+      "id": 159,
+      "phys_rank": 164,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}O helicóptero da equipe Bravo\nfoi abandonado. ",
+      "text_pt": "{OP2:0}O helicóptero da Equipe Bravo\nestava caído."
+    },
+    {
+      "id": 160,
+      "phys_rank": 165,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Só restava o corpo de\nKevin. ",
+      "text_pt": "{OP2:0}Só restava o corpo de\nKevin lá dentro."
+    },
+    {
+      "id": 161,
+      "phys_rank": 166,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": false,
+      "orig": "",
+      "trad_fan": "{OP2:0}Continuamos procurando\nos outros {IF:7,13}{BR2:ffff,da}{W:10}           ",
+      "text_pt": "{OP2:0}Continuamos as buscas pelos\noutros {IF:7,13}{BR2:ffff,da}{W:10}"
+    },
+    {
+      "id": 162,
+      "phys_rank": 168,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Foi aí que o pesadelo\ncomeçou. ",
+      "text_pt": "{OP2:0}E então, tudo se transformou\nem um pesadelo."
+    },
+    {
+      "id": 163,
+      "phys_rank": 169,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Ei, Brad! ",
+      "text_pt": "{OP2:0}Ei, Brad!"
+    },
+    {
+      "id": 164,
+      "phys_rank": 170,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Mas onde vai?! ",
+      "text_pt": "{OP2:0}Aonde ele vai?!"
+    },
+    {
+      "id": 165,
+      "phys_rank": 171,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Chris, por aqui! ",
+      "text_pt": "{OP2:0}Chris, por aqui!"
+    },
+    {
+      "id": 166,
+      "phys_rank": 172,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Droga! ",
+      "text_pt": "{OP2:0}Droga!"
+    },
+    {
+      "id": 167,
+      "phys_rank": 173,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Rápido, mansão! ",
+      "text_pt": "{OP2:0}Corram para aquela mansão!"
+    },
+    {
+      "id": 168,
+      "phys_rank": 174,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Está cansado?      ",
+      "text_pt": "{OP2:0}Cansada?"
+    },
+    {
+      "id": 169,
+      "phys_rank": 175,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Chris, desculpe por...         ",
+      "text_pt": "{OP2:0}Chris, me desculpe por…"
+    },
+    {
+      "id": 170,
+      "phys_rank": 176,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Rebecca, você fez tudo\no que podia.        ",
+      "text_pt": "{OP2:0}Rebecca, você deu o seu\nmelhor."
+    },
+    {
+      "id": 171,
+      "phys_rank": 177,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Este caso foi muito\nestranho.     ",
+      "text_pt": "{OP2:0}Esse caso todo foi uma\nloucura."
+    },
+    {
+      "id": 172,
+      "phys_rank": 178,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Muito.  ",
+      "text_pt": "{OP2:0}É verdade."
+    },
+    {
+      "id": 173,
+      "phys_rank": 179,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Esposa?    ",
+      "text_pt": "{OP2:0}Sua esposa?"
+    },
+    {
+      "id": 174,
+      "phys_rank": 180,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Sim... minha esposa e filhas... ",
+      "text_pt": "{OP2:0}Sim… minha esposa e filhas…"
+    },
+    {
+      "id": 175,
+      "phys_rank": 181,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Elas ainda me esperam.      ",
+      "text_pt": "{OP2:0}Elas estão esperando por mim."
+    },
+    {
+      "id": 176,
+      "phys_rank": 182,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}A mais velha... ",
+      "text_pt": "{OP2:0}A mais velha…"
+    },
+    {
+      "id": 177,
+      "phys_rank": 183,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}...Eu não queria...      ",
+      "text_pt": "{OP2:0}…Me desculpe, não quis…"
+    },
+    {
+      "id": 178,
+      "phys_rank": 184,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Tudo bem.    ",
+      "text_pt": "{OP2:0}Tudo bem."
+    },
+    {
+      "id": 179,
+      "phys_rank": 185,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Ele está vivo. ",
+      "text_pt": "{OP2:0}Ele sobreviveu."
+    },
+    {
+      "id": 180,
+      "phys_rank": 186,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "{OP2:0}Eu sei.     ",
+      "text_pt": "{OP2:0}Eu sei."
+    },
+    {
+      "id": 181,
+      "phys_rank": 187,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}There's not enough free space\non the Memory Card in Slot A.\nIn order to save, 1 file and\n8 free blocks are required.\nTo manage the contents of\nyour Memory Card, use the\nMemory Card Screen.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}Espaço insuficiente na\nMemory Card do Slot A.\nPara salvar, é preciso um\narquivo e 8 blocos livres.\nUse a tela Memory Card para\ngerenciar os dados.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}                                                            ",
+      "text_pt": "{OP2:0}Não há espaço suficiente no\nMemory Card do Slot A.\nPara salvar, são necessários\n1 arquivo e 8 blocos livres.\nPara gerenciar os dados, use\na tela do Memory Card.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 182,
+      "phys_rank": 188,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}There's not enough free space\non the Memory Card in Slot B.\nIn order to save, 1 file and\n8 free blocks are required.\nTo manage the contents of\nyour Memory Card, use the\nMemory Card Screen.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}Espaço insuficiente na\nMemory Card do Slot B.\nPara salvar, é preciso um\narquivo e 8 blocos livres.\nUse a tela Memory Card para\ngerenciar os dados.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}                                                            ",
+      "text_pt": "{OP2:0}Não há espaço suficiente no\nMemory Card do Slot B.\nPara salvar, são necessários\n1 arquivo e 8 blocos livres.\nPara gerenciar os dados, use\na tela do Memory Card.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 183,
+      "phys_rank": 189,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Since the number of files will\nexceed the limit on Memory \nCard in Slot A, no addi-\ntional files can be created.\nTo manage the contents of\nyour Memory Card, use the\nMemory Card Screen.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}O limite de arquivos da\nMemory Card do Slot A será\nexcedido. Não é possível criar\nnovos arquivos.\nUse a tela Memory Card para\ngerenciar os dados.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}                                                                                      ",
+      "text_pt": "{OP2:0}Como o limite de arquivos no\nMemory Card do Slot A será\nexcedido, não é possível criar\nnovos arquivos.\nPara gerenciar os dados, use\na tela do Memory Card.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 184,
+      "phys_rank": 190,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Since the number of files will\nexceed the limit on Memory\nCard in Slot B, no addi-\ntional files can be created.\nTo manage the contents of\nyour Memory Card, use the\nMemory Card Screen.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}O limite de arquivos da\nMemory Card do Slot B será\nexcedido. Não é possível criar\nnovos arquivos.\nUse a tela Memory Card para\ngerenciar os dados.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}                                                                                      ",
+      "text_pt": "{OP2:0}Como o limite de arquivos no\nMemory Card do Slot B será\nexcedido, não é possível criar\nnovos arquivos.\nPara gerenciar os dados, use\na tela do Memory Card.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 185,
+      "phys_rank": 191,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Memory Card is not inserted.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}Nenhuma Memory Card inserida.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}       ",
+      "text_pt": "{OP2:0}Nenhum Memory Card inserido.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 186,
+      "phys_rank": 192,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Another device in the Slot.\nPlease insert Memory Card.{BTN}",
+      "trad_fan": "{OP2:0}Há outro acessório no Slot.\nInsira uma Memory Card.\n {BTN}                  ",
+      "text_pt": "{OP2:0}Há outro dispositivo no Slot.\nInsira um Memory Card.{BTN}"
+    },
+    {
+      "id": 187,
+      "phys_rank": 193,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot A is\ndamaged and can't be used.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot A\nestá danificada e não pode\nser usada.{BTN}         ",
+      "text_pt": "{OP2:0}O Memory Card do Slot A está\ndanificado e não pode ser usado.{BTN}"
+    },
+    {
+      "id": 188,
+      "phys_rank": 194,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot B is\ndamaged and can't be used.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot B\nestá danificada e não pode\nser usada.{BTN}         ",
+      "text_pt": "{OP2:0}O Memory Card do Slot B está\ndanificado e não pode ser usado.{BTN}"
+    },
+    {
+      "id": 189,
+      "phys_rank": 195,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot A is\ndamaged and can't be used.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot A\nestá danificada e não pode\nser usada.{BTN}         ",
+      "text_pt": "{OP2:0}O Memory Card do Slot A está\ndanificado e não pode ser usado.{BTN}"
+    },
+    {
+      "id": 190,
+      "phys_rank": 196,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot B is\ndamaged and can't be used.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot B\nestá danificada e não pode\nser usada.{BTN}         ",
+      "text_pt": "{OP2:0}O Memory Card do Slot B está\ndanificado e não pode ser usado.{BTN}"
+    },
+    {
+      "id": 191,
+      "phys_rank": 197,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot A is\nincompatible with this game.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot A\nnão é compatível com este\njogo.{BTN}         ",
+      "text_pt": "{OP2:0}O Memory Card do Slot A não é\ncompatível com este jogo.{BTN}"
+    },
+    {
+      "id": 192,
+      "phys_rank": 198,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot B is\nincompatible with this game.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot B\nnão é compatível com este\njogo.{BTN}         ",
+      "text_pt": "{OP2:0}O Memory Card do Slot B não é\ncompatível com este jogo.{BTN}"
+    },
+    {
+      "id": 193,
+      "phys_rank": 199,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The device in Slot A can't\nbe used.{BTN}",
+      "trad_fan": "{OP2:0}O acessório no Slot A\nnão pode ser usado.{BTN}         ",
+      "text_pt": "{OP2:0}O dispositivo no Slot A não\npode ser usado.{BTN}"
+    },
+    {
+      "id": 194,
+      "phys_rank": 200,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The device in Slot B can't\nbe used.{BTN}",
+      "trad_fan": "{OP2:0}O acessório no Slot B\nnão pode ser usado.{BTN}         ",
+      "text_pt": "{OP2:0}O dispositivo no Slot B não\npode ser usado.{BTN}"
+    },
+    {
+      "id": 195,
+      "phys_rank": 201,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}\nThere is nothing in Slot A.{BTN}",
+      "trad_fan": "{OP2:0}Slot A vazio.{BTN}       ",
+      "text_pt": "{OP2:0}\nNão há nada no Slot A.{BTN}"
+    },
+    {
+      "id": 196,
+      "phys_rank": 202,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}\nThere is nothing in Slot B.{BTN}",
+      "trad_fan": "{OP2:0}Slot B vazio.{BTN}       ",
+      "text_pt": "{OP2:0}\nNão há nada no Slot B.{BTN}"
+    },
+    {
+      "id": 197,
+      "phys_rank": 203,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot A\ncontains corrupted data and\nneeds to be formatted.{BTN}{PAGE}Do you want to format?{W:1}\n{YESNO}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot A\ntem dados corrompidos e\nprecisa ser formatada.\nDeseja formatar? {W:128}                                     ",
+      "text_pt": "{OP2:0}O Memory Card do Slot A\ncontém dados corrompidos e\nprecisa ser formatado.{BTN}{PAGE}Deseja formatar?{W:1}\n{YESNO}"
+    },
+    {
+      "id": 198,
+      "phys_rank": 204,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot B\ncontains corrupted data and\nneeds to be formatted.{BTN}{PAGE}Do you want to format?{W:1}\n{YESNO}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot B\ntem dados corrompidos e\nprecisa ser formatada.\nDeseja formatar? {W:128}                                     ",
+      "text_pt": "{OP2:0}O Memory Card do Slot B\ncontém dados corrompidos e\nprecisa ser formatado.{BTN}{PAGE}Deseja formatar?{W:1}\n{YESNO}"
+    },
+    {
+      "id": 199,
+      "phys_rank": 205,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot A\nhas been formatted.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot A\nfoi formatada. {BTN}       ",
+      "text_pt": "{OP2:0}O Memory Card do Slot A\nfoi formatado.{BTN}"
+    },
+    {
+      "id": 200,
+      "phys_rank": 206,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot B\nhas been formatted.{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot B\nfoi formatada. {BTN}       ",
+      "text_pt": "{OP2:0}O Memory Card do Slot B\nfoi formatado.{BTN}"
+    },
+    {
+      "id": 201,
+      "phys_rank": 207,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The saved data 1 is corrupted.{BTN}{PAGE}Do you want to delete?\n{YESNO}",
+      "trad_fan": "{OP2:0}Os dados salvos 1 estão\ncorrompidos.\nDeseja exclui-los?\n{YESNO}                    ",
+      "text_pt": "{OP2:0}Os dados salvos 1 estão\ncorrompidos.{BTN}{PAGE}Deseja excluí-los?\n{YESNO}"
+    },
+    {
+      "id": 202,
+      "phys_rank": 208,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The saved data 2 is corrupted.{BTN}{PAGE}Do you want to delete?\n{YESNO}",
+      "trad_fan": "{OP2:0}Os dados salvos 2 estão\ncorrompidos.\nDeseja exclui-los?\n{YESNO}                    ",
+      "text_pt": "{OP2:0}Os dados salvos 2 estão\ncorrompidos.{BTN}{PAGE}Deseja excluí-los?\n{YESNO}"
+    },
+    {
+      "id": 203,
+      "phys_rank": 209,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The saved data 3 is corrupted.{BTN}{PAGE}Do you want to delete?\n{YESNO}",
+      "trad_fan": "{OP2:0}Os dados salvos 3 estão\ncorrompidos.\nDeseja exclui-los?\n{YESNO}                    ",
+      "text_pt": "{OP2:0}Os dados salvos 3 estão\ncorrompidos.{BTN}{PAGE}Deseja excluí-los?\n{YESNO}"
+    },
+    {
+      "id": 204,
+      "phys_rank": 210,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The saved data 4 is corrupted.{BTN}{PAGE}Do you want to delete?\n{YESNO}",
+      "trad_fan": "{OP2:0}Os dados salvos 4 estão\ncorrompidos.\nDeseja exclui-los?\n{YESNO}                    ",
+      "text_pt": "{OP2:0}Os dados salvos 4 estão\ncorrompidos.{BTN}{PAGE}Deseja excluí-los?\n{YESNO}"
+    },
+    {
+      "id": 205,
+      "phys_rank": 211,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The saved data 5 is corrupted.{BTN}{PAGE}Do you want to delete?\n{YESNO}",
+      "trad_fan": "{OP2:0}Os dados salvos 5 estão\ncorrompidos.\nDeseja exclui-los?\n{YESNO}                    ",
+      "text_pt": "{OP2:0}Os dados salvos 5 estão\ncorrompidos.{BTN}{PAGE}Deseja excluí-los?\n{YESNO}"
+    },
+    {
+      "id": 206,
+      "phys_rank": 212,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Deleted the saved data.{BTN}",
+      "trad_fan": "{OP2:0}Dados salvos\nexcluídos. {BTN}          ",
+      "text_pt": "{OP2:0}Dados salvos excluídos.{BTN}"
+    },
+    {
+      "id": 207,
+      "phys_rank": 213,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}Failed to load.\nSaved data is corrupted.{BTN}",
+      "trad_fan": "{OP2:0}Falha ao carregar.\nOs dados salvos estão\ncorrompidos.{BTN}          ",
+      "text_pt": "{OP2:0}Falha ao carregar.\nOs dados salvos estão\ncorrompidos.{BTN}"
+    },
+    {
+      "id": 208,
+      "phys_rank": 214,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}{CENTER}Licensed by Nintendo",
+      "trad_fan": "{OP2:0}{CENTER}Licenciado pela Nintendo",
+      "text_pt": "{OP2:0}{CENTER}Licenciado pela Nintendo"
+    },
+    {
+      "id": 209,
+      "phys_rank": 215,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot A is\nincompatible with this game.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot A\nnão é compatível.\n{CHOICE}Tentar de novo\n{CHOICE}Continuar sem salvar{BTN}                        ",
+      "text_pt": "{OP2:0}O Memory Card do Slot A não é\ncompatível com este jogo.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 210,
+      "phys_rank": 216,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot B is\nincompatible with this game.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot B\nnão é compatível.\n{CHOICE}Tentar de novo\n{CHOICE}Continuar sem salvar{BTN}                        ",
+      "text_pt": "{OP2:0}O Memory Card do Slot B não é\ncompatível com este jogo.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 211,
+      "phys_rank": 217,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot A is\ndamaged and can't be used.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot A\nestá danificada.\n{CHOICE}Tentar de novo\n{CHOICE}Continuar sem salvar{BTN}                                ",
+      "text_pt": "{OP2:0}O Memory Card do Slot A está\ndanificado e não pode ser usado.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 212,
+      "phys_rank": 218,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{OP2:0}The Memory Card in Slot B is\ndamaged and can't be used.\n{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN}",
+      "trad_fan": "{OP2:0}A Memory Card do Slot B\nestá danificada.\n{CHOICE}Tentar de novo\n{CHOICE}Continuar sem salvar{BTN}                                ",
+      "text_pt": "{OP2:0}O Memory Card do Slot B está\ndanificado e não pode ser usado.\n{X:35}{CHOICE}Tentar de novo\n{X:35}{CHOICE}Continuar sem salvar{BTN}"
+    },
+    {
+      "id": 213,
+      "phys_rank": 153,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": null,
+      "trad_fan": "{W:66}{PAGE}noroeste de Raccoon City, ",
+      "text_pt": "{W:66}{PAGE}a noroeste de Raccoon City,"
+    },
+    {
+      "id": 214,
+      "phys_rank": 155,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": null,
+      "trad_fan": "{W:89}{PAGE}a equipe Bravo, que sumiu\ndurante a missão. ",
+      "text_pt": "{W:89}{PAGE}a Equipe Bravo, que desapareceu\ndurante a missão."
+    },
+    {
+      "id": 215,
+      "phys_rank": 157,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": null,
+      "trad_fan": "{W:62}{PAGE}Raccoon City. ",
+      "text_pt": "{W:62}{PAGE}Raccoon City."
+    },
+    {
+      "id": 216,
+      "phys_rank": 159,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": false,
+      "orig": null,
+      "trad_fan": "{W:66}{PAGE}atacadas por um grupo de\ncerca de dez pessoas. {IF:7,13}{BR2:ffff,d9}{W:14}         ",
+      "text_pt": "{W:66}{PAGE}atacadas por um grupo de\ncerca de dez pessoas. {IF:7,13}{BR2:ffff,d9}{W:14}"
+    },
+    {
+      "id": 217,
+      "phys_rank": 160,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": null,
+      "trad_fan": "{W:66}{PAGE}Parece que as vítimas\nforam devoradas. ",
+      "text_pt": "{W:66}{PAGE}As vítimas aparentemente\nforam devoradas."
+    },
+    {
+      "id": 218,
+      "phys_rank": 167,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": null,
+      "trad_fan": "{W:50}{PAGE}membros da equipe. ",
+      "text_pt": "{W:50}{PAGE}membros da equipe."
+    }
+  ]
+}

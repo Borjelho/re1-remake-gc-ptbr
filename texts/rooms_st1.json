@@ -1,0 +1,4058 @@
+{
+  "st1/r100.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x70f5993c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "",
+            "text_pt": ""
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A well-used bed. ",
+            "trad_fan": "Uma cama bem usada.      ",
+            "text_pt": "Uma cama bem usada."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There are several kinds of\nserum here. Many of them are{BTN}{PAGE}of a sickly color. ",
+            "trad_fan": "Há vários tipos de soro.{BTN}{PAGE}A maioria tem uma cor\nsuspeita.",
+            "text_pt": "Há vários tipos de soro aqui.{BTN}{PAGE}Muitos deles têm uma\ncor estranha."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "This shelf is full of pills and\nelixirs you've never seen.{BTN}{PAGE}Many of them have changed\ncolors. ",
+            "trad_fan": "Nesta estante há remédios e\nelixires desconhecidos.{BTN}{PAGE}A maioria deles mudou\nde cor.",
+            "text_pt": "Esta estante está cheia de\npílulas e elixires estranhos.{BTN}{PAGE}Muitos deles mudaram de cor."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Richard is in good hands with\nRebecca. ",
+            "trad_fan": "Richard está em boas\nmãos com Rebecca. ",
+            "text_pt": "Richard está em boas mãos\ncom Rebecca."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Richard is sound asleep.{BTN}{PAGE}Just leave him alone for now. ",
+            "trad_fan": "Richard está dormindo fundo.{BTN}{PAGE}E melhor deixá-lo\nem paz por enquanto.            ",
+            "text_pt": "Richard está em sono profundo.{BTN}{PAGE}É melhor deixá-lo em paz\npor enquanto."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Richard is still sleeping. ",
+            "trad_fan": "Richard ainda dorme.   ",
+            "text_pt": "Richard ainda está dormindo."
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:80}",
+            "trad_fan": "Richard está bem, Chris.\nEle logo vai se recuperar. {W:80} ",
+            "text_pt": "Richard está bem, Chris.\nEle logo vai se recuperar.{W:80}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}{PAGE}{W:30}{W:40}",
+            "trad_fan": "Bem... {W:20}{PAGE}{W:30}Richard precisa de você. {W:40} ",
+            "text_pt": "Que bom.{W:20}{PAGE}{W:30}Richard precisa de você agora.{W:40}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:100}",
+            "trad_fan": "Quando Richard melhorar,  \niremos até você.     {W:100}",
+            "text_pt": "Assim que Richard melhorar,\nnós iremos atrás de você.{W:100}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:50}",
+            "trad_fan": "Rebecca. Você se sente\nbem com uma arma?    {W:70} ",
+            "text_pt": "Rebecca, sabe se virar\ncom uma arma?{W:70}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "Sim… {W:20} ",
+            "text_pt": "Sim…{W:20}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:80}",
+            "trad_fan": "Muito bem. Vou continuar\ninvestigando. {W:80}         ",
+            "text_pt": "Certo. Vou continuar\ninvestigando.{W:80}"
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:90}",
+            "trad_fan": "Tome cuidado, tá? {W:90}",
+            "text_pt": "Tome cuidado… está bem?{W:90}"
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:85}",
+            "trad_fan": "Esta sala possui vários tipos\nde equipamentos e produtos\nmédicos.{W:30}",
+            "text_pt": "Há vários equipamentos e\nmedicamentos nesta sala.{W:85}"
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:100}Let Rebecca treat your\nwounds? {YESNO}",
+            "trad_fan": "Posso tratar quase qualquer\nferimento.{W:80}{PAGE}Quer que eu cuide de você? {W:20}\n{YESNO}                ",
+            "text_pt": "Posso tratar quase qualquer\nferimento.{W:80}{PAGE}Quer que eu trate seus\nferimentos? {W:20}{YESNO}"
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "Sim, por favor. {W:20}    ",
+            "text_pt": "Sim, por favor.{W:20}"
+          },
+          {
+            "id": 10,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "Valeu. {W:20}",
+            "text_pt": "Obrigado.{W:20}"
+          },
+          {
+            "id": 11,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:150}",
+            "trad_fan": "Devem ter preços de\natacado. Maioria{W:75}{PAGE}dos materiais e\nremédios é da{W:50}{PAGE}empresa Umbrella. {W:25}",
+            "text_pt": "Há tantos suprimentos\ne produtos químicos aqui...{W:75}{PAGE}A maioria destes materiais\ne medicamentos{W:50}{PAGE}é da Umbrella.{W:25}"
+          },
+          {
+            "id": 12,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Umbrella? {W:30}",
+            "text_pt": "Umbrella?{W:30}"
+          },
+          {
+            "id": 13,
+            "phys_rank": 13,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:25}",
+            "trad_fan": "Nunca ouviu falar? {W:25}    ",
+            "text_pt": "Nunca ouviu falar?{W:25}"
+          },
+          {
+            "id": 14,
+            "phys_rank": 14,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:2}{W:86}{PAGE}{W:12}{W:135}",
+            "trad_fan": "{W:2}E a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam aqui a maior\nparte dos remédios, uma{W:75}{PAGE}especialidade de Raccoon City.{W:60}",
+            "text_pt": "{W:2}É a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam quase todos\nestes remédios aqui mesmo,{W:75}{PAGE}em Raccoon City.{W:60}"
+          },
+          {
+            "id": 15,
+            "phys_rank": 15,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:100}",
+            "trad_fan": "Mas não resta muito.\nTome cuidado. {W:100}                   ",
+            "text_pt": "Mas já não resta muito.\nTome cuidado.{W:100}"
+          },
+          {
+            "id": 16,
+            "phys_rank": 16,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:35}",
+            "trad_fan": "Cuidado, Chris. {W:35}",
+            "text_pt": "Cuidado, Chris.{W:35}"
+          },
+          {
+            "id": 17,
+            "phys_rank": 17,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:35}{PAGE}{W:5}{W:75}",
+            "trad_fan": "Não, tudo bem.{W:35}{PAGE}{W:5}Mas se algo acontecer comigo,\nconto com você.{W:60}{PAGE}{W:15}            ",
+            "text_pt": "Não, estou bem.{W:35}{PAGE}{W:5}Mas, se algo acontecer comigo,\nconto com você.{W:75}"
+          },
+          {
+            "id": 18,
+            "phys_rank": 18,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:35}{PAGE}{W:5}{W:120}",
+            "trad_fan": "Sem problema.{W:35}{PAGE}{W:5}Mas temos poucos\nmedicamentos.{W:60}{PAGE}Tome muito cuidado. {W:60}                          ",
+            "text_pt": "Pode deixar.{W:35}{PAGE}{W:5}Mas temos poucos\nmedicamentos.{W:60}{PAGE}Tome muito cuidado.{W:60}"
+          },
+          {
+            "id": 19,
+            "phys_rank": 19,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}{PAGE}{W:20}{W:35}Let Rebecca treat your\nwounds? {YESNO}",
+            "trad_fan": "Está bem?{W:30}{PAGE}{W:20}Quer tratamento?\n{W:35}{YESNO}     ",
+            "text_pt": "Você está bem?{W:30}{PAGE}{W:20}Precisa de tratamento?\n{W:35}{YESNO}"
+          },
+          {
+            "id": 20,
+            "phys_rank": 20,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:70}",
+            "trad_fan": "Bem, acabou. Não há mais\nremédios. {W:70}",
+            "text_pt": "É, acabou. Não há mais\nremédios.{W:70}"
+          },
+          {
+            "id": 21,
+            "phys_rank": 21,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:55}",
+            "trad_fan": "Não se arrisque. {W:55} ",
+            "text_pt": "Não se arrisque demais.{W:55}"
+          },
+          {
+            "id": 22,
+            "phys_rank": 22,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:60}",
+            "trad_fan": "Ele deve se recuperar\nrapidamente.{W:60}",
+            "text_pt": "Ele deve se recuperar\nlogo.{W:60}"
+          },
+          {
+            "id": 23,
+            "phys_rank": 23,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "...{W:20}",
+            "text_pt": "...{W:20}"
+          },
+          {
+            "id": 24,
+            "phys_rank": 24,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "...{W:20}",
+            "text_pt": "...{W:20}"
+          },
+          {
+            "id": 25,
+            "phys_rank": 25,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "Barry?{W:20}",
+            "text_pt": "Barry?{W:20}"
+          },
+          {
+            "id": 26,
+            "phys_rank": 26,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "Barry!?{W:20}",
+            "text_pt": "Barry!?{W:20}"
+          },
+          {
+            "id": 27,
+            "phys_rank": 27,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{OP2:0}Let Rebecca treat your\nwounds? {YESNO}",
+            "trad_fan": "{OP2:0}Deixar Rebecca cuidar dos\nferimentos? {YESNO}",
+            "text_pt": "{OP2:0}Deixar Rebecca tratar seus\nferimentos? {YESNO}"
+          },
+          {
+            "id": 28,
+            "phys_rank": 28,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{OP2:0}Rebecca has treated your\nwounds.{W:90}",
+            "trad_fan": "{OP2:0}Rebecca tratou seus\nferimentos.{W:90}",
+            "text_pt": "{OP2:0}Rebecca tratou seus\nferimentos.{W:90}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r101.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's nothing but cleaning\nproducts inside.{BTN}{PAGE}It smells faintly unpleasant.",
+            "trad_fan": "Só há produtos de\nlimpeza lá dentro.{BTN}{PAGE}O cheiro é bem desagradável. ",
+            "text_pt": "Só há produtos de limpeza\naqui dentro.{BTN}{PAGE}Há um odor levemente\ndesagradável."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A painting of the mansion,{BTN}{PAGE}illuminated by a bolt of\nlightning.",
+            "trad_fan": "Um quadro da mansão,\niluminada por um relâmpago{BTN}{PAGE}que corta o céu.",
+            "text_pt": "Uma pintura da mansão,{BTN}{PAGE}iluminada por um relâmpago."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There are wooden boxes here.\nThey're covered in bloodstains.",
+            "trad_fan": "São caixas de madeira.{BTN}{PAGE}Estão cobertas de sangue. ",
+            "text_pt": "Há caixas de madeira aqui.{BTN}{PAGE}Estão cobertas de manchas\nde sangue."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It looks like this one's been\ndead for several hours.",
+            "trad_fan": "Parece que ele está       \nmorto há algumas horas.      ",
+            "text_pt": "Parece que este aqui está\nmorto há várias horas."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r102.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Just some old furniture.",
+            "trad_fan": "Apenas móveis velhos.        ",
+            "text_pt": "Apenas alguns móveis velhos."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's some kerosene here.{BTN}{PAGE}You could use it to refill a\ncontainer, if you had one.",
+            "trad_fan": "Há querosene.{BTN}{PAGE}Você pode usá-lo para\nencher seu cantil, se você{BTN}{PAGE}tiver um.     ",
+            "text_pt": "Há querosene aqui.{BTN}{PAGE}Daria para encher um\nrecipiente, se tivesse um."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Not a single drop of kerosene\nremains.",
+            "trad_fan": "Não resta uma gota de\nquerosene.",
+            "text_pt": "Não resta uma única gota\nde querosene."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "About half of the kerosene\nstill remains.",
+            "trad_fan": "Resta cerca da metade do\nquerosene.",
+            "text_pt": "Ainda resta cerca da metade\ndo querosene."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's only a little bit of\nkerosene left.",
+            "trad_fan": "Resta muito pouco\nquerosene.",
+            "text_pt": "Resta só um pouco de\nquerosene."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's still plenty of\nkerosene left.",
+            "trad_fan": "Ainda há bastante\nquerosene.",
+            "text_pt": "Ainda há bastante querosene."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r103.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The corpse of your comrade,\nKenneth. {BTN}{PAGE}It looks like his throat's been\ntorn out. ",
+            "trad_fan": "O corpo do companheiro,\nKenneth.{BTN}{PAGE}A garganta foi\narrancada.   ",
+            "text_pt": "O cadáver do seu companheiro,\nKenneth.{BTN}{PAGE}Parece que sua garganta\nfoi dilacerada."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "An eerie picture of the\nmansion decorates the wall. ",
+            "trad_fan": "Uma imagem sinistra da\nmansão decora a parede.",
+            "text_pt": "Um quadro sinistro da mansão\ndecora a parede."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The candlestick shines coldly\nin the moonlight. ",
+            "trad_fan": "O lustre brilha friamente\nsob a luz do luar.",
+            "text_pt": "O castiçal brilha friamente\nsob a luz da lua."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's an elevator here.{BTN}{PAGE}It doesn't look like you can\naccess it from this floor. ",
+            "trad_fan": "Há um elevador.{BTN}{PAGE}Você não pode acessá-lo\ndeste andar. ",
+            "text_pt": "Há um elevador aqui.{BTN}{PAGE}Parece que não é possível\nacessá-lo deste andar."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Better report back to Wesker...",
+            "trad_fan": "Melhor avisar\nWesker...",
+            "text_pt": "É melhor avisar Wesker..."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The corpse of your comrade,\nKenneth. {BTN}{PAGE}It looks like he's holding\nsomething. ",
+            "trad_fan": "O corpo do seu colega,\nKenneth.{BTN}{PAGE}Parece que ele tem algo\nna mão. ",
+            "text_pt": "O cadáver do seu companheiro,\nKenneth.{BTN}{PAGE}Parece que ele está\nsegurando algo."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r105.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{OPA:7}{OPD:3,0,1}There's an indentation where\nthe emblem used to be. {OP14}{OP13}{OP10}",
+            "trad_fan": "{OPA:7}{OPD:3,0,1}Há uma cavidade\nno local onde estava{BTN}{PAGE}o emblema. {OP14}{OP13}{OP10}",
+            "text_pt": "{OPA:7}{OPD:3,0,1}Há um encaixe onde ficava\no emblema.{OP14}{OP13}{OP10}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{OPA:8}{OPD:3,0,1}A picture of two knights\nstriking each other. The short{BTN}{PAGE}sword has been thrust into the\nbreast of one knight, while the{BTN}{PAGE}long sword has pierced the\nhead of the other. {OP14}{OP13}{OP10}",
+            "trad_fan": "{OPA:8}{OPD:3,0,1}Um quadro mostra dois\ncavaleiros em combate.{BTN}{PAGE}A espada curta está cravada\nno peito de um cavaleiro,{BTN}{PAGE}enquanto a espada longa\natravessa a cabeça{BTN}{PAGE}do outro.{OP14}{OP13}{OP10}",
+            "text_pt": "{OPA:8}{OPD:3,0,1}Um quadro de dois cavaleiros\ngolpeando um ao outro.{BTN}{PAGE}A espada curta crava-se no\npeito de um cavaleiro,{BTN}{PAGE}e a espada longa atravessa\na cabeça do outro.{OP14}{OP13}{OP10}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "“When the two have run each\n{X:70}other through, the path to your{BTN}{PAGE}destiny will open.” ",
+            "trad_fan": "“Quando os dois se\n{X:70}atravessarem, o caminho para{BTN}{PAGE}seu destino se abrirá”.",
+            "text_pt": "“Quando os dois atravessarem\n{X:70}um ao outro, o caminho para{BTN}{PAGE}o seu destino se abrirá.”"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A large, filth-encrusted jar. ",
+            "trad_fan": "Um grande jarro sujo.",
+            "text_pt": "Um grande vaso incrustado\nde sujeira."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The only movement is the\nsilent flicker of the candle's{BTN}{PAGE}flame. ",
+            "trad_fan": "O único movimento visível:\na oscilação silenciosa da{BTN}{PAGE}chama das velas. ",
+            "text_pt": "O único movimento é o\ntremeluzir silencioso da{BTN}{PAGE}chama da vela."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Better report back to Wesker...",
+            "trad_fan": "Melhor avisar\nWesker...",
+            "text_pt": "É melhor avisar Wesker..."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There are bloodstains on the\nfloor. Hope these didn't come{BTN}{PAGE}from your friends... ",
+            "trad_fan": "Há sangue no piso.{BTN}{PAGE}Espero que não seja de\num dos seus amigos...",
+            "text_pt": "Há manchas de sangue no chão.{BTN}{PAGE}Tomara que não seja de um\ndos seus companheiros..."
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Barry is examining the\nbloodstains. ",
+            "trad_fan": "Barry examina o sangue.",
+            "text_pt": "Barry está examinando as\nmanchas de sangue."
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Better check this place out\nfirst... ",
+            "trad_fan": "Melhor verificar este\nlugar primeiro...",
+            "text_pt": "É melhor investigar este\nlugar primeiro..."
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "“When the two have run each\n{X:70}other through, the path to your{BTN}{PAGE}destiny will open.” {BTN}{PAGE}It looks like you can turn the\ngears inside the clock.{BTN}{PAGE}Try it?\n{YESNO}{BR2:d,ffff}",
+            "trad_fan": "“Quando as duas espadas\n{X:70}atravessarem os cavaleiros,{BTN}{PAGE}o caminho para seu destino\nse abrirá”.{BTN}{PAGE}Parece que você pode girar as\nengrenagens{BTN}{PAGE}do relógio.{BTN}{PAGE}Tentar?\n{YESNO}{BR2:d,ffff}",
+            "text_pt": "“Quando os dois atravessarem\n{X:70}um ao outro, o caminho para{BTN}{PAGE}o seu destino se abrirá.”{BTN}{PAGE}Parece que é possível girar as\nengrenagens do relógio.{BTN}{PAGE}Tentar?\n{YESNO}{BR2:d,ffff}"
+          },
+          {
+            "id": 10,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Nothing happens. Maybe it's\ngot something to do with the{BTN}{PAGE}helmet, shield, armor, and\nsword decorations. ",
+            "trad_fan": "Nada acontece.{BTN}{PAGE}Talvez os adornos do elmo,\nescudo, armadura e espada{BTN}{PAGE}tenham algum efeito.",
+            "text_pt": "Nada acontece. Talvez tenha\nrelação com os adornos de{BTN}{PAGE}elmo, escudo, armadura e\nespada."
+          },
+          {
+            "id": 11,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Turn in which direction?\n{CHOICE}Right {CHOICE}Left {CHOICE}Leave it{BTN}",
+            "trad_fan": "Girar em qual sentido?\n{CHOICE}Direita {CHOICE}Esquerda {CHOICE}Cancelar{BTN}",
+            "text_pt": "Girar em qual direção?\n{CHOICE}Direita {CHOICE}Esquerda {CHOICE}Deixar{BTN}"
+          },
+          {
+            "id": 12,
+            "phys_rank": 13,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Keep turning?\n{YESNO}",
+            "trad_fan": "Continuar girando?\n{YESNO}",
+            "text_pt": "Continuar girando?\n{YESNO}"
+          },
+          {
+            "id": 13,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": false,
+            "terminated": true,
+            "orig": "{PAGE}Turn which gear?\n{CHOICE}Small {CHOICE}Large {CHOICE}Leave it{BTN}",
+            "trad_fan": "{PAGE}Girar qual engrenagem?\n{CHOICE}A menor {CHOICE}A maior {CHOICE}Nada{BTN}",
+            "text_pt": "{PAGE}Girar qual engrenagem?\n{CHOICE}Pequena {CHOICE}Grande {CHOICE}Deixar{BTN}"
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Uma sala de jantar...{W:30}",
+            "text_pt": "Uma sala de jantar...{W:30}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:50}",
+            "trad_fan": "Venha ver\nisto.                  {W:50}",
+            "text_pt": "Venha dar uma olhada nisto.{W:50}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "O que é isto?         {W:20}",
+            "text_pt": "O que é isso?{W:20}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:15}",
+            "trad_fan": "Sangue...  {W:15}",
+            "text_pt": "Sangue...{W:15}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:10}",
+            "trad_fan": "Jill, {W:10}",
+            "text_pt": "Jill,{W:10}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:120}",
+            "trad_fan": "tente encontrar outras\npistas.      {W:70}{PAGE}Vou examinar isto.   {W:50}",
+            "text_pt": "Veja se encontra outras\npistas.{W:70}{PAGE}Eu vou examinar isto.{W:50}"
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:50}",
+            "trad_fan": "Espero que esse não seja\no sangue do Chris.{W:50}",
+            "text_pt": "Espero que este não seja\no sangue do Chris.{W:50}"
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "Barry... {W:20}",
+            "text_pt": "Barry...{W:20}"
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:10}",
+            "trad_fan": "Barry! {W:10}",
+            "text_pt": "Barry!{W:10}"
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:15}",
+            "trad_fan": "O que foi?            {W:15}",
+            "text_pt": "O que houve?{W:15}"
+          },
+          {
+            "id": 10,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:35}",
+            "trad_fan": "Cuidado! Um monstro.  {W:35}",
+            "text_pt": "Cuidado! É um monstro!{W:35}"
+          },
+          {
+            "id": 11,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Deixe comigo.            {W:30}",
+            "text_pt": "Deixe comigo!{W:30}"
+          },
+          {
+            "id": 12,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:55}",
+            "trad_fan": "Mas que diabos é\nessa coisa !?                   {W:55}",
+            "text_pt": "Mas que diabos é\nessa coisa!?{W:55}"
+          },
+          {
+            "id": 13,
+            "phys_rank": 13,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:85}",
+            "trad_fan": "Encontrei Kenneth... morto\npor esse monstro...{W:85}",
+            "text_pt": "Kenneth também foi morto...\ntalvez por esta criatura.{W:85}"
+          },
+          {
+            "id": 14,
+            "phys_rank": 14,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:40}",
+            "trad_fan": "Vamos avisar Wesker.{W:40}",
+            "text_pt": "Vamos avisar o Wesker.{W:40}"
+          },
+          {
+            "id": 15,
+            "phys_rank": 15,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:45}",
+            "trad_fan": "Já está com medo?        {W:45}",
+            "text_pt": "Já está ficando com medo?{W:45}"
+          },
+          {
+            "id": 16,
+            "phys_rank": 16,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:25}",
+            "trad_fan": "Isso nem parece você.   {W:40}",
+            "text_pt": "Isso não é do seu feitio.{W:40}"
+          },
+          {
+            "id": 17,
+            "phys_rank": 17,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}",
+            "trad_fan": "Quem é?      {W:20}",
+            "text_pt": "Quem está aí?{W:20}"
+          },
+          {
+            "id": 18,
+            "phys_rank": 18,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:40}",
+            "trad_fan": "Ali ! Pare !             {W:40}",
+            "text_pt": "Ei, você! Parado!{W:40}"
+          },
+          {
+            "id": 19,
+            "phys_rank": 19,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:70}",
+            "trad_fan": "Afaste-se dele, Jill! Ele está\nlouco!{W:70}",
+            "text_pt": "Afaste-se dele, Jill!\nEle enlouqueceu!{W:70}"
+          },
+          {
+            "id": 20,
+            "phys_rank": 20,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:40}",
+            "trad_fan": "Mas o que...          {W:40}",
+            "text_pt": "Mas que diabos...?{W:40}"
+          },
+          {
+            "id": 21,
+            "phys_rank": 21,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:45}",
+            "trad_fan": "Vamos avisar Wesker sobre\nisso.{W:55}",
+            "text_pt": "Vamos avisar o Wesker\nsobre isso.{W:55}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r106.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x70f5993c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A Chinese-style urn. ",
+            "trad_fan": "Uma urna chinesa.",
+            "text_pt": "Uma urna em estilo chinês."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A Chinese-style urn. ",
+            "trad_fan": "Uma urna chinesa.",
+            "text_pt": "Uma urna em estilo chinês."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A heavy-looking pitcher. ",
+            "trad_fan": "Um vaso que parece pesado.",
+            "text_pt": "Um jarro de aparência pesada."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "An oil painting in a large\nframe. {BTN}{PAGE}The paint is dried and\ncracked. ",
+            "trad_fan": "Um quadro em uma moldura\nenorme.{BTN}{PAGE}A pintura está seca e\nrachada.",
+            "text_pt": "Uma pintura a óleo em uma\ngrande moldura.{BTN}{PAGE}A tinta está ressecada e\nrachada."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "An oil painting in a large\nframe. {BTN}{PAGE}It's been well-preserved, and\nthe people in it are still vividly{BTN}{PAGE}depicted. ",
+            "trad_fan": "Um quadro em uma grande\nmoldura.{BTN}{PAGE}A tela está bem conservada\ne as figuras mantêm{BTN}{PAGE}suas cores originais.",
+            "text_pt": "Uma pintura a óleo em uma\ngrande moldura.{BTN}{PAGE}Está bem conservada, e as\npessoas nela ainda são{BTN}{PAGE}retratadas com vivacidade."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "You can't make anything out\nthrough the darkness and fog. ",
+            "trad_fan": "Não dá para ver nada\npor causa da neblina e{BTN}{PAGE}da escuridão.              ",
+            "text_pt": "Não dá para enxergar nada em\nmeio à escuridão e à neblina."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Better finish searching the\nhall first... ",
+            "trad_fan": "Melhor terminar de procurar\nno salão primeiro...",
+            "text_pt": "É melhor terminar de vasculhar\no salão primeiro..."
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It's too dangerous to open this\ndoor... ",
+            "trad_fan": "Não devo abrir esta porta,\né perigoso demais...",
+            "text_pt": "É perigoso demais abrir\nesta porta..."
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "I have to hurry! ",
+            "trad_fan": "Preciso me apressar…  ",
+            "text_pt": "Preciso me apressar!"
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There are octagonal\nindentations to the right and{BTN}{PAGE}left of the door. ",
+            "trad_fan": "Há cavidades\noctogonais à direita e à{BTN}{PAGE}esquerda da porta. ",
+            "text_pt": "Há encaixes octogonais à\ndireita e à esquerda{BTN}{PAGE}da porta."
+          },
+          {
+            "id": 10,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's something about that\nother indentation... ",
+            "trad_fan": "Esta cavidade tem algo\nde estranho... ",
+            "text_pt": "Há algo naquele outro\nencaixe..."
+          },
+          {
+            "id": 11,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The two emblems fit neatly\ninto the door. {BTN}{PAGE}Open it? {YESNO} ",
+            "trad_fan": "Os dois emblemas se encaixam\nperfeitamente na porta.{BTN}{PAGE}Abrir?\n{YESNO}",
+            "text_pt": "Os dois emblemas se encaixam\nperfeitamente na porta.{BTN}{PAGE}Abri-la?\n{YESNO}"
+          },
+          {
+            "id": 12,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Wonder what's on the other\nside of this door... ",
+            "trad_fan": "Imagino o que há do\noutro lado da porta... ",
+            "text_pt": "O que será que há do outro\nlado desta porta...?"
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Todos estão bem? {W:40}       ",
+            "text_pt": "Estão todos bem?{W:40}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "",
+            "text_pt": ""
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Barry? Onde ele está? {W:60} ",
+            "text_pt": "Barry? Onde ele está?{W:60}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Está...   {W:60}",
+            "text_pt": "Ele...{W:60}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "",
+            "text_pt": ""
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Nada.  {W:40}",
+            "text_pt": "Nada.{W:40}"
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "O que foi isso?                {W:60}",
+            "text_pt": "O que foi isso?{W:60}"
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Vou verificar. {W:60}     ",
+            "text_pt": "Eu vou verificar.{W:60}"
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Certo. Jill e eu ficaremos\naqui protegendo a área.{W:60}{PAGE}{W:30}",
+            "text_pt": "Certo. Jill e eu ficaremos\nno salão por precaução.{W:90}"
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Chris... {W:60}",
+            "text_pt": "Chris...{W:60}"
+          },
+          {
+            "id": 10,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Cuidado. {W:60}",
+            "text_pt": "Tome cuidado.{W:60}"
+          },
+          {
+            "id": 11,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Sim. {W:35}",
+            "text_pt": "Pode deixar.{W:35}"
+          },
+          {
+            "id": 12,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Conto com você para descobrir\nde onde veio o tiro, Chris.{W:70}{PAGE}{W:30}",
+            "text_pt": "Conto com você para descobrir\nde onde veio o tiro, Chris.{W:100}"
+          },
+          {
+            "id": 13,
+            "phys_rank": 13,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Certo, Wesker. {W:40}",
+            "text_pt": "Entendido, Wesker.{W:40}"
+          },
+          {
+            "id": 14,
+            "phys_rank": 14,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Wesker! ? Jill  !? {W:60}",
+            "text_pt": "Wesker!? Jill!?{W:60}"
+          },
+          {
+            "id": 15,
+            "phys_rank": 15,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Onde eles foram...? {W:60}    ",
+            "text_pt": "Para onde eles foram...?{W:60}"
+          },
+          {
+            "id": 16,
+            "phys_rank": 16,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Que lugar é este?                     {W:60}",
+            "text_pt": "Que lugar é este?{W:60}"
+          },
+          {
+            "id": 17,
+            "phys_rank": 17,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Definitivamente não é uma\ncasa comum.{W:75}",
+            "text_pt": "Definitivamente não é uma\ncasa comum.{W:75}"
+          },
+          {
+            "id": 18,
+            "phys_rank": 18,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Wesker, onde está Chris?  {W:75}",
+            "text_pt": "Wesker, onde está o Chris?{W:75}"
+          },
+          {
+            "id": 19,
+            "phys_rank": 19,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Jill, pare! {W:30}",
+            "text_pt": "Pare, Jill!{W:30}"
+          },
+          {
+            "id": 20,
+            "phys_rank": 20,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Você não deve voltar\npara lá. {W:60}",
+            "text_pt": "Você não vai querer voltar\nlá para fora.{W:60}"
+          },
+          {
+            "id": 21,
+            "phys_rank": 21,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Mas precisamos encontrá-lo. {W:30}",
+            "text_pt": "Mas precisamos encontrá-lo!{W:30}"
+          },
+          {
+            "id": 22,
+            "phys_rank": 22,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "O que foi isso?                {W:30}",
+            "text_pt": "O que foi isso?{W:30}"
+          },
+          {
+            "id": 23,
+            "phys_rank": 23,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Chris...? {W:30}",
+            "text_pt": "Chris...?{W:30}"
+          },
+          {
+            "id": 24,
+            "phys_rank": 24,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Não... {W:30}",
+            "text_pt": "Não...{W:30}"
+          },
+          {
+            "id": 25,
+            "phys_rank": 25,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Jill, vá ver o que é isso.{W:60}",
+            "text_pt": "Jill, vá verificar o que foi.{W:60}"
+          },
+          {
+            "id": 26,
+            "phys_rank": 26,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Eu vou com ela.    {W:30}",
+            "text_pt": "Eu vou com ela.{W:30}"
+          },
+          {
+            "id": 27,
+            "phys_rank": 27,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Chris e eu passamos por muita\ncoisa juntos. {W:60}",
+            "text_pt": "Chris e eu já passamos por\nmuita coisa juntos.{W:60}"
+          },
+          {
+            "id": 28,
+            "phys_rank": 28,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Vou proteger a área.       {W:60}",
+            "text_pt": "Vou proteger esta área.{W:60}"
+          },
+          {
+            "id": 29,
+            "phys_rank": 29,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Fiquem atentos!         {W:30}",
+            "text_pt": "Fiquem atentos!{W:30}"
+          },
+          {
+            "id": 30,
+            "phys_rank": 30,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "",
+            "text_pt": ""
+          },
+          {
+            "id": 31,
+            "phys_rank": 31,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Wesker!  {W:60}",
+            "text_pt": "Wesker!{W:60}"
+          },
+          {
+            "id": 32,
+            "phys_rank": 32,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Jill, me ajude a encontrá-lo.{W:90}",
+            "text_pt": "Jill, ajude-me a procurá-lo.{W:90}"
+          },
+          {
+            "id": 33,
+            "phys_rank": 33,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": " Fique no hall?          {W:60}",
+            "text_pt": "Vamos ficar neste salão?{W:60}"
+          },
+          {
+            "id": 34,
+            "phys_rank": 34,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Boa ideia.  {W:40}",
+            "text_pt": "Boa ideia.{W:40}"
+          },
+          {
+            "id": 35,
+            "phys_rank": 35,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Barry. {W:60}",
+            "text_pt": "Barry.{W:60}"
+          },
+          {
+            "id": 36,
+            "phys_rank": 36,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Novidades, Jill!?    {W:60}",
+            "text_pt": "Achou alguma coisa, Jill?{W:60}"
+          },
+          {
+            "id": 37,
+            "phys_rank": 37,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Não há nada. {W:25}",
+            "text_pt": "Nada.{W:25}"
+          },
+          {
+            "id": 38,
+            "phys_rank": 38,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "O que está acontecendo? {W:60}",
+            "text_pt": "O que está acontecendo aqui?{W:60}"
+          },
+          {
+            "id": 39,
+            "phys_rank": 39,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Não entendo.           {W:60}",
+            "text_pt": "Não consigo entender.{W:60}"
+          },
+          {
+            "id": 40,
+            "phys_rank": 40,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Nem eu.       {W:60}",
+            "text_pt": "Nem eu.{W:60}"
+          },
+          {
+            "id": 41,
+            "phys_rank": 41,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Chris e agora Wesker.       {W:60}",
+            "text_pt": "Primeiro o Chris, agora\no Wesker.{W:60}"
+          },
+          {
+            "id": 42,
+            "phys_rank": 42,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Pouco podemos fazer.                   {W:60}",
+            "text_pt": "Bem, não há muito o que\nfazer.{W:60}"
+          },
+          {
+            "id": 43,
+            "phys_rank": 43,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Podemos procurá-lo      \nseparados.  {W:100}",
+            "text_pt": "Vamos procurá-lo\nseparadamente.{W:100}"
+          },
+          {
+            "id": 44,
+            "phys_rank": 44,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Vou voltar para a sala de     \njantar. {W:60}",
+            "text_pt": "Vou verificar a sala de\njantar de novo.{W:60}"
+          },
+          {
+            "id": 45,
+            "phys_rank": 45,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Certo, vou tentar a porta do   \noutro lado.   {W:60}",
+            "text_pt": "Certo, vou tentar a porta\ndo outro lado.{W:60}"
+          },
+          {
+            "id": 46,
+            "phys_rank": 46,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Esta mansão é enorme.{W:60}",
+            "text_pt": "Esta mansão é enorme.{W:60}"
+          },
+          {
+            "id": 47,
+            "phys_rank": 47,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "E fácil se perder aqui.\nVamos começar pelo{W:60}{PAGE}andar térreo.{W:40}",
+            "text_pt": "É fácil se perder aqui.\nVamos começar pelo{W:60}{PAGE}1º andar.{W:40}"
+          },
+          {
+            "id": 48,
+            "phys_rank": 48,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Ah, quase esqueci.    {W:60}",
+            "text_pt": "Ah, quase me esqueci.{W:60}"
+          },
+          {
+            "id": 49,
+            "phys_rank": 49,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Tenho uma gazua.              {W:60}",
+            "text_pt": "É uma gazua.{W:60}"
+          },
+          {
+            "id": 50,
+            "phys_rank": 50,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Vai ser mais útil para você. {W:60}",
+            "text_pt": "Você fará melhor uso dela.{W:60}"
+          },
+          {
+            "id": 51,
+            "phys_rank": 51,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "",
+            "text_pt": ""
+          },
+          {
+            "id": 52,
+            "phys_rank": 52,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Obrigada. Talvez eu precise.        {W:60}",
+            "text_pt": "Obrigada. Talvez eu precise.{W:60}"
+          },
+          {
+            "id": 53,
+            "phys_rank": 53,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Se acontecer alguma coisa,           {W:70}{PAGE}nos vemos neste hall.        {W:50}",
+            "text_pt": "Escute, se acontecer algo,{W:70}{PAGE}vamos nos encontrar neste\nsalão.{W:50}"
+          },
+          {
+            "id": 54,
+            "phys_rank": 54,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "nos vemos neste hall.        {W:60}",
+            "text_pt": "Nos vemos neste salão.{W:60}"
+          },
+          {
+            "id": 55,
+            "phys_rank": 55,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Entendeu? {W:60}",
+            "text_pt": "Entendido?{W:60}"
+          },
+          {
+            "id": 56,
+            "phys_rank": 56,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "OK. {W:60}",
+            "text_pt": "Certo.{W:60}"
+          },
+          {
+            "id": 57,
+            "phys_rank": 57,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Barry. {W:15}",
+            "text_pt": "Barry.{W:15}"
+          },
+          {
+            "id": 58,
+            "phys_rank": 58,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Jill. Alguma novidade?     {W:60}",
+            "text_pt": "Jill. Alguma boa notícia?{W:60}"
+          },
+          {
+            "id": 59,
+            "phys_rank": 59,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Além de eu estar           {W:40}",
+            "text_pt": "Além de eu ainda estar{W:40}"
+          },
+          {
+            "id": 60,
+            "phys_rank": 60,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Não estamos exatamente\nseguros aqui. {W:60}            ",
+            "text_pt": "Não dá para dizer que aqui\nseja muito mais seguro.{W:60}"
+          },
+          {
+            "id": 61,
+            "phys_rank": 61,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Precisamos proteger o caminho\naté a saída.{W:60}",
+            "text_pt": "É melhor garantirmos uma\nrota de fuga primeiro.{W:60}"
+          },
+          {
+            "id": 62,
+            "phys_rank": 62,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Deve haver uma porta\nnos fundos.{W:60}",
+            "text_pt": "Deve haver uma porta dos\nfundos em algum lugar.{W:60}"
+          },
+          {
+            "id": 63,
+            "phys_rank": 63,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Certo. Vamos nos separar\nde novo.   {W:60}",
+            "text_pt": "Certo. Vamos nos separar\nde novo.{W:60}"
+          },
+          {
+            "id": 64,
+            "phys_rank": 64,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Ei, espere um minuto!\nVeja o que encontrei. {W:60}",
+            "text_pt": "Ei, espere um segundo!\nVeja o que encontrei.{W:60}"
+          },
+          {
+            "id": 65,
+            "phys_rank": 65,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "O quê? {W:60}",
+            "text_pt": "O quê?{W:60}"
+          },
+          {
+            "id": 66,
+            "phys_rank": 66,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Granadas.    {W:60}",
+            "text_pt": "Uma latinha efervescente!{W:60}"
+          },
+          {
+            "id": 67,
+            "phys_rank": 67,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Essas 'coisas' não vão\ngostar disto.{W:60}",
+            "text_pt": "Vai derreter e acalmar\naquelas coisas.{W:60}"
+          },
+          {
+            "id": 68,
+            "phys_rank": 68,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "é sua.{W:60}",
+            "text_pt": "É sua.{W:60}"
+          },
+          {
+            "id": 69,
+            "phys_rank": 69,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Espero que jamais precise\nusar isso.       {W:60}",
+            "text_pt": "Espero que você não precise\nusar isso.{W:60}"
+          },
+          {
+            "id": 70,
+            "phys_rank": 70,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "E você?  {W:60}",
+            "text_pt": "E você?{W:60}"
+          },
+          {
+            "id": 71,
+            "phys_rank": 71,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Fique tranquila. Estou em\nboa companhia.        {W:100}",
+            "text_pt": "Não se preocupe. Gosto da\nparceria que temos aqui...{W:100}"
+          },
+          {
+            "id": 72,
+            "phys_rank": 72,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Obrigado, vou pegar.       {W:60}",
+            "text_pt": "Entendi... Obrigada,\nvou levar.{W:60}"
+          },
+          {
+            "id": 73,
+            "phys_rank": 73,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Tchau.  {W:60}",
+            "text_pt": "Até mais.{W:60}"
+          },
+          {
+            "id": 74,
+            "phys_rank": 74,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Tchau {W:30}",
+            "text_pt": "Tchau.{W:30}"
+          },
+          {
+            "id": 75,
+            "phys_rank": 75,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Tchau.  {W:60}",
+            "text_pt": "Até mais.{W:60}"
+          },
+          {
+            "id": 76,
+            "phys_rank": 76,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Tchau {W:30}",
+            "text_pt": "Até logo.{W:30}"
+          },
+          {
+            "id": 77,
+            "phys_rank": 77,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30}",
+            "text_pt": "Restam apenas três membros\ndos S.T.A.R.S. agora:{W:70}"
+          },
+          {
+            "id": 78,
+            "phys_rank": 78,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "O capitão Wesker, Jill e\neu.{W:60}",
+            "text_pt": "O capitão Wesker, Jill\ne eu.{W:60}"
+          },
+          {
+            "id": 79,
+            "phys_rank": 79,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Não sabemos onde\nBarry foi parar...{W:60}",
+            "text_pt": "Não sabemos onde Barry\nfoi parar...{W:60}"
+          },
+          {
+            "id": 80,
+            "phys_rank": 80,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30}",
+            "text_pt": "Restam apenas três membros\ndos S.T.A.R.S. agora:{W:70}"
+          },
+          {
+            "id": 81,
+            "phys_rank": 81,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "O capitão Wesker, Barry e\neu.{W:60}",
+            "text_pt": "O capitão Wesker, Barry\ne eu.{W:60}"
+          },
+          {
+            "id": 82,
+            "phys_rank": 82,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Não sabemos onde\nChris foi parar... {W:60}",
+            "text_pt": "Não sabemos onde Chris\nfoi parar...{W:60}"
+          },
+          {
+            "id": 83,
+            "phys_rank": 83,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Conto com você para descobrir\nde onde veio o tiro, Jill.{W:70}{PAGE}{W:40}",
+            "text_pt": "Conto com você para descobrir\nde onde veio o tiro, Jill.{W:110}"
+          },
+          {
+            "id": 84,
+            "phys_rank": 84,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Sem problema, Wesker.{W:25}",
+            "text_pt": "Pode deixar, Wesker.{W:25}"
+          },
+          {
+            "id": 85,
+            "phys_rank": 85,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "",
+            "text_pt": ""
+          },
+          {
+            "id": 86,
+            "phys_rank": 86,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Entendo... {W:60}",
+            "text_pt": "Entendo...{W:60}"
+          },
+          {
+            "id": 87,
+            "phys_rank": 87,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Certo. Sigam juntos.              {W:60}",
+            "text_pt": "Certo. Continuem juntos.{W:60}"
+          },
+          {
+            "id": 88,
+            "phys_rank": 88,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Tá. {W:60}",
+            "text_pt": "Certo.{W:60}"
+          },
+          {
+            "id": 89,
+            "phys_rank": 89,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "ainda viva nesta\n“casa de loucos“? Não. {W:50}            ",
+            "text_pt": "viva nesta “casa de loucos”?\nNão.{W:50}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r107.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x70f5993c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "“Woman Drawing Water”",
+            "trad_fan": "“Mulher tirando água“    ",
+            "text_pt": "“Mulher Tirando Água”"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A portrait hangs on the wall.{BTN}{PAGE}It almost seems like it's\nwatching you...",
+            "trad_fan": "Há um retrato pendurado no\nmuro{BTN}{PAGE}Parece até que ele te\nobserva... ",
+            "text_pt": "Há um retrato na parede.{BTN}{PAGE}Quase parece que ele está\nobservando você..."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Portraits and photographs\ndecorate the wall.{BTN}{PAGE}It looks like they could come\nto life at any moment.",
+            "trad_fan": "Retratos e fotografias\ndecoram a parede.{BTN}{PAGE}São tão realistas que parecem\nganhar vida a qualquer momento.                                    ",
+            "text_pt": "Retratos e fotografias\ndecoram a parede.{BTN}{PAGE}Parece que podem ganhar vida\na qualquer momento."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "An old photograph sits in a\nframe. Maybe this person was{BTN}{PAGE}connected to the mansion\nsomehow...",
+            "trad_fan": "Há uma fotografia antiga\nemoldurada.{BTN}{PAGE}Talvez seja de alguém\nligado à mansão...",
+            "text_pt": "Uma foto antiga emoldurada.{BTN}{PAGE}Talvez esta pessoa tivesse\nalguma ligação com a mansão..."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "An eerie picture of the\nmansion.",
+            "trad_fan": "Uma imagem sinistra da\nmansão.",
+            "text_pt": "Um quadro sinistro da\nmansão."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's nothing of use here.",
+            "trad_fan": "Não há nada útil aqui.",
+            "text_pt": "Não há nada útil aqui."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Various art supplies.",
+            "trad_fan": "Vários materiais de arte.               ",
+            "text_pt": "Vários materiais de arte."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r108.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Various sculptures and bits of\npottery.",
+            "trad_fan": "Várias esculturas e\npedaços de cerâmica. ",
+            "text_pt": "Várias esculturas e peças\nde cerâmica."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of the mansion\nsuspended in darkness.",
+            "trad_fan": "Uma imagem da mansão\nsuspensa na escuridão.",
+            "text_pt": "Um quadro da mansão\nsuspensa na escuridão."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's nothing here but a\nbunch of ornamental plates.",
+            "trad_fan": "São apenas alguns pratos\ndecorativos.",
+            "text_pt": "Não há nada aqui além de\nvários pratos decorativos."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r109.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It's full of dirty water.{BTN}{PAGE}Remove the plug? {YESNO}",
+            "trad_fan": "Está cheio de água suja.{BTN}{PAGE}Retirar o ralo?\n{YESNO}",
+            "text_pt": "Está cheia de água suja.{BTN}{PAGE}Retirar o tampão?\n{YESNO}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It doesn't look like it's been\nserviced in a while.",
+            "trad_fan": "Parece que não recebem\nmanutenção há muito tempo.               ",
+            "text_pt": "Parece que não recebe\nmanutenção há um bom tempo."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It looks like the water still\nworks.",
+            "trad_fan": "Parece que ainda há\nágua corrente.   ",
+            "text_pt": "Parece que a água ainda\nfunciona."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of the mansion\nagainst the setting sun.",
+            "trad_fan": "Uma imagem da mansão\nao pôr do sol.",
+            "text_pt": "Um quadro da mansão contra\no pôr do sol."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a knight mounted\non a horse.",
+            "trad_fan": "Um cavaleiro em seu cavalo.",
+            "text_pt": "Um quadro de um cavaleiro\nmontado a cavalo."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "You can't go back.",
+            "trad_fan": "Você não pode voltar\npor aqui.",
+            "text_pt": "Não é possível voltar."
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Barry! {W:30}",
+            "text_pt": "Barry!{W:30}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Essa foi por pouco.{W:60}{PAGE}Você quase virou recheio\nde sanduíche. {W:80}          ",
+            "text_pt": "Essa foi por pouco.{W:60}{PAGE}Mais um segundo e você teria\nvirado recheio de sanduíche!{W:80}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Sério,{W:40}{PAGE}valeu.{W:50}",
+            "text_pt": "Pois é...{W:40}{PAGE}Obrigada.{W:50}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Mas Barry, você disse que\nvoltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas,\nnão foi?{W:60}{PAGE}Que bom ver você, mas\no que faz aqui?{W:75}",
+            "text_pt": "Mas Barry, você não disse que\nvoltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas?{W:60}{PAGE}Ainda bem que veio, mas\no que faz por aqui?{W:75}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Eu só queria verificar\numa coisa. {W:98}       ",
+            "text_pt": "Ah, eu só queria verificar\numa coisa.{W:98}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Certo, vamos continuar\nprocurando Wesker e Chris.{W:80}",
+            "text_pt": "Enfim, vamos voltar a procurar\npor Wesker e Chris.{W:80}"
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Valeu Barry. {W:28}",
+            "text_pt": "Obrigada, Barry.{W:28}"
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Não foi nada.{W:30}",
+            "text_pt": "Não foi nada.{W:30}"
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Eu te devo uma. {W:35}                ",
+            "text_pt": "Eu te devo uma.{W:35}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r10a.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's nothing on the shelf.",
+            "trad_fan": "Não há nada na estante.",
+            "text_pt": "Não há nada na estante."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "This picture has been burnt\nin several places.{BTN}{PAGE}You can't make out what it\nused to be.",
+            "trad_fan": "O quadro foi queimado em\nvários pontos.{BTN}{PAGE}Não dá para saber o que\nele mostrava.",
+            "text_pt": "Este quadro foi queimado em\nvários pontos.{BTN}{PAGE}Não dá para distinguir o que\nele retratava."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The doorknob looks like it's\nready to fall apart.{BTN}{PAGE}Go through anyway?\n{YESNO}",
+            "trad_fan": "A maçaneta deve quebrar.{BTN}{PAGE}Passar mesmo assim?\n{YESNO}",
+            "text_pt": "A maçaneta parece prestes\na se quebrar.{BTN}{PAGE}Passar mesmo assim?\n{YESNO}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The doorknob is broken.\nYou can't pass through. ",
+            "trad_fan": "A maçaneta quebrou.\nVocê não pode passar.",
+            "text_pt": "A maçaneta está quebrada.\nNão é possível passar."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The doorknob has been\nrepaired. ",
+            "trad_fan": "A maçaneta foi\nconsertada.",
+            "text_pt": "A maçaneta foi consertada."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r10b.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x70f5993c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A tomb engraved with the\npicture of an angel.{BTN}{PAGE}There's an indentation in the\nshape of an arrowhead.",
+            "trad_fan": "Uma tumba com um\nanjo gravado.{BTN}{PAGE}Há uma cavidade em\nforma de ponta de flecha. ",
+            "text_pt": "Um túmulo com a gravura\nde um anjo.{BTN}{PAGE}Há um encaixe em formato\nde ponta de flecha."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A book is fitted perfectly in\nthe indentation.",
+            "trad_fan": "Um livro está bem\nencaixado na cavidade.      ",
+            "text_pt": "Há um livro encaixado\nperfeitamente na cavidade."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The following inscription is\ncarved into the indentation:{BTN}{PAGE}“An eye for an eye, a tooth\n{X:70}for a tooth”",
+            "trad_fan": "Esta inscrição está\ngravada na cavidade:{BTN}{PAGE}“Olho por olho dente por dente”                ",
+            "text_pt": "A seguinte inscrição está\nentalhada na cavidade:{BTN}{PAGE}“Olho por olho,\n{X:70}dente por dente”"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A stone statue with a hole\nwhere the eyes should be.",
+            "trad_fan": "Uma estátua de pedra com\nfuros no lugar dos olhos. ",
+            "text_pt": "Uma estátua de pedra com\ncavidades no lugar dos olhos."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The mask fits perfectly.",
+            "trad_fan": "A máscara encaixa\nperfeitamente.  ",
+            "text_pt": "A máscara se encaixa\nperfeitamente."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A stone statue with a hole\nwhere the nose should be.",
+            "trad_fan": "Uma estátua de pedra com um\nfuro no lugar do nariz. ",
+            "text_pt": "Uma estátua de pedra com uma\ncavidade no lugar do nariz."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The mask fits perfectly.",
+            "trad_fan": "A máscara encaixa\nperfeitamente.  ",
+            "text_pt": "A máscara se encaixa\nperfeitamente."
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A stone statue with a hole\nwhere the mouth should be.",
+            "trad_fan": "Uma estátua de pedra com um\nfuro no lugar da boca. ",
+            "text_pt": "Uma estátua de pedra com uma\ncavidade no lugar da boca."
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The mask fits perfectly.",
+            "trad_fan": "A máscara encaixa\nperfeitamente.  ",
+            "text_pt": "A máscara se encaixa\nperfeitamente."
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A stone statue with holes\nwhere the eyes, nose, and{BTN}{PAGE}mouth should be.",
+            "trad_fan": "Uma estátua de pedra com\nburacos nos olhos, nariz{BTN}{PAGE}e boca.",
+            "text_pt": "Uma estátua de pedra com\ncavidades no lugar dos olhos,{BTN}{PAGE}do nariz e da boca."
+          },
+          {
+            "id": 10,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The mask fits perfectly.",
+            "trad_fan": "A máscara encaixa\nperfeitamente.  ",
+            "text_pt": "A máscara se encaixa\nperfeitamente."
+          },
+          {
+            "id": 11,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It won't fit in the indentation\nas is.",
+            "trad_fan": "Não cabe na\ncavidade.                  ",
+            "text_pt": "Não vai encaixar na cavidade\ndeste jeito."
+          },
+          {
+            "id": 12,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's something inside the\ncoffin.",
+            "trad_fan": "Há algo dentro do\ncaixão.",
+            "text_pt": "Há algo dentro do caixão."
+          },
+          {
+            "id": 13,
+            "phys_rank": 13,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's something here.",
+            "trad_fan": "Há algo aqui\ndentro.",
+            "text_pt": "Há algo aqui."
+          },
+          {
+            "id": 14,
+            "phys_rank": 14,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's a switch.\nPress it?{YESNO}",
+            "trad_fan": "Há um interruptor.\nApertar? {YESNO}            ",
+            "text_pt": "Há um interruptor.\nApertar? {YESNO}"
+          },
+          {
+            "id": 15,
+            "phys_rank": 15,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "This isn't the time to be doing\nthat!",
+            "trad_fan": "Não é hora! ",
+            "text_pt": "Não é hora para fazer isso!"
+          },
+          {
+            "id": 16,
+            "phys_rank": 16,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's nothing else here.",
+            "trad_fan": "Não há mais nada aqui. ",
+            "text_pt": "Não há mais nada aqui."
+          },
+          {
+            "id": 17,
+            "phys_rank": 17,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A crumbling tombstone.\nThere's no name or inscription.",
+            "trad_fan": "Uma lápide deteriorada.{BTN}{PAGE}Não há nome nem\ninscrição.",
+            "text_pt": "Uma lápide em ruínas.\nNão há nome nem inscrição."
+          },
+          {
+            "id": 18,
+            "phys_rank": 18,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The flames are dancing wildly.",
+            "trad_fan": "As chamas dançam\nintensamente.    ",
+            "text_pt": "As chamas dançam\nfreneticamente."
+          },
+          {
+            "id": 19,
+            "phys_rank": 19,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The flames are burning higher\nand higher.{BTN}{PAGE}It looks as if they'll overtake\nyou any minute now...",
+            "trad_fan": "As chamas sobem.        {BTN}{PAGE}Faltam só segundos   \naté alcançarem você...",
+            "text_pt": "As chamas sobem cada vez\nmais alto.{BTN}{PAGE}Parece que vão alcançar você\na qualquer instante..."
+          },
+          {
+            "id": 20,
+            "phys_rank": 20,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The chain is moving… Where\ncould it lead?",
+            "trad_fan": "A corrente se move.\nOnde ela leva?",
+            "text_pt": "A corrente está se movendo…\nAonde será que ela leva?"
+          },
+          {
+            "id": 21,
+            "phys_rank": 21,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The switch inside the coffin\nhas begun to operate.",
+            "trad_fan": "O interruptor dentro do\ncaixão foi acionado.                ",
+            "text_pt": "O interruptor dentro do caixão\ncomeçou a funcionar."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r10c.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The lid on this water pump is\nopen. {BTN}{PAGE}Pump the water?\n{YESNO}{BR2:1,ffff}",
+            "trad_fan": "A tampa da bomba d'água\nestá aberta.{BTN}{PAGE}Bombear a água?\n{YESNO}{BR2:1,ffff}{RAW:0000}{RAW:0000}{RAW:0000}{RAW:0000}{RAW:0000}{RAW:0000}{RAW:0000}{RAW:0000}",
+            "text_pt": "A tampa desta bomba d'água\nestá aberta.{BTN}{PAGE}Bombear a água?\n{YESNO}{BR2:1,ffff}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{PAGE}Turn the switch to which\ncolor? {CHOICE}Red {CHOICE}Green {CHOICE}Leave it{BTN}",
+            "trad_fan": "{PAGE}Colocar o interruptor em qual\ncor?\n{CHOICE}Vermelho{CHOICE}Verde{CHOICE}Não tocar{BTN}",
+            "text_pt": "{PAGE}Mudar o seletor para qual cor?\n{CHOICE}Vermelho {CHOICE}Verde {CHOICE}Deixar{BTN}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "You don't need to use this\nanymore.",
+            "trad_fan": "Você não precisa mais disso.",
+            "text_pt": "Você não precisa mais usar\nisto."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The water is already being\npumped.{BTN}{PAGE}Stop pumping?\n{YESNO}",
+            "trad_fan": "A água já está sendo\nbombeada.{BTN}{PAGE}Parar de bombear?\n{YESNO}          ",
+            "text_pt": "A água já está sendo\nbombeada.{BTN}{PAGE}Parar de bombear?\n{YESNO}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It looks like the pumping\ncaused it to wither.",
+            "trad_fan": "Parece que o bombeamento a\nfez murchar.    ",
+            "text_pt": "Parece que o bombeamento\na fez murchar."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It has no effect.",
+            "trad_fan": "Sem efeito.  ",
+            "text_pt": "Não surtiu efeito."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r10d.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{OPA:1}{OPD:3,0,1}There's an inscription here:{BTN}{PAGE}“A tiger glowing with blue\n{X:70}and yellow light” {OP14}{OP13}{OP10}",
+            "trad_fan": "{OPA:1}{OPD:3,0,1}Há uma inscrição:{BTN}{PAGE}“Um tigre radiante de \n{X:70}luz azul e amarela”. {OP14}{OP13}{OP10}",
+            "text_pt": "{OPA:1}{OPD:3,0,1}Há uma inscrição aqui:{BTN}{PAGE}“Um tigre brilhando com\n{X:70}luz azul e amarela”{OP14}{OP13}{OP10}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r10e.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The door is stuck on\nsomething and won't budge.",
+            "trad_fan": "A porta está presa em algo\ne não se move.                ",
+            "text_pt": "A porta está presa em algo\ne não se move."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The shelf is full of high-\nproof liquor.",
+            "trad_fan": "Esta estante está cheia\nde bebidas fortes.",
+            "text_pt": "A estante está cheia de\nbebidas fortes."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Clothes and various bits of\njunk are scattered everywhere.",
+            "trad_fan": "Roupas e vários objetos\nestão dispersos. ",
+            "text_pt": "Roupas e várias quinquilharias\nestão espalhadas por todo lado."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It's full of empty beer bottles\nand other junk.{BTN}{PAGE}You detect an unpleasant,{BTN}{PAGE}moldy smell emanating from\nit.",
+            "trad_fan": "A mesa está coberta de\ngarrafas vazias e lixo.{BTN}{PAGE}Um forte cheiro de mofo\nvem dali.",
+            "text_pt": "Está cheio de garrafas de\ncerveja vazias e entulho.{BTN}{PAGE}Um cheiro desagradável de\nmofo emana dali."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The door is stuck on\nsomething and won't budge.",
+            "trad_fan": "A porta está presa em algo\ne não se move.                ",
+            "text_pt": "A porta está presa em algo\ne não se move."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r10f.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A wooden counter made of\noak. It gives off a pleasant{BTN}{PAGE}aroma, like fine wine. ",
+            "trad_fan": "Um balcão de carvalho.{BTN}{PAGE}Tem um aroma agradável,\ncomo um bom vinho.",
+            "text_pt": "Um balcão de madeira de\ncarvalho.{BTN}{PAGE}Exala um aroma agradável,\ncomo o de um bom vinho."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": " ",
+            "trad_fan": " ",
+            "text_pt": " "
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "An expensive-looking grand\npiano. ",
+            "trad_fan": "Luxuoso piano de cauda. ",
+            "text_pt": "Um luxuoso piano de cauda."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's something written in\nthe corner of the picture:{BTN}{PAGE}“Commemorating the\n{X:70}completion of the mansion...” ",
+            "trad_fan": "Há algo escrito no canto\ndo quadro:{BTN}{PAGE}“Em memória da conclusão\n{X:70}da construção da{BTN}{PAGE}mansão...”",
+            "text_pt": "Há algo escrito no canto\ndo quadro:{BTN}{PAGE}“Em comemoração à conclusão\n{X:70}da mansão...”"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Have her practice the piano?\n{YESNO}",
+            "trad_fan": "Pedir para tocar piano   ?\n{YESNO}",
+            "text_pt": "Pedir que ela pratique piano?\n{YESNO}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Rebecca has a look of concern\nin her eyes. ",
+            "trad_fan": "Rebecca parece um pouco   \ntensa.   ",
+            "text_pt": "Rebecca tem um olhar de\npreocupação."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Rebecca is practicing the\npiano. ",
+            "trad_fan": "Rebecca toca piano.    ",
+            "text_pt": "Rebecca está praticando\nno piano."
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Sou eu, Chris. {W:30}   ",
+            "text_pt": "Sou eu, Chris.{W:30}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:25}",
+            "trad_fan": "Rebecca! {W:25}",
+            "text_pt": "Rebecca!{W:25}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:70}",
+            "trad_fan": "Parecia a Sonata ao       \nLuar.          {W:70}",
+            "text_pt": "Isso parecia a\n“Sonata ao Luar”.{W:70}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:70}",
+            "trad_fan": "Ah, é a “Sonata ao Luar“. {W:70}              ",
+            "text_pt": "Ah, é a “Sonata ao Luar”.{W:70}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Sou eu, Chris. {W:30}   ",
+            "text_pt": "Sou eu, Chris.{W:30}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:25}",
+            "trad_fan": "Bem? {W:25}   ",
+            "text_pt": "Você está bem?{W:25}"
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:90}",
+            "trad_fan": "Sim. Preciso superar\nminha tristeza. {W:90}      ",
+            "text_pt": "Sim. Preciso superar\na minha tristeza.{W:90}"
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:50}",
+            "trad_fan": "E a Sonata ao Luar.{W:70}",
+            "text_pt": "É a “Sonata ao Luar”.{W:70}"
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Você sabe tocar?   {W:30}",
+            "text_pt": "Você sabe tocar?{W:30}"
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:40}",
+            "trad_fan": "O que foi isso? {W:40}               ",
+            "text_pt": "O que foi isso?{W:40}"
+          },
+          {
+            "id": 10,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:70}",
+            "trad_fan": "Minha interpretação não é\nperfeita. {W:70}   ",
+            "text_pt": "Minha interpretação está um\npouco enferrujada.{W:70}"
+          },
+          {
+            "id": 11,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Let Rebecca practice?\n{W:45}{YESNO}",
+            "trad_fan": "Preciso praticar um pouco.\n{W:45}{YESNO}",
+            "text_pt": "Deixar Rebecca praticar?\n{W:45}{YESNO}"
+          },
+          {
+            "id": 12,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:70}",
+            "trad_fan": "Ok... mas não se esqueça do\nresto. {W:70}  ",
+            "text_pt": "Certo... mas não se distraia\ndemais.{W:70}"
+          },
+          {
+            "id": 13,
+            "phys_rank": 13,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:45}",
+            "trad_fan": "Não, não se preocupe. {W:45} ",
+            "text_pt": "Não, não se preocupe.{W:45}"
+          },
+          {
+            "id": 14,
+            "phys_rank": 14,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:80}",
+            "trad_fan": "Melhor nos                \nconcentrarmos na busca.       {W:80}",
+            "text_pt": "É melhor nos concentrarmos\nna busca.{W:80}"
+          },
+          {
+            "id": 15,
+            "phys_rank": 15,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Tem razão. {W:30}   ",
+            "text_pt": "Tem razão.{W:30}"
+          },
+          {
+            "id": 16,
+            "phys_rank": 16,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Rebecca...? {W:30}",
+            "text_pt": "Rebecca...?{W:30}"
+          },
+          {
+            "id": 17,
+            "phys_rank": 17,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:60}",
+            "trad_fan": "Eu sei, eu sei. Só mais\num pouco... {W:60}        ",
+            "text_pt": "Eu sei, eu sei. Só mais\num pouco...{W:60}"
+          },
+          {
+            "id": 18,
+            "phys_rank": 18,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:40}",
+            "trad_fan": "Chris! Chris! {W:40}",
+            "text_pt": "Chris! Chris!{W:40}"
+          },
+          {
+            "id": 19,
+            "phys_rank": 19,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Acho que está bom. {W:30}     ",
+            "text_pt": "Acho que peguei o jeito.{W:30}"
+          },
+          {
+            "id": 20,
+            "phys_rank": 20,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:40}",
+            "trad_fan": "Nada melhor que praticar.{W:40}",
+            "text_pt": "A prática leva à perfeição.{W:40}"
+          },
+          {
+            "id": 21,
+            "phys_rank": 21,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "O que é isso…? {W:30}        ",
+            "text_pt": "O que é isso…?{W:30}"
+          },
+          {
+            "id": 22,
+            "phys_rank": 22,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:30}",
+            "trad_fan": "Foi para lá? {W:30}{PAGE}Sim. {W:20}     ",
+            "text_pt": "Vai entrar aí?{W:30}{PAGE}Vou.{W:20}"
+          },
+          {
+            "id": 23,
+            "phys_rank": 23,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:45}",
+            "trad_fan": "Tome cuidado, Chris. {W:45}",
+            "text_pt": "Tome cuidado, Chris.{W:45}"
+          },
+          {
+            "id": 24,
+            "phys_rank": 24,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{OP2:0}Let Rebecca practice?\n{YESNO}",
+            "trad_fan": "{OP2:0}Deixar Rebecca praticar?\n{YESNO} ",
+            "text_pt": "{OP2:0}Deixar Rebecca praticar?\n{YESNO}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r111.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's nothing in the drawer.",
+            "trad_fan": "Não há nada na gaveta.",
+            "text_pt": "Não há nada na gaveta."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's some kind of internal\norgan inside.{BTN}{PAGE}You can't tell whether it came\nfrom a human or an animal.",
+            "trad_fan": "Há uma espécie de órgão\naqui dentro.{BTN}{PAGE}Não dá para saber se veio\nde um humano ou animal.",
+            "text_pt": "Há algum tipo de órgão\ninterno aqui dentro.{BTN}{PAGE}Não dá para saber se veio\nde um humano ou de um animal."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Delete Message",
+            "trad_fan": "Apagar mensagem      ",
+            "text_pt": "Apagar mensagem"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "An elaborately fashioned\nglobe.",
+            "trad_fan": "Um globo muito detalhado.",
+            "text_pt": "Um globo terrestre ricamente\ndetalhado."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Could this be a telescope?\nIt looks to be pretty old.",
+            "trad_fan": "Será um telescópio?{BTN}{PAGE}O objeto parece bem antigo. ",
+            "text_pt": "Seria isto um telescópio?\nParece ser bem antigo."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A portrait of a woman with a\nsad look in her eyes.",
+            "trad_fan": "O retrato de uma mulher de\nolhar triste. ",
+            "text_pt": "O retrato de uma mulher com\num olhar triste."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r112.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A large bird cage.{BTN}{PAGE}There's a dead raven inside.",
+            "trad_fan": "Uma grande gaiola.{BTN}{PAGE}Há um corvo morto lá\ndentro. ",
+            "text_pt": "Uma grande gaiola.{BTN}{PAGE}Há um corvo morto lá dentro."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's a corpse, collapsed\non the floor like it was{BTN}{PAGE}an instant death.{BTN}{PAGE}What the hell happened in\nthis mansion?",
+            "trad_fan": "Há um cadáver no chão.\nParece ter sido eletrocutado.{BTN}{PAGE}Droga, o que aconteceu\nnesta mansão?",
+            "text_pt": "Há um cadáver caído no chão,\ncomo se tivesse tido{BTN}{PAGE}uma morte instantânea.{BTN}{PAGE}Que diabos aconteceu nesta\nmansão?"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r114.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A boiler. The humidity has\ncaused it to rust. ",
+            "trad_fan": "Uma caldeira.{BTN}{PAGE}Está enferrujada por causa\nda umidade.",
+            "text_pt": "Uma caldeira. A umidade a\ndeixou enferrujada."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A rusty cart.{BTN}{PAGE}It's tangled in the ivy and\ndoesn't look like it'll move. ",
+            "trad_fan": "Uma carroça enferrujada.{BTN}{PAGE}Está coberta de hera e\ndificilmente voltará a rodar.",
+            "text_pt": "Um carrinho enferrujado.{BTN}{PAGE}Está preso na hera e não\nparece que vá se mover."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's some kerosene here.\nYou could use it to refill a{BTN}{PAGE}container, if you had one. ",
+            "trad_fan": "Há querosene.{BTN}{PAGE}Você pode usá-lo para\nencher seu cantil, se você{BTN}{PAGE}tiver um.     ",
+            "text_pt": "Há querosene aqui.{BTN}{PAGE}Daria para encher um\nrecipiente, se tivesse um."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's still plenty of\nkerosene left. ",
+            "trad_fan": "Ainda há bastante\nquerosene.",
+            "text_pt": "Ainda há bastante querosene."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "About half of the kerosene\nstill remains. ",
+            "trad_fan": "Resta cerca da metade do\nquerosene.",
+            "text_pt": "Ainda resta cerca da metade\ndo querosene."
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's only a little bit of\nkerosene left. ",
+            "trad_fan": "Resta muito pouco\nquerosene.",
+            "text_pt": "Resta só um pouco de\nquerosene."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Not a single drop of kerosene\nremains. ",
+            "trad_fan": "Não resta uma gota de\nquerosene.",
+            "text_pt": "Não resta uma única gota\nde querosene."
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Nothing's happening. ",
+            "trad_fan": "Nada acontece.",
+            "text_pt": "Nada acontece."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r115.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{SE:1,25}The door won't open!",
+            "trad_fan": "{SE:1,25}A porta não abre! ",
+            "text_pt": "{SE:1,25}A porta não abre!"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{SE:1,25}The door won't open!",
+            "trad_fan": "{SE:1,25}A porta não abre! ",
+            "text_pt": "{SE:1,25}A porta não abre!"
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Meu Deus... o que foi que\neu fiz? {W:60} ",
+            "text_pt": "Meu Deus... O que foi que\neu fiz agora?{W:60}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Wesker… Barry… Socorro… {W:60}    ",
+            "text_pt": "Wesker! Barry! Socorro!{W:60}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Jill… Está aí…? {W:60}  ",
+            "text_pt": "Jill! Você está aí!?{W:60}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Barry!? Tire-me daqui!\nA porta está presa.{W:100}",
+            "text_pt": "Barry!? Me tire daqui!\nA porta está emperrada!{W:100}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Afaste-se…… {W:60}  ",
+            "text_pt": "Afaste-se!{W:60}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Segure minha mão… {W:50}",
+            "text_pt": "Segure a minha mão!{W:50}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r116.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{SE:1,25}The door won't budge.",
+            "trad_fan": "{SE:1,25}Porta emperrada! ",
+            "text_pt": "{SE:1,25}A porta não se move."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Picture stands and bronze\nstatues.{BTN}{PAGE}There's nothing of interest\nhere.",
+            "trad_fan": "Cavaletes e estátuas de\nbronze.{BTN}{PAGE}Não há nada interessante aqui. ",
+            "text_pt": "Cavaletes e estátuas de\nbronze.{BTN}{PAGE}Não há nada de interessante\naqui."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There are traces of something\nburnt here.{BTN}{PAGE}An acrid smell permeates the\nair.",
+            "trad_fan": "Algo queimou aqui.{BTN}{PAGE}Um cheiro acre enche o ar. ",
+            "text_pt": "Há vestígios de algo queimado\naqui.{BTN}{PAGE}Um cheiro acre impregna o ar."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A well-polished silver pitcher.",
+            "trad_fan": "Uma jarra de prata\nmuito bem polida. ",
+            "text_pt": "Um jarro de prata bem polido."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r117.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The title is written as follows:{BTN}{PAGE}“Bring the light of truth to\n{X:70}the three spirits”",
+            "trad_fan": "O título diz:{BTN}{PAGE}“Leve a luz da verdade aos\n{X:70}três espíritos”.",
+            "text_pt": "O título diz o seguinte:{BTN}{PAGE}“Traga a luz da verdade aos\n{X:70}três espíritos”"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a valiant wearing\na bracelet.{BTN}{PAGE}It's set in yellow stained\nglass.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem de um bravo com\nbracelete.{BTN}{PAGE}Está em um vitral amarelo.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um bravo\nusando um bracelete.{BTN}{PAGE}Está em um vitral amarelo.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a sage wearing\na necklace.{BTN}{PAGE}It's set in red stained glass.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem de um sábio com\ncolar.{BTN}{PAGE}Está em um vitral vermelho.{BTN}{PAGE}Há um interruptor.\nApertar?{YESNO}   ",
+            "text_pt": "Um quadro de um sábio\nusando um colar.{BTN}{PAGE}Está em um vitral vermelho.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a saint wearing\na crown.{BTN}{PAGE}It's set in yellow stained\nglass.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem de um santo com\ncoroa.{BTN}{PAGE}Está em um vitral amarelo.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um santo\nusando uma coroa.{BTN}{PAGE}Está em um vitral amarelo.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a valiant wearing\na bracelet.{BTN}{PAGE}It's glowing with an orange\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do bravo com\nbracelete.{BTN}{PAGE}Brilha em laranja.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um bravo\nusando um bracelete.{BTN}{PAGE}Brilha com uma luz laranja.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a sage wearing\na necklace.{BTN}{PAGE}It's glowing with a crimson\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do sábio com\ncolar.{BTN}{PAGE}Brilha em escarlate.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um sábio\nusando um colar.{BTN}{PAGE}Brilha com uma luz carmesim.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a saint wearing\na crown.{BTN}{PAGE}It's glowing with an orange\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do santo com\ncoroa.{BTN}{PAGE}Brilha em laranja.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um santo\nusando uma coroa.{BTN}{PAGE}Brilha com uma luz laranja.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a valiant wearing\na bracelet.{BTN}{PAGE}It's glowing with a green\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do bravo com\nbracelete.{BTN}{PAGE}Brilha em verde.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um bravo\nusando um bracelete.{BTN}{PAGE}Brilha com uma luz verde.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a sage wearing\na necklace.{BTN}{PAGE}It's glowing with a purple\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do sábio com\ncolar.{BTN}{PAGE}Brilha em roxo.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um sábio\nusando um colar.{BTN}{PAGE}Brilha com uma luz roxa.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a saint wearing\na crown.{BTN}{PAGE}It's glowing with a green\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do santo com\ncoroa.{BTN}{PAGE}Brilha em verde.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um santo\nusando uma coroa.{BTN}{PAGE}Brilha com uma luz verde.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 10,
+            "phys_rank": 10,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a valiant wearing\na bracelet.{BTN}{PAGE}It's glowing with a pure white\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do bravo com\nbracelete.{BTN}{PAGE}Brilha em branco puro.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um bravo\nusando um bracelete.{BTN}{PAGE}Brilha com uma luz branca\npura.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 11,
+            "phys_rank": 11,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a sage wearing\na necklace.{BTN}{PAGE}It's glowing with a pure white\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do sábio com\ncolar.{BTN}{PAGE}Brilha em branco puro.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um sábio\nusando um colar.{BTN}{PAGE}Brilha com uma luz branca\npura.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 12,
+            "phys_rank": 12,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A picture of a saint wearing\na crown.{BTN}{PAGE}It's glowing with a pure white\nlight.{BTN}{PAGE}There's a switch here.\nPress it?{OP15}{YESNO}",
+            "trad_fan": "Imagem do santo com\ncoroa.{BTN}{PAGE}Brilha em branco puro.{BTN}{PAGE}Há um interruptor.\nApertar?{OP15}{YESNO}   ",
+            "text_pt": "Um quadro de um santo\nusando uma coroa.{BTN}{PAGE}Brilha com uma luz branca\npura.{BTN}{PAGE}Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 13,
+            "phys_rank": 13,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the valiant has\nreturned to its original color.",
+            "trad_fan": "O quadro do bravo voltou\nà cor original.",
+            "text_pt": "O quadro do bravo voltou\nà sua cor original."
+          },
+          {
+            "id": 14,
+            "phys_rank": 14,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the sage has\nreturned to its original color.",
+            "trad_fan": "O quadro do sábio voltou\nà cor original.",
+            "text_pt": "O quadro do sábio voltou\nà sua cor original."
+          },
+          {
+            "id": 15,
+            "phys_rank": 15,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the saint has\nreturned to its original color.",
+            "trad_fan": "O quadro do santo voltou\nà cor original.",
+            "text_pt": "O quadro do santo voltou\nà sua cor original."
+          },
+          {
+            "id": 16,
+            "phys_rank": 16,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the valiant has\nturned orange.",
+            "trad_fan": "O quadro do bravo ficou\nlaranja.",
+            "text_pt": "O quadro do bravo ficou\nlaranja."
+          },
+          {
+            "id": 17,
+            "phys_rank": 17,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the sage has\nturned a deep red.",
+            "trad_fan": "O quadro do sábio ficou\nvermelho.",
+            "text_pt": "O quadro do sábio ficou\nvermelho intenso."
+          },
+          {
+            "id": 18,
+            "phys_rank": 18,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the saint has\nturned orange.",
+            "trad_fan": "O quadro do santo ficou\nlaranja.",
+            "text_pt": "O quadro do santo ficou\nlaranja."
+          },
+          {
+            "id": 19,
+            "phys_rank": 19,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the valiant has\nturned green.",
+            "trad_fan": "O quadro do bravo ficou\nverde.",
+            "text_pt": "O quadro do bravo ficou\nverde."
+          },
+          {
+            "id": 20,
+            "phys_rank": 20,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the sage has\nturned purple.",
+            "trad_fan": "O quadro do sábio ficou\nroxo.",
+            "text_pt": "O quadro do sábio ficou\nroxo."
+          },
+          {
+            "id": 21,
+            "phys_rank": 21,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the saint has\nturned green.",
+            "trad_fan": "O quadro do santo ficou\nverde.",
+            "text_pt": "O quadro do santo ficou\nverde."
+          },
+          {
+            "id": 22,
+            "phys_rank": 22,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the valiant has\nturned pure white.",
+            "trad_fan": "O quadro do bravo ficou\nbranco.",
+            "text_pt": "O quadro do bravo ficou\nde um branco puro."
+          },
+          {
+            "id": 23,
+            "phys_rank": 23,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the sage has\nturned pure white.",
+            "trad_fan": "O quadro do sábio ficou\nbranco.",
+            "text_pt": "O quadro do sábio ficou\nde um branco puro."
+          },
+          {
+            "id": 24,
+            "phys_rank": 24,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The picture of the saint has\nturned pure white.",
+            "trad_fan": "O quadro do santo ficou\nbranco.",
+            "text_pt": "O quadro do santo ficou\nde um branco puro."
+          },
+          {
+            "id": 25,
+            "phys_rank": 25,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{OPA:7}“Lisa, protected by the three\n{X:70}spirits”{BTN}{PAGE}A picture of a woman wearing\na bracelet, a necklace, and{BTN}{PAGE}a crown.{BTN}{PAGE}There's a switch at the\nbottom of the picture.{BTN}{PAGE}Press it?{OP15}{YESNO}",
+            "trad_fan": "{OPA:7}“Lisa, protegida pelos três\n{X:70}espíritos”{BTN}{PAGE}Uma mulher com bracelete,\ncolar e coroa.{BTN}{PAGE}Há um interruptor abaixo\ndo quadro.{BTN}{PAGE}Apertar?\n{OP15}{YESNO}   ",
+            "text_pt": "{OPA:7}“Lisa, protegida pelos três\n{X:70}espíritos”{BTN}{PAGE}Um quadro de uma mulher\nusando bracelete, colar{BTN}{PAGE}e coroa.{BTN}{PAGE}Há um interruptor na parte\ninferior do quadro.{BTN}{PAGE}Apertar? {OP15}{YESNO}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r118.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Old boxes and stepladders lie\nneglected.",
+            "trad_fan": "Caixas velhas e\nescadinhas estão ao{BTN}{PAGE}abandono. ",
+            "text_pt": "Caixas velhas e escadas de\nmão estão largadas aqui."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's a lantern lying on top\nof the supplies.{BTN}{PAGE}The warm light makes you\nrelax.",
+            "trad_fan": "Há uma lanterna sobre as\ncaixas.{BTN}{PAGE}Sua luz quente é\nrelaxante.",
+            "text_pt": "Há um lampião sobre os\nsuprimentos.{BTN}{PAGE}Sua luz quente traz uma\nsensação relaxante."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It looks like you can refill\nyour fuel canteen with{BTN}{PAGE}kerosene.",
+            "trad_fan": "Parece que você pode\nencher seu cantil de{BTN}{PAGE}querosene     ",
+            "text_pt": "Parece que você pode encher\nseu cantil com querosene."
+          }
+        ]
+      }
+    }
+  },
+  "st1/r119.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{IF:4,47}{BR2:5,ffff}The contents are still intact.\nMaybe no one's been in here. ",
+            "trad_fan": "{IF:4,47}{BR2:5,ffff}Tudo está intacto.\nParece que ninguém entrou.        ",
+            "text_pt": "{IF:4,47}{BR2:5,ffff}O conteúdo ainda está intacto.\nTalvez ninguém tenha entrado."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{IF:4,47}{BR2:5,ffff}A collection of scientific\nbooks. Almost all of them are{BTN}{PAGE}biology-related. ",
+            "trad_fan": "{IF:4,47}{BR2:5,ffff}Uma coleção de livros\ncientíficos.{BTN}{PAGE}Quase todos tratam de\nbiologia.",
+            "text_pt": "{IF:4,47}{BR2:5,ffff}Uma coleção de livros\ncientíficos.{BTN}{PAGE}Quase todos são sobre\nbiologia."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{IF:4,47}{BR2:5,ffff}A collection of thick tomes.\nThere's books on everything{BTN}{PAGE}from genetics to statecraft. ",
+            "trad_fan": "{IF:4,47}{BR2:5,ffff}Uma coleção de livros\nvolumosos.{BTN}{PAGE}Tratam de assuntos como\ngenética e diplomacia.",
+            "text_pt": "{IF:4,47}{BR2:5,ffff}Uma coleção de tomos espessos.{BTN}{PAGE}Há livros de tudo, desde\ngenética até política."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{IF:4,47}{BR2:5,ffff}An old-fashioned telephone.\nThe cord has been cut. ",
+            "trad_fan": "{IF:4,47}{BR2:5,ffff}Um telefone antigo.\nO fio foi cortado.   ",
+            "text_pt": "{IF:4,47}{BR2:5,ffff}Um telefone antigo.\nO fio foi cortado."
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's a switch here.\nPress it?{OP15}{YESNO} ",
+            "trad_fan": "Há um interruptor.\nApertar? {OP15}{YESNO}             ",
+            "text_pt": "Há um interruptor aqui.\nApertar? {OP15}{YESNO}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It's too dark to see anything. ",
+            "trad_fan": "Está escuro demais para\nver alguma coisa.",
+            "text_pt": "Está escuro demais para\nver qualquer coisa."
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{W:20}{PAGE}{W:10}{W:30}",
+            "trad_fan": "Rebecca?!{W:30}{PAGE}Ela está lá em cima?{W:40}",
+            "text_pt": "Rebecca!?{W:30}{PAGE}Ela está lá em cima!?{W:40}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r11a.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "There's something written\nin the indentation:{BTN}{PAGE}“The defiler of the accursed\n{X:70}coffin”",
+            "trad_fan": "Há algo escrito\nna cavidade.{BTN}{PAGE}“O profanador do caixão\n{X:70}danado”     ",
+            "text_pt": "Há algo escrito no encaixe:{BTN}{PAGE}“O profanador do caixão\n{X:70}amaldiçoado”"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The crest fits perfectly in\nthe indentation. ",
+            "trad_fan": "O símbolo se encaixa\nperfeitamente na{BTN}{PAGE}cavidade. ",
+            "text_pt": "O brasão se encaixa\nperfeitamente na cavidade."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "{SE:1,25}It's locked.",
+            "trad_fan": "{SE:1,25}Está trancada. ",
+            "text_pt": "{SE:1,25}Está trancada."
+          }
+        ]
+      },
+      "12": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": " ",
+            "trad_fan": "O que um rádio dos S.T.A.R.S.\nfaz aqui? {W:60}         ",
+            "text_pt": "O que um rádio dos S.T.A.R.S.\nestá fazendo aqui?{W:60}"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "",
+            "trad_fan": "Espero que ainda\nfuncione. {W:50}         ",
+            "text_pt": "Espero que ainda funcione.{W:50}"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r11b.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Delete",
+            "trad_fan": "Apagar    ",
+            "text_pt": "Apagar"
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A selection of gardening\nsupplies.{BTN}{PAGE}There doesn't seem to be\nanything of use.",
+            "trad_fan": "Ferramentas de jardim.{BTN}{PAGE}Parece que não há nada\ninteressante aqui. ",
+            "text_pt": "Vários materiais de\njardinagem.{BTN}{PAGE}Não parece haver nada útil."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Assorted pots and a toolbox.",
+            "trad_fan": "Potes e caixas de ferramentas. ",
+            "text_pt": "Vasos variados e uma caixa\nde ferramentas."
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "“Use this to protect yourself\n{X:70}from that monster in chains{BTN}{PAGE}that can't be hurt by guns.\nI also fixed the doorknob to{BTN}{PAGE}make sure you can get away.”  \n                            -Wesker-",
+            "trad_fan": "“Isto vai protegê-lo do\n{X:70}monstro acorrentado que{BTN}{PAGE}resiste a balas. Também\nconsertei a maçaneta para{BTN}{PAGE}você poder sair.”\n{X:350}-Wesker-",
+            "text_pt": "“Use isto para se proteger\n{X:70}daquele monstro acorrentado{BTN}{PAGE}que armas não conseguem ferir.\nTambém consertei a maçaneta{BTN}{PAGE}para garantir sua fuga.”\n{X:350}-Wesker-"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "“Use this thing to protect\n{X:70}yourself from that{BTN}{PAGE}bullet-proof thing in chains.\nI went ahead and fixed that{BTN}{PAGE}piece of crap door, too.”\n                              -Barry-",
+            "trad_fan": "“Use-as quando estiver\n{X:70}em apuros.”     -Barry-                                                                    ",
+            "text_pt": "“Use isto para se proteger\n{X:70}daquela coisa acorrentada{BTN}{PAGE}à prova de balas. Aproveitei\ne consertei aquela droga{BTN}{PAGE}de porta também.”\n{X:350}-Barry-"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "“Use this to protect yourself\n{X:70}from that bullet-proof{BTN}{PAGE}monster in chains.”\n                            -Wesker-",
+            "trad_fan": "“Isto vai protegê-lo do\n{X:70}monstro acorrentado que{BTN}{PAGE}resiste a balas.”\n{X:350}-Wesker-",
+            "text_pt": "“Use isto para se proteger\n{X:70}daquele monstro acorrentado{BTN}{PAGE}à prova de balas.”\n{X:350}-Wesker-"
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "“Use this thing to protect\n{X:70}yourself from that{BTN}{PAGE}bullet-proof thing in chains.”\n                            -Barry-",
+            "trad_fan": "“Use-as quando estiver\n{X:70}em apuros.”     -Barry-                              ",
+            "text_pt": "“Use isto para se proteger\n{X:70}daquela coisa acorrentada{BTN}{PAGE}à prova de balas.”\n{X:350}-Barry-"
+          }
+        ]
+      }
+    }
+  },
+  "st1/r11c.dat": {
+    "in_disc1": true,
+    "in_disc2": true,
+    "slots": {
+      "11": {
+        "magic": "0x7052973c",
+        "entries": [
+          {
+            "id": 0,
+            "phys_rank": 0,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A collection of fancy dresses\nand tuxedos. {BTN}{PAGE}Bet you'd like to try one on. ",
+            "trad_fan": "Uma coleção de vestidos de\nfesta e de smokings. {BTN}{PAGE}Aposto que você quer\nexperimentar. ",
+            "text_pt": "Uma coleção de vestidos de\ngala e smokings.{BTN}{PAGE}Aposto que você gostaria de\nexperimentar um."
+          },
+          {
+            "id": 1,
+            "phys_rank": 1,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A comfy-looking sofa. No time\nto relax now, though... ",
+            "trad_fan": "Um sofá confortável.{BTN}{PAGE}Mas não é hora de\nrelaxar... ",
+            "text_pt": "Um sofá bem confortável.{BTN}{PAGE}Mas não há tempo para\nrelaxar agora..."
+          },
+          {
+            "id": 2,
+            "phys_rank": 2,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A street-type costume.{BTN}{PAGE}Put it on?\n{YESNO}",
+            "trad_fan": "Um terno social.{BTN}{PAGE}Vestir?\n{YESNO}",
+            "text_pt": "Um traje casual urbano.{BTN}{PAGE}Vestir?\n{YESNO}"
+          },
+          {
+            "id": 3,
+            "phys_rank": 3,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "Another S.T.A.R.S. uniform.{BTN}{PAGE}Put it on?\n{YESNO}",
+            "trad_fan": "Outro uniforme dos\nS.T.A.R.S.{BTN}{PAGE}Vestir?\n{YESNO}       ",
+            "text_pt": "Outro uniforme dos S.T.A.R.S.{BTN}{PAGE}Vestir?\n{YESNO}"
+          },
+          {
+            "id": 4,
+            "phys_rank": 4,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The default S.T.A.R.S.\nuniform.{BTN}{PAGE}Put it on?\n{YESNO}",
+            "trad_fan": "Uniforme padrão dos\nS.T.A.R.S.{BTN}{PAGE}Vestir?\n{YESNO}       ",
+            "text_pt": "O uniforme padrão dos\nS.T.A.R.S.{BTN}{PAGE}Vestir?\n{YESNO}"
+          },
+          {
+            "id": 5,
+            "phys_rank": 5,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It doesn't look like there's\nanything that would fit you{BTN}{PAGE}yet. ",
+            "trad_fan": "Não parece haver nada que\nsirva em você por enquanto.     ",
+            "text_pt": "Parece que ainda não há nada\nque sirva em você."
+          },
+          {
+            "id": 6,
+            "phys_rank": 6,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A set of army fatigues that\nlooks like it would fit you.{BTN}{PAGE}Put it on.\n{YESNO}",
+            "trad_fan": "Um uniforme que serviria\nem você.{BTN}{PAGE}Vestir?\n{YESNO}",
+            "text_pt": "Um uniforme militar que\nparece servir em você.{BTN}{PAGE}Vestir?\n{YESNO}"
+          },
+          {
+            "id": 7,
+            "phys_rank": 7,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "A set of casual clothes that\nlooks like it would fit you.{BTN}{PAGE}Put it on?\n{YESNO}",
+            "trad_fan": "Roupas casuais que podem\nservir em você.{BTN}{PAGE}Vestir?\n{YESNO}",
+            "text_pt": "Roupas casuais que parecem\nservir em você.{BTN}{PAGE}Vestir?\n{YESNO}"
+          },
+          {
+            "id": 8,
+            "phys_rank": 8,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "The default S.T.A.R.S.\nuniform.{BTN}{PAGE}Put it on?\n{YESNO}",
+            "trad_fan": "O uniforme básico dos\nS.T.A.R.S.{BTN}{PAGE}Vestir?\n{YESNO}",
+            "text_pt": "O uniforme padrão dos\nS.T.A.R.S.{BTN}{PAGE}Vestir?\n{YESNO}"
+          },
+          {
+            "id": 9,
+            "phys_rank": 9,
+            "shared_with": null,
+            "lead_zero": true,
+            "terminated": true,
+            "orig": "It doesn't look like there's\nanything that would fit you{BTN}{PAGE}yet. ",
+            "trad_fan": "Não parece haver nada que\nsirva em você por enquanto.     ",
+            "text_pt": "Parece que ainda não há nada\nque sirva em você."
+          }
+        ]
+      }
+    }
+  }
+}

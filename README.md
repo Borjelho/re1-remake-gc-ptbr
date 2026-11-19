@@ -9,9 +9,9 @@ Revisão completa e correção integral da tradução em Português do Brasil (P
 
 ## Status do Repositório
 
-Repositório inicializado. Próximas etapas planejadas:
+- [x] Inicialização do repositório e `.gitignore`
+- [x] Inclusão dos scripts de extração, revisão, empacotamento e validação (`scripts/`) e bancos de texto revisados (`texts/`)
 - [ ] Geração e validação dos patches para o Disco 1 e Disco 2 (versão USA)
-- [ ] Inclusão dos scripts de extração, revisão, empacotamento e validação
 - [ ] Documentação completa dos créditos da tradução original
 - [ ] Publicação do `CHANGELOG.md` detalhado com todas as correções
 - [ ] Guia passo a passo de aplicação do patch (PC / Dolphin / Wii / GameCube)

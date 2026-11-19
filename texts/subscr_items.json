@@ -1,0 +1,3770 @@
+{
+  "file": "subscr/subscr.dat",
+  "region": [
+    1073952,
+    1099296
+  ],
+  "magic": "0x7052973c",
+  "entries": [
+    {
+      "id": 0,
+      "phys_rank": 0,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Exit status screen ",
+      "trad_fan": "Sair da tela de status",
+      "text_pt": "Sair da tela de status"
+    },
+    {
+      "id": 1,
+      "phys_rank": 1,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "View files ",
+      "trad_fan": "Ver arquivos",
+      "text_pt": "Ver arquivos"
+    },
+    {
+      "id": 2,
+      "phys_rank": 2,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "View map ",
+      "trad_fan": "Ver mapa",
+      "text_pt": "Ver mapa"
+    },
+    {
+      "id": 3,
+      "phys_rank": 3,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "View items ",
+      "trad_fan": "Ver itens",
+      "text_pt": "Ver itens"
+    },
+    {
+      "id": 4,
+      "phys_rank": 4,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Use item ",
+      "trad_fan": "Usar um item",
+      "text_pt": "Utilizar item"
+    },
+    {
+      "id": 5,
+      "phys_rank": 5,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Equip weapon ",
+      "trad_fan": "Equipar arma",
+      "text_pt": "Equipar arma"
+    },
+    {
+      "id": 6,
+      "phys_rank": 6,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Unequip weapon ",
+      "trad_fan": "Retirar arma",
+      "text_pt": "Desequipar arma"
+    },
+    {
+      "id": 7,
+      "phys_rank": 7,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Equip defense item ",
+      "trad_fan": "Equipar um item de\ndefesa",
+      "text_pt": "Equipar item de defesa"
+    },
+    {
+      "id": 8,
+      "phys_rank": 8,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Unequip defense item ",
+      "trad_fan": "Retirar item de\ndefesa",
+      "text_pt": "Desequipar item de\ndefesa"
+    },
+    {
+      "id": 9,
+      "phys_rank": 9,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Examine item ",
+      "trad_fan": "Examinar item",
+      "text_pt": "Examinar item"
+    },
+    {
+      "id": 10,
+      "phys_rank": 10,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Combine items ",
+      "trad_fan": "Combinar itens",
+      "text_pt": "Combinar itens"
+    },
+    {
+      "id": 11,
+      "phys_rank": 11,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mix herbs ",
+      "trad_fan": "Misturar ervas",
+      "text_pt": "Misturar ervas"
+    },
+    {
+      "id": 12,
+      "phys_rank": 12,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Load ammo ",
+      "trad_fan": "Recarregar munição",
+      "text_pt": "Recarregar munição"
+    },
+    {
+      "id": 13,
+      "phys_rank": 13,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "unused mes ",
+      "trad_fan": "Msg. não usada",
+      "text_pt": "msg não usada"
+    },
+    {
+      "id": 14,
+      "phys_rank": 14,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's not necessary use\nthis now. ",
+      "trad_fan": "Uso desnecessário\nagora.",
+      "text_pt": "Não é necessário usar\nisto agora."
+    },
+    {
+      "id": 15,
+      "phys_rank": 15,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can't use this item\nas is. ",
+      "trad_fan": "Você não pode usar\neste item assim.",
+      "text_pt": "Você não pode usar este\nitem assim."
+    },
+    {
+      "id": 16,
+      "phys_rank": 16,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can't combine\nthem. ",
+      "trad_fan": "Impossível combinar.",
+      "text_pt": "Não é possível combinar\nestes itens."
+    },
+    {
+      "id": 17,
+      "phys_rank": 17,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Will you pour some\nkerosene into your fuel\ncanteen? ",
+      "trad_fan": "Deseja colocar\nquerosene em seu\ncantil?",
+      "text_pt": "Deseja colocar querosene\nno seu cantil?"
+    },
+    {
+      "id": 18,
+      "phys_rank": 18,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You filled kerosene\ninto your fuel canteen. ",
+      "trad_fan": "Você colocou querosene\nno cantil.",
+      "text_pt": "Você encheu seu cantil\ncom querosene."
+    },
+    {
+      "id": 19,
+      "phys_rank": 19,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's not a single\ndrop of kerosene left. ",
+      "trad_fan": "Não resta uma gota de\nquerosene.",
+      "text_pt": "Não resta uma única gota\nde querosene."
+    },
+    {
+      "id": 20,
+      "phys_rank": 20,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can't fill it\nanymore. ",
+      "trad_fan": "Cantil cheio.",
+      "text_pt": "Não cabe mais nada nele."
+    },
+    {
+      "id": 21,
+      "phys_rank": 21,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Only if I had something\nto light it with... ",
+      "trad_fan": "Preciso de algo\npara acender isto...",
+      "text_pt": "Se ao menos eu tivesse\ncomo acender isto…"
+    },
+    {
+      "id": 22,
+      "phys_rank": 22,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's no need to\ncombine them. ",
+      "trad_fan": "Impossível combinar.",
+      "text_pt": "Não há necessidade de\ncombiná-los."
+    },
+    {
+      "id": 23,
+      "phys_rank": 23,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{/C}Will you take the\n{GRN}{VAR:ffff}{/C}?",
+      "trad_fan": "{/C}Pegar este item:\n{GRN}{VAR:ffff}{/C} ?",
+      "text_pt": "{/C}Deseja pegar:\n{GRN}{VAR:ffff}{/C}?"
+    },
+    {
+      "id": 24,
+      "phys_rank": 24,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{/C}You got the\n{GRN}{VAR:ffff}{/C}.",
+      "trad_fan": "{/C}Item obtido:\n{GRN}{VAR:ffff}{/C}.",
+      "text_pt": "{/C}Você obteve:\n{GRN}{VAR:ffff}{/C}."
+    },
+    {
+      "id": 25,
+      "phys_rank": 25,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can't carry\nanymore items. ",
+      "trad_fan": "Não há espaço para\nmais itens.",
+      "text_pt": "Você não pode carregar\nmais itens."
+    },
+    {
+      "id": 26,
+      "phys_rank": 26,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{/C}Will you set the\n{GRN}{VAR:ffff}{/C}?",
+      "trad_fan": "{/C}Guardar item:\n{GRN}{VAR:ffff}{/C} ?",
+      "text_pt": "{/C}Deseja colocar:\n{GRN}{VAR:ffff}{/C}?"
+    },
+    {
+      "id": 27,
+      "phys_rank": 27,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Switch the item. ",
+      "trad_fan": "Trocar itens.",
+      "text_pt": "Trocar o item."
+    },
+    {
+      "id": 28,
+      "phys_rank": 28,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's nothing\nunusual. ",
+      "trad_fan": "Nada de incomum.",
+      "text_pt": "Não há nada de incomum."
+    },
+    {
+      "id": 29,
+      "phys_rank": 29,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Select your weapon. ",
+      "trad_fan": "Escolher arma.",
+      "text_pt": "Selecione sua arma."
+    },
+    {
+      "id": 30,
+      "phys_rank": 30,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Unequip your defense\nitem. ",
+      "trad_fan": "Retirar item de\ndefesa.",
+      "text_pt": "Desequipar item de\ndefesa."
+    },
+    {
+      "id": 31,
+      "phys_rank": 31,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Files collected in the\nmansion.\nFolder 1 ",
+      "trad_fan": "Arquivos encontrados\nna Mansão.\nPasta 1",
+      "text_pt": "Arquivos coletados na\nMansão.\nPasta 1"
+    },
+    {
+      "id": 32,
+      "phys_rank": 32,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Files collected in the\nmansion.\nFolder 2 ",
+      "trad_fan": "Arquivos encontrados\nna Mansão.\nPasta 2",
+      "text_pt": "Arquivos coletados na\nMansão.\nPasta 2"
+    },
+    {
+      "id": 33,
+      "phys_rank": 33,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Files collected in the\nCourtyard and\nResidence. ",
+      "trad_fan": "Arquivos do pátio\ne residência.",
+      "text_pt": "Arquivos coletados no\nPátio e na Residência."
+    },
+    {
+      "id": 34,
+      "phys_rank": 34,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Files collected in the\nLaboratory. ",
+      "trad_fan": "Arquivos do\nlaboratório.",
+      "text_pt": "Arquivos coletados no\nLaboratório."
+    },
+    {
+      "id": 35,
+      "phys_rank": 35,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "S.T.A.R.S. Manual ",
+      "trad_fan": "Manual dos S.T.A.R.S.",
+      "text_pt": "Manual dos S.T.A.R.S."
+    },
+    {
+      "id": 36,
+      "phys_rank": 36,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Kenneth's Film ",
+      "trad_fan": "Filme Kenneth",
+      "text_pt": "Filme de Kenneth"
+    },
+    {
+      "id": 37,
+      "phys_rank": 37,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Book of Curse. ",
+      "trad_fan": "Grimório.",
+      "text_pt": "Livro das Maldições"
+    },
+    {
+      "id": 38,
+      "phys_rank": 38,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Trevor's Diary ",
+      "trad_fan": "Diário de Trevor",
+      "text_pt": "Diário de Trevor"
+    },
+    {
+      "id": 39,
+      "phys_rank": 39,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Crumpled Memo ",
+      "trad_fan": "Nota amassada",
+      "text_pt": "Bilhete Amassado"
+    },
+    {
+      "id": 40,
+      "phys_rank": 40,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Botany Book ",
+      "trad_fan": "Livro de botânica",
+      "text_pt": "Livro de Botânica"
+    },
+    {
+      "id": 41,
+      "phys_rank": 41,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Body Disposal ",
+      "trad_fan": "Destruir corpos",
+      "text_pt": "Descarte de Corpos"
+    },
+    {
+      "id": 42,
+      "phys_rank": 42,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Keeper's Diary ",
+      "trad_fan": "Diário do vigia",
+      "text_pt": "Diário do Zelador"
+    },
+    {
+      "id": 43,
+      "phys_rank": 43,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Researcher's Will ",
+      "trad_fan": "Testam. do\ncientista",
+      "text_pt": "Testamento do\nPesquisador"
+    },
+    {
+      "id": 44,
+      "phys_rank": 44,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mail from the Chief of\nSecurity ",
+      "trad_fan": "Carta do chefe de\nproteção",
+      "text_pt": "E-mail ao Chefe de\nSegurança"
+    },
+    {
+      "id": 45,
+      "phys_rank": 45,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Suicide Note ",
+      "trad_fan": "Carta de suicídio",
+      "text_pt": "Carta de Suicídio"
+    },
+    {
+      "id": 46,
+      "phys_rank": 46,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Plant 42 Report ",
+      "trad_fan": "Relatório da planta  \n42",
+      "text_pt": "Relatório da Planta 42"
+    },
+    {
+      "id": 47,
+      "phys_rank": 47,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Organic Chemistry Lab\nExperiment ",
+      "trad_fan": "Ensaio de química\norgânica em lab.",
+      "text_pt": "Experimento de Química\nOrgânica"
+    },
+    {
+      "id": 48,
+      "phys_rank": 48,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Family Picture & Notes",
+      "trad_fan": "Notas e fotos de\nfamília",
+      "text_pt": "Foto de Família e Notas"
+    },
+    {
+      "id": 49,
+      "phys_rank": 49,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Barry's Photograph ",
+      "trad_fan": "Foto de Barry",
+      "text_pt": "Fotografia de Barry"
+    },
+    {
+      "id": 50,
+      "phys_rank": 50,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Letter of a Researcher ",
+      "trad_fan": "Carta do cientista",
+      "text_pt": "Carta de um Pesquisador"
+    },
+    {
+      "id": 51,
+      "phys_rank": 51,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "V-ACT ",
+      "trad_fan": "V-ACT",
+      "text_pt": "V-ACT"
+    },
+    {
+      "id": 52,
+      "phys_rank": 52,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "FAX ",
+      "trad_fan": "FAX",
+      "text_pt": "FAX"
+    },
+    {
+      "id": 53,
+      "phys_rank": 53,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Security Protocols ",
+      "trad_fan": "Normas de segurança",
+      "text_pt": "Protocolos de Segurança"
+    },
+    {
+      "id": 54,
+      "phys_rank": 54,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Observation Note ",
+      "trad_fan": "Notas de observação",
+      "text_pt": "Nota de Observação"
+    },
+    {
+      "id": 55,
+      "phys_rank": 55,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mansion 3F ",
+      "trad_fan": "Mansão 2o andar",
+      "text_pt": "Mansão 3º Andar"
+    },
+    {
+      "id": 56,
+      "phys_rank": 56,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mansion 2F ",
+      "trad_fan": "Mansão 1A",
+      "text_pt": "Mansão 2º Andar"
+    },
+    {
+      "id": 57,
+      "phys_rank": 57,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mansion 1F ",
+      "trad_fan": "Mansão Ter.",
+      "text_pt": "Mansão 1º Andar"
+    },
+    {
+      "id": 58,
+      "phys_rank": 58,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mansion B1 ",
+      "trad_fan": "Mansão -1",
+      "text_pt": "Mansão S1"
+    },
+    {
+      "id": 59,
+      "phys_rank": 59,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Courtyard ",
+      "trad_fan": "Pátio",
+      "text_pt": "Pátio"
+    },
+    {
+      "id": 60,
+      "phys_rank": 60,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Courtyard B1 ",
+      "trad_fan": "Pátio -1",
+      "text_pt": "Pátio S1"
+    },
+    {
+      "id": 61,
+      "phys_rank": 61,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Courtyard B2 ",
+      "trad_fan": "Pátio -2",
+      "text_pt": "Pátio S2"
+    },
+    {
+      "id": 62,
+      "phys_rank": 62,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Residence ",
+      "trad_fan": "Residência",
+      "text_pt": "Residência"
+    },
+    {
+      "id": 63,
+      "phys_rank": 63,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Aqua Ring B1 ",
+      "trad_fan": "Aquário -1",
+      "text_pt": "Aquário S1"
+    },
+    {
+      "id": 64,
+      "phys_rank": 64,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Aqua Ring B2 ",
+      "trad_fan": "Aquário -2",
+      "text_pt": "Aquário S2"
+    },
+    {
+      "id": 65,
+      "phys_rank": 65,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Altar B1 ",
+      "trad_fan": "Altar -1",
+      "text_pt": "Altar S1"
+    },
+    {
+      "id": 66,
+      "phys_rank": 66,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Altar B2 ",
+      "trad_fan": "Altar -2",
+      "text_pt": "Altar S2"
+    },
+    {
+      "id": 67,
+      "phys_rank": 67,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Heliport ",
+      "trad_fan": "Heliponto",
+      "text_pt": "Heliponto"
+    },
+    {
+      "id": 68,
+      "phys_rank": 68,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Laboratory B1 ",
+      "trad_fan": "Lab. -1",
+      "text_pt": "Laboratório S1"
+    },
+    {
+      "id": 69,
+      "phys_rank": 69,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Laboratory B2 ",
+      "trad_fan": "Lab. -2",
+      "text_pt": "Laboratório S2"
+    },
+    {
+      "id": 70,
+      "phys_rank": 70,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Laboratory B3 ",
+      "trad_fan": "Lab. -3",
+      "text_pt": "Laboratório S3"
+    },
+    {
+      "id": 71,
+      "phys_rank": 71,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Laboratory B4 ",
+      "trad_fan": "Lab. -4",
+      "text_pt": "Laboratório S4"
+    },
+    {
+      "id": 72,
+      "phys_rank": 72,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Survival knife ",
+      "trad_fan": "Faca",
+      "text_pt": "Faca de Sobrevivência"
+    },
+    {
+      "id": 73,
+      "phys_rank": 73,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A mid-size,\nlightweight survival\nknife.{BTN}{PAGE}Jill's personal\nprotection knife used\nfor close encounters. ",
+      "trad_fan": "Uma faca leve de tamanho\nmédio. Arma pessoal\nde Jill, usada em{BTN}{PAGE}combate corpo a corpo.",
+      "text_pt": "Faca de sobrevivência\nleve e de porte médio.{BTN}{PAGE}Arma pessoal de Jill\npara combate de curta\ndistância."
+    },
+    {
+      "id": 74,
+      "phys_rank": 74,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Carbon-reinforced\nalloy blade with\nserrated edges.{BTN}{PAGE}Chris has been using it\nsince his days in the Air\nForce. ",
+      "trad_fan": "Lâmina serrilhada de liga\nde carbono reforçada.\nChris começou a usá-la{BTN}{PAGE}quando estava na Força Aérea.",
+      "text_pt": "Lâmina de liga de\ncarbono com fio\nserrilhado.{BTN}{PAGE}Chris a utiliza desde\nseus tempos na Força\nAérea."
+    },
+    {
+      "id": 75,
+      "phys_rank": 75,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Handgun ",
+      "trad_fan": "Pistola",
+      "text_pt": "Pistola"
+    },
+    {
+      "id": 76,
+      "phys_rank": 76,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A S.T.A.R.S. custom\nautomatic. Fires 9mm\nParabellum rounds. ",
+      "trad_fan": "Pistola dos S.T.A.R.S.{BTN}{PAGE}Usa balas Parabellum.",
+      "text_pt": "Pistola personalizada\ndos S.T.A.R.S. Dispara\nmunição 9mm Parabellum."
+    },
+    {
+      "id": 77,
+      "phys_rank": 77,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Self defense gun ",
+      "trad_fan": "Pistola de autodefesa",
+      "text_pt": "Arma de Autodefesa"
+    },
+    {
+      "id": 78,
+      "phys_rank": 78,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A self defense gun that\nfires .22 Magnum\nrounds. One round has{BTN}{PAGE}been fired already. ",
+      "trad_fan": "Arma de defesa que usa\nmunição .22 Magnum.{BTN}{PAGE}Um tiro já foi disparado.",
+      "text_pt": "Arma de autodefesa que\nusa munição .22 Magnum.{BTN}{PAGE}Um disparo já foi\nefetuado."
+    },
+    {
+      "id": 79,
+      "phys_rank": 79,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An automatic that\nfires .40SW rounds. ",
+      "trad_fan": "Pistola automática que usa\nmunição 40SW.",
+      "text_pt": "Pistola semiautomática\nque dispara munição\n.40 S&W."
+    },
+    {
+      "id": 80,
+      "phys_rank": 80,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Shotgun ",
+      "trad_fan": "Doze",
+      "text_pt": "Escopeta"
+    },
+    {
+      "id": 81,
+      "phys_rank": 81,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fires 12 Gauge Shells.\nA weapon that is\ncapable of firing{BTN}{PAGE}wide-range. ",
+      "trad_fan": "Dispara cartuchos     \ncalibre 12.{BTN}{PAGE}O alcance do tiro       \ndesta arma é amplo.",
+      "text_pt": "Dispara cartuchos\ncalibre 12. Capaz de\natingir uma área ampla."
+    },
+    {
+      "id": 82,
+      "phys_rank": 82,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Grenade Launcher ",
+      "trad_fan": "Lança-granadas",
+      "text_pt": "Lança-granadas"
+    },
+    {
+      "id": 83,
+      "phys_rank": 83,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Grenades are already\nloaded. ",
+      "trad_fan": "As granadas já estão\ncarregadas.",
+      "text_pt": "Já está carregado com\ngranadas."
+    },
+    {
+      "id": 84,
+      "phys_rank": 84,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A gun that fires\ngrenade rounds, acid\nrounds, or incendiary{BTN}{PAGE}rounds. ",
+      "trad_fan": "Uma arma que lança\ngranadas, granadas\nácidas ou granadas{BTN}{PAGE}incendiárias.",
+      "text_pt": "Arma que dispara\ngranadas explosivas,\nácidas ou incendiárias."
+    },
+    {
+      "id": 85,
+      "phys_rank": 85,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's loaded with Acid\nrounds. ",
+      "trad_fan": "Está carregado com\ngranadas ácidas.",
+      "text_pt": "Está carregado com\ngranadas ácidas."
+    },
+    {
+      "id": 86,
+      "phys_rank": 86,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's loaded with\nIncendiary rounds. ",
+      "trad_fan": "Carregado com\ngranadas de fogo.",
+      "text_pt": "Está carregado com\ngranadas incendiárias."
+    },
+    {
+      "id": 87,
+      "phys_rank": 87,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Rocket Launcher ",
+      "trad_fan": "Lança-foguetes",
+      "text_pt": "Lança-foguetes"
+    },
+    {
+      "id": 88,
+      "phys_rank": 88,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A very destructive\nweapon that fires\nrockets with a large{BTN}{PAGE}blast radius. ",
+      "trad_fan": "Arma devastadora que\nlança foguetes com grande\nárea de impacto.",
+      "text_pt": "Arma devastadora que\ndispara foguetes com\ngrande raio de explosão."
+    },
+    {
+      "id": 89,
+      "phys_rank": 89,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Magnum Revolver ",
+      "trad_fan": "Revólver Magnum",
+      "text_pt": "Revólver Magnum"
+    },
+    {
+      "id": 90,
+      "phys_rank": 90,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's loaded with\nMagnum rounds. ",
+      "trad_fan": "Está carregado com balas\nMagnum.",
+      "text_pt": "Está carregado com\nmunição Magnum."
+    },
+    {
+      "id": 91,
+      "phys_rank": 91,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The gun fires .357\nMagnum rounds. A\npowerful firearm but it{BTN}{PAGE}takes skill to handle it. ",
+      "trad_fan": "Este revólver usa munição\n.357 Magnum.\né uma arma poderosa,{BTN}{PAGE}mas exige prática para\ndominá-la.",
+      "text_pt": "Dispara munição .357\nMagnum. É uma arma\npoderosa,{BTN}{PAGE}mas exige habilidade\npara manuseá-la."
+    },
+    {
+      "id": 92,
+      "phys_rank": 92,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Flamethrower ",
+      "trad_fan": "Lança-chamas",
+      "text_pt": "Lança-chamas"
+    },
+    {
+      "id": 93,
+      "phys_rank": 93,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A anti-personnel\nweapon that sprays a\nstream of flame. ",
+      "trad_fan": "Arma antipessoal que\ndispara um jato de\nchamas.",
+      "text_pt": "Arma antipessoal que\ndispara um jato contínuo\nde chamas."
+    },
+    {
+      "id": 94,
+      "phys_rank": 94,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fuel is empty. ",
+      "trad_fan": "Não há mais\ncombustív.",
+      "text_pt": "Está sem combustível."
+    },
+    {
+      "id": 95,
+      "phys_rank": 95,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Assault Shotgun ",
+      "trad_fan": "Doze De Assalto",
+      "text_pt": "Escopeta de Assalto"
+    },
+    {
+      "id": 96,
+      "phys_rank": 96,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fires 12 Gauge Shells.\nA S.T.A.R.S. custom\narsenal and also{BTN}{PAGE}Richard's favorite. ",
+      "trad_fan": "Dispara cartuchos de\ncalibre 12. Tal\ninstrumento usado por{BTN}{PAGE}S.T.A.R.S. é também\na arma favorita de\nRichard.",
+      "text_pt": "Dispara cartuchos\ncalibre 12. Armamento\ndos S.T.A.R.S.{BTN}{PAGE}e também a arma\nfavorita de Richard."
+    },
+    {
+      "id": 97,
+      "phys_rank": 97,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Rocket Launcher ",
+      "trad_fan": "Lança-foguetes",
+      "text_pt": "Lança-foguetes"
+    },
+    {
+      "id": 98,
+      "phys_rank": 98,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Launches\nfire-and-forget\nrockets continuously.{BTN}{PAGE}Extremely destructive. ",
+      "trad_fan": "Permite disparar vários\nfoguetes.{BTN}{PAGE}é extremamente eficaz.",
+      "text_pt": "Dispara foguetes\nteleguiados sem parar.{BTN}{PAGE}Extremamente destrutivo."
+    },
+    {
+      "id": 99,
+      "phys_rank": 99,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Barry's 44 Magnum ",
+      "trad_fan": "O 44 Magnum de\nBarry",
+      "text_pt": "Magnum .44 de Barry"
+    },
+    {
+      "id": 100,
+      "phys_rank": 100,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fires .44 Magnum\nrounds. An extremely\npowerful handgun, not{BTN}{PAGE}to mention one of\nBarry's favorites. ",
+      "trad_fan": "Dispara balas .44\nMagnum. Este revólver\né extremamente poderoso{BTN}{PAGE}é uma das armas favoritas\nde Barry.",
+      "text_pt": "Dispara munição .44\nMagnum. Uma arma\nextremamente potente,{BTN}{PAGE}além de ser uma das\nfavoritas de Barry."
+    },
+    {
+      "id": 101,
+      "phys_rank": 101,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fires .44 Magnum\nrounds. An extremely\npowerful handgun, not{BTN}{PAGE}to mention one of\nBarry's favorites. ",
+      "trad_fan": "Dispara balas .44\nMagnum. Este revólver\né extremamente poderoso{BTN}{PAGE}é uma das armas favoritas\nde Barry.",
+      "text_pt": "Dispara munição .44\nMagnum. Uma arma\nextremamente potente,{BTN}{PAGE}além de ser uma das\nfavoritas de Barry."
+    },
+    {
+      "id": 102,
+      "phys_rank": 102,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Grenade Shells ",
+      "trad_fan": "Granadas",
+      "text_pt": "Granadas Explosivas"
+    },
+    {
+      "id": 103,
+      "phys_rank": 103,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Shells for the Grenade\nLauncher. They are\nfilled with high-{BTN}{PAGE}explosives. ",
+      "trad_fan": "Munição para o\nlança-granadas.{BTN}{PAGE}Altamente\nexplosiva.",
+      "text_pt": "Munição para o\nLança-granadas, repleta\nde explosivos potentes."
+    },
+    {
+      "id": 104,
+      "phys_rank": 104,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Handgun Magazine ",
+      "trad_fan": "Balas de Pistola",
+      "text_pt": "Munição de Pistola"
+    },
+    {
+      "id": 105,
+      "phys_rank": 105,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A clip for the handgun.\n15 rounds of 9mm\nParabellum. ",
+      "trad_fan": "Pente para a\npistola. 15 cartuchos\n9mm Parabellum.",
+      "text_pt": "Carregador para pistola.\nContém 15 projéteis\n9mm Parabellum."
+    },
+    {
+      "id": 106,
+      "phys_rank": 106,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Shotgun Shells ",
+      "trad_fan": "Balas de Escopeta",
+      "text_pt": "Cartuchos de Escopeta"
+    },
+    {
+      "id": 107,
+      "phys_rank": 107,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "12 Gauge Shells for the\nShotgun that scatter\nfires. ",
+      "trad_fan": "Cartuchos calibre 12\npara a espingarda.{BTN}{PAGE}Os projéteis se espalham\nao disparar.",
+      "text_pt": "Cartuchos calibre 12\npara escopeta, com\ndispersão no disparo."
+    },
+    {
+      "id": 108,
+      "phys_rank": 108,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Acid Shells ",
+      "trad_fan": "Granadas ácidas",
+      "text_pt": "Granadas Ácidas"
+    },
+    {
+      "id": 109,
+      "phys_rank": 109,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Shells for the Grenade\nLauncher. They are\nfilled with sulfuric acid.",
+      "trad_fan": "Munição para o\nlança-granadas.{BTN}{PAGE}Contém\nácido sulfúrico.",
+      "text_pt": "Munição para o\nLança-granadas, repleta\nde ácido sulfúrico."
+    },
+    {
+      "id": 110,
+      "phys_rank": 110,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Incendiary Shells ",
+      "trad_fan": "Granadas incendiárias",
+      "text_pt": "Granadas Incendiárias"
+    },
+    {
+      "id": 111,
+      "phys_rank": 111,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Shells for the Grenade\nLauncher. They are\nfilled with special fuel{BTN}{PAGE}that ignite upon impact\nwith target. ",
+      "trad_fan": "Munição para o\nlança-granadas. Elas\ncontêm um{BTN}{PAGE}combust. especial que\ninflama ao impactar\no alvo.",
+      "text_pt": "Munição para o\nLança-granadas com\ncombustível especial{BTN}{PAGE}que incendeia o alvo\nno impacto."
+    },
+    {
+      "id": 112,
+      "phys_rank": 112,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Golden Arrow ",
+      "trad_fan": "Flecha Dour.",
+      "text_pt": "Flecha Dourada"
+    },
+    {
+      "id": 113,
+      "phys_rank": 113,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The arrowhead looks\nlike it can be removed. ",
+      "trad_fan": "Flecha Dourada. é possível\nretirar a ponta da\nflecha.",
+      "text_pt": "Parece possível remover\na ponta da flecha."
+    },
+    {
+      "id": 114,
+      "phys_rank": 114,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Book of Curse ",
+      "trad_fan": "Grimório",
+      "text_pt": "Livro das Maldições"
+    },
+    {
+      "id": 115,
+      "phys_rank": 115,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's titled,\n“Book of Curse” ",
+      "trad_fan": "Título:        \n“Grimório”.",
+      "text_pt": "O título é:\n“Livro das Maldições”."
+    },
+    {
+      "id": 116,
+      "phys_rank": 116,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a key embedded\non the back cover.{BTN}{PAGE}Will you remove it? ",
+      "trad_fan": "Há uma chave presa\natrás. Retirá-la?",
+      "text_pt": "Há uma chave encaixada\nna contracapa.{BTN}{PAGE}Deseja removê-la?"
+    },
+    {
+      "id": 117,
+      "phys_rank": 117,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You got the\n{GRN}{VAR:9e}{/C}.",
+      "trad_fan": "Você obteve:\n{GRN}{VAR:9e}{/C}.",
+      "text_pt": "Você obteve:\n{GRN}{VAR:9e}{/C}."
+    },
+    {
+      "id": 118,
+      "phys_rank": 118,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,17}{BR2:167,ffff}A coin with an emblem\nof armor. ",
+      "trad_fan": "{IF:6,17}{BR2:167,ffff}Peça com\nemblema de armadura.\n",
+      "text_pt": "{IF:6,17}{BR2:167,ffff}Uma moeda com o emblema\nde uma armadura."
+    },
+    {
+      "id": 119,
+      "phys_rank": 120,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It changed into a shape\nof a key. ",
+      "trad_fan": "Agora tem a forma\nde uma chave.",
+      "text_pt": "Mudou para o formato de\numa chave."
+    },
+    {
+      "id": 120,
+      "phys_rank": 121,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Collar ",
+      "trad_fan": "Colar",
+      "text_pt": "Coleira"
+    },
+    {
+      "id": 121,
+      "phys_rank": 122,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a switch.\nWill you press it? ",
+      "trad_fan": "Há um interruptor.     \nDeseja apertar  \naqui?",
+      "text_pt": "Há um botão.\nDeseja apertá-lo?"
+    },
+    {
+      "id": 122,
+      "phys_rank": 123,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A coin was hidden\ninside the collar. ",
+      "trad_fan": "Havia uma peça escondida\nno colar.",
+      "text_pt": "Havia uma moeda\nescondida na coleira."
+    },
+    {
+      "id": 123,
+      "phys_rank": 124,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Magnum rounds ",
+      "trad_fan": "Balas de Magnum",
+      "text_pt": "Munição de Magnum"
+    },
+    {
+      "id": 124,
+      "phys_rank": 125,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Powerful bullets for\nthe .357 Magnum\nRevolver. ",
+      "trad_fan": "Balas muito potentes \npara o revólver.  357\nMagnum.",
+      "text_pt": "Projéteis potentes para\no Revólver Magnum .357."
+    },
+    {
+      "id": 125,
+      "phys_rank": 126,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Broach ",
+      "trad_fan": "Broche",
+      "text_pt": "Broche"
+    },
+    {
+      "id": 126,
+      "phys_rank": 127,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{BR1:ca}",
+      "trad_fan": "{RAW:0009}",
+      "text_pt": "{BR1:ca}"
+    },
+    {
+      "id": 127,
+      "phys_rank": 128,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It changed into a key. ",
+      "trad_fan": "Transformou-se em\numa chave.",
+      "text_pt": "Transformou-se em uma\nchave."
+    },
+    {
+      "id": 128,
+      "phys_rank": 129,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fuel Canteen ",
+      "trad_fan": "Cantil",
+      "text_pt": "Cantil"
+    },
+    {
+      "id": 129,
+      "phys_rank": 130,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's still some\nkerosene left in it. ",
+      "trad_fan": "Ainda há querosene\ndentro.",
+      "text_pt": "Ainda resta um pouco de\nquerosene nele."
+    },
+    {
+      "id": 130,
+      "phys_rank": 131,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can carry with you\nfuel to light a few times\nusing a lighter. ",
+      "trad_fan": "Você pode levar combustível\npara usar com um\nisqueiro.",
+      "text_pt": "Permite carregar\nquerosene suficiente\npara acender algumas{BTN}{PAGE}vezes com um isqueiro."
+    },
+    {
+      "id": 131,
+      "phys_rank": 132,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Arrowhead ",
+      "trad_fan": "Ponta de flecha",
+      "text_pt": "Ponta de Flecha"
+    },
+    {
+      "id": 132,
+      "phys_rank": 133,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The arrowhead is made\nfrom peridot, Sometimes\nreferred as a poor man's{BTN}{PAGE}emerald. ",
+      "trad_fan": "Ponta de\nperidoto, a\nesmeralda dos pobres.",
+      "text_pt": "Ponta de flecha feita de\nperidoto, às vezes\nchamado de esmeralda{BTN}{PAGE}dos pobres."
+    },
+    {
+      "id": 133,
+      "phys_rank": 134,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Imitation of a key ",
+      "trad_fan": "Chave falsa",
+      "text_pt": "Imitação de Chave"
+    },
+    {
+      "id": 134,
+      "phys_rank": 135,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Shaped like a key, but\nlacks the rigidity to be\nused as one. ",
+      "trad_fan": "Tem forma de chave,\nmas não serve\ncomo uma.{BTN}{PAGE}Talvez tenha outro uso.",
+      "text_pt": "Tem formato de chave,\nmas não tem rigidez para\nser usada como uma."
+    },
+    {
+      "id": 135,
+      "phys_rank": 136,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,1e}{BR2:9f,ffff}Gallery Key ",
+      "trad_fan": "{IF:6,1e}{BR2:9f,ffff}Chave da galeria.",
+      "text_pt": "{IF:6,1e}{BR2:9f,ffff}Chave da Galeria"
+    },
+    {
+      "id": 136,
+      "phys_rank": 137,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The word “GALLERY” is\nimprinted. ",
+      "trad_fan": "Diz “GALERIA”.\nEstá gravado nela.",
+      "text_pt": "A palavra “GALERIA”\nestá gravada nela."
+    },
+    {
+      "id": 137,
+      "phys_rank": 138,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fuel Supply Capsule ",
+      "trad_fan": "Frasco Combustível",
+      "text_pt": "Cápsula de Combustível"
+    },
+    {
+      "id": 138,
+      "phys_rank": 139,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The main ingredient of\nthis fuel appears to be\nnitro compound. {BTN}{PAGE}“{RED}Running{/C}” could result\nin a fatal explosion. ",
+      "trad_fan": "Este combustível contém\nprincipalmente nitroglicerina.{BTN}{PAGE}{RED}",
+      "text_pt": "O ingrediente principal\ndeste combustível parece\nser um composto nitro.{BTN}{PAGE}“{RED}Correr{/C}” pode causar\numa explosão fatal."
+    },
+    {
+      "id": 139,
+      "phys_rank": 140,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,20}{BR2:168,ffff}Missing Music ",
+      "trad_fan": "{IF:6,20}{BR2:168,ffff}Notas ausentes",
+      "text_pt": "{IF:6,20}{BR2:168,ffff}Partitura Incompleta"
+    },
+    {
+      "id": 140,
+      "phys_rank": 142,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A section of the music\nis missing, leaving only\nthe beginning and the{BTN}{PAGE}end of the music. ",
+      "trad_fan": "Parte das notas sumiu,\nrestando apenas o início\ne o fim da partitura.",
+      "text_pt": "Falta um trecho da\npartitura, restando\napenas o início e o{BTN}{PAGE}final da música."
+    },
+    {
+      "id": 141,
+      "phys_rank": 143,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "First Aid Spray ",
+      "trad_fan": "Spray de 1ºs socorros",
+      "text_pt": "Spray de 1ºs Socorros"
+    },
+    {
+      "id": 142,
+      "phys_rank": 144,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A medicinal spray that\ncan heal wounds\ncompletely. ",
+      "trad_fan": "Um spray que cura\ncompletamente os ferimentos.",
+      "text_pt": "Um spray medicinal que\ncura completamente os\nferimentos."
+    },
+    {
+      "id": 143,
+      "phys_rank": 145,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Green Herb ",
+      "trad_fan": "Erva verde",
+      "text_pt": "Erva Verde"
+    },
+    {
+      "id": 144,
+      "phys_rank": 146,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An herb that's grow\nwild in this region. ",
+      "trad_fan": "Uma erva que cresce\nnaturalmente nesta região.",
+      "text_pt": "Uma erva que cresce\nselvagem nesta região."
+    },
+    {
+      "id": 145,
+      "phys_rank": 147,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Red Herb ",
+      "trad_fan": "Erva Verm.",
+      "text_pt": "Erva Vermelha"
+    },
+    {
+      "id": 146,
+      "phys_rank": 148,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Blue Herb ",
+      "trad_fan": "Erva azul",
+      "text_pt": "Erva Azul"
+    },
+    {
+      "id": 147,
+      "phys_rank": 149,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mixed Herbs ",
+      "trad_fan": "Mistura de ervas",
+      "text_pt": "Ervas Misturadas"
+    },
+    {
+      "id": 148,
+      "phys_rank": 150,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A mixture of 2 Green\nHerbs. ",
+      "trad_fan": "Mistura de duas ervas\nverdes.",
+      "text_pt": "Uma mistura de 2 Ervas\nVerdes."
+    },
+    {
+      "id": 149,
+      "phys_rank": 151,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A mixture of 3 Green\nHerbs. ",
+      "trad_fan": "Mistura de três ervas\nverdes.",
+      "text_pt": "Uma mistura de 3 Ervas\nVerdes."
+    },
+    {
+      "id": 150,
+      "phys_rank": 152,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A mixture of Green and\nRed Herbs. ",
+      "trad_fan": "Mistura verm. e verde",
+      "text_pt": "Uma mistura de Ervas\nVerde e Vermelha."
+    },
+    {
+      "id": 151,
+      "phys_rank": 153,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A mixture of Green,\nBlue, and Red Herbs. ",
+      "trad_fan": "Mistura de 3 ervas",
+      "text_pt": "Uma mistura de Ervas\nVerde, Azul e Vermelha."
+    },
+    {
+      "id": 152,
+      "phys_rank": 154,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A mixture of Green and\nBlue Herbs. ",
+      "trad_fan": "Mistura azul e verde",
+      "text_pt": "Uma mistura de Ervas\nVerde e Azul."
+    },
+    {
+      "id": 153,
+      "phys_rank": 155,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A mixture of 2 Green\nHerbs and Blue Herb. ",
+      "trad_fan": "Mistura de 2 ervas\nverdes e uma erva\nazul.",
+      "text_pt": "Uma mistura de 2 Ervas\nVerdes e 1 Azul."
+    },
+    {
+      "id": 154,
+      "phys_rank": 156,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Lock Pick ",
+      "trad_fan": "Gazua",
+      "text_pt": "Gazua"
+    },
+    {
+      "id": 155,
+      "phys_rank": 157,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A tool for unlocking\nmost simple locks. ",
+      "trad_fan": "Ferramenta para\nabrir as fechaduras\nmais simples.",
+      "text_pt": "Ferramenta para abrir a\nmaioria das fechaduras\nsimples."
+    },
+    {
+      "id": 156,
+      "phys_rank": 158,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Old Key ",
+      "trad_fan": "Chave Velha",
+      "text_pt": "Chave Antiga"
+    },
+    {
+      "id": 157,
+      "phys_rank": 159,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An old key of the\nmansion. Looks like you\nmight be able open most{BTN}{PAGE}simply designed door\nlocks. ",
+      "trad_fan": "Uma chave velha da\nmansão.{BTN}{PAGE}Parece que ela\npode abrir portas\ncom fechaduras{BTN}{PAGE}simples.",
+      "text_pt": "Uma chave antiga da\nmansão. Parece abrir\nfechaduras de mecanismo{BTN}{PAGE}simples."
+    },
+    {
+      "id": 158,
+      "phys_rank": 160,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Mansion Key ",
+      "trad_fan": "Ch. da Mansão",
+      "text_pt": "Chave da Mansão"
+    },
+    {
+      "id": 159,
+      "phys_rank": 161,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Residence Key ",
+      "trad_fan": "Chave residência",
+      "text_pt": "Chave da Residência"
+    },
+    {
+      "id": 160,
+      "phys_rank": 162,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Laboratory Key ",
+      "trad_fan": "Chave laboratório",
+      "text_pt": "Chave do Laboratório"
+    },
+    {
+      "id": 161,
+      "phys_rank": 163,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,2d}{BR2:9e,ffff}Sword Key ",
+      "trad_fan": "{IF:6,2d}{BR2:9e,ffff}Chave da Espada",
+      "text_pt": "{IF:6,2d}{BR2:9e,ffff}Chave da Espada"
+    },
+    {
+      "id": 162,
+      "phys_rank": 164,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an engraving of\na sword. ",
+      "trad_fan": "Tem uma Espada Gravada.",
+      "text_pt": "Há uma espada gravada\nnela."
+    },
+    {
+      "id": 163,
+      "phys_rank": 165,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,2e}{BR2:9e,ffff}Armor Key ",
+      "trad_fan": "{IF:6,2e}{BR2:9e,ffff}Chave da Armadura",
+      "text_pt": "{IF:6,2e}{BR2:9e,ffff}Chave da Armadura"
+    },
+    {
+      "id": 164,
+      "phys_rank": 166,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an engraving of\nan armor. ",
+      "trad_fan": "Tem uma armadura gravada.",
+      "text_pt": "Há uma armadura gravada\nnela."
+    },
+    {
+      "id": 165,
+      "phys_rank": 167,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,2f}{BR2:9e,ffff}Shield Key ",
+      "trad_fan": "{IF:6,2f}{BR2:9e,ffff}Chave do Escudo",
+      "text_pt": "{IF:6,2f}{BR2:9e,ffff}Chave do Escudo"
+    },
+    {
+      "id": 166,
+      "phys_rank": 168,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an engraving of\na shield. ",
+      "trad_fan": "Tem um escudo gravado.",
+      "text_pt": "Há um escudo gravado\nnela."
+    },
+    {
+      "id": 167,
+      "phys_rank": 169,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,30}{BR2:9e,ffff}Helmet Key ",
+      "trad_fan": "{IF:6,30}{BR2:9e,ffff}Chave do Elmo",
+      "text_pt": "{IF:6,30}{BR2:9e,ffff}Chave do Elmo"
+    },
+    {
+      "id": 168,
+      "phys_rank": 170,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an engraving of\na helmet. ",
+      "trad_fan": "Tem um elmo gravado.",
+      "text_pt": "Há um elmo gravado nela."
+    },
+    {
+      "id": 169,
+      "phys_rank": 171,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,31}{BR2:9f,ffff}Key for Room 001 ",
+      "trad_fan": "{IF:6,31}{BR2:9f,ffff}Chave da sala   001",
+      "text_pt": "{IF:6,31}{BR2:9f,ffff}Chave do Quarto 001"
+    },
+    {
+      "id": 170,
+      "phys_rank": 172,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Numbers, 001 is\nimprinted. ",
+      "trad_fan": "Tem o número\n001.",
+      "text_pt": "O número 001 está\ngravado nela."
+    },
+    {
+      "id": 171,
+      "phys_rank": 173,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,32}{BR2:9f,ffff}Key for Room 003 ",
+      "trad_fan": "{IF:6,32}{BR2:9f,ffff}Chave da sala   003",
+      "text_pt": "{IF:6,32}{BR2:9f,ffff}Chave do Quarto 003"
+    },
+    {
+      "id": 172,
+      "phys_rank": 174,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Numbers, 003 is\nimprinted. ",
+      "trad_fan": "Tem o número\n003.",
+      "text_pt": "O número 003 está\ngravado nela."
+    },
+    {
+      "id": 173,
+      "phys_rank": 175,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Medal of Eagle ",
+      "trad_fan": "Medalhão da águia",
+      "text_pt": "Medalha da Águia"
+    },
+    {
+      "id": 174,
+      "phys_rank": 176,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Found inside the Last\nBook Vol 1. Is there a\nspecial way to use it? ",
+      "trad_fan": "Encontrado no último\nLivro, Vol. 1. Tem algum\nuso especial?",
+      "text_pt": "Encontrada no Último\nLivro Vol. 1. Haveria um\nmodo especial de usá-la?"
+    },
+    {
+      "id": 175,
+      "phys_rank": 177,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Medal of Wolf ",
+      "trad_fan": "Medalhão do lobo",
+      "text_pt": "Medalha do Lobo"
+    },
+    {
+      "id": 176,
+      "phys_rank": 178,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Found inside the Last\nBook Vol 2. Is there a\nspecial way to use it? ",
+      "trad_fan": "Encontrado no último\nLivro, Vol. 2. Tem algum\nuso especial?",
+      "text_pt": "Encontrada no Último\nLivro Vol. 2. Haveria um\nmodo especial de usá-la?"
+    },
+    {
+      "id": 177,
+      "phys_rank": 179,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Stone & Metal Object ",
+      "trad_fan": "Item o de metal-pedra",
+      "text_pt": "Obj. de Pedra e Metal"
+    },
+    {
+      "id": 178,
+      "phys_rank": 180,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An emblem is carved on\nthe octagonal object. ",
+      "trad_fan": "Emblema está gravado\nno objeto octogonal.",
+      "text_pt": "Há um emblema entalhado\nno objeto octogonal."
+    },
+    {
+      "id": 179,
+      "phys_rank": 181,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,36}{BR2:a0,ffff}Key for the Power Area",
+      "trad_fan": "{IF:6,36}{BR2:a0,ffff}Chave Alta Tensão",
+      "text_pt": "{IF:6,36}{BR2:a0,ffff}Chave da Energia"
+    },
+    {
+      "id": 180,
+      "phys_rank": 182,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An electrical symbol is\nimprinted. ",
+      "trad_fan": "Tem um símbolo de\neletricidade.",
+      "text_pt": "Há um símbolo elétrico\ngravado nela."
+    },
+    {
+      "id": 181,
+      "phys_rank": 183,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,37}{BR2:a0,ffff}Master Key ",
+      "trad_fan": "{IF:6,37}{BR2:a0,ffff}Gazua",
+      "text_pt": "{IF:6,37}{BR2:a0,ffff}Chave-Mestra"
+    },
+    {
+      "id": 182,
+      "phys_rank": 184,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A key to unlock doors\nduring emergency\nsituations. ",
+      "trad_fan": "Chave para abrir\nas portas em\ncaso de emergência.",
+      "text_pt": "Chave para destrancar\nportas em situações de\nemergência."
+    },
+    {
+      "id": 183,
+      "phys_rank": 185,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Star Crest ",
+      "trad_fan": "Símbolo da estrela",
+      "text_pt": "Brasão da Estrela"
+    },
+    {
+      "id": 184,
+      "phys_rank": 186,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an icon\ndepicting a star. ",
+      "trad_fan": "é um ícone que representa\numa estrela.",
+      "text_pt": "Há um símbolo que\nrepresenta uma estrela."
+    },
+    {
+      "id": 185,
+      "phys_rank": 187,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The base is protruded\nin the shape of a cross. ",
+      "trad_fan": "A base tem forma  \nd'uma cruz.",
+      "text_pt": "A base é saliente, no\nformato de uma cruz."
+    },
+    {
+      "id": 186,
+      "phys_rank": 188,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a button.\nWill you press it? ",
+      "trad_fan": "é um botão.\nDeseja apertar\naqui?",
+      "text_pt": "Há um botão.\nDeseja apertá-lo?"
+    },
+    {
+      "id": 187,
+      "phys_rank": 189,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Wind Crest ",
+      "trad_fan": "Símbolo Vento",
+      "text_pt": "Brasão do Vento"
+    },
+    {
+      "id": 188,
+      "phys_rank": 190,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an icon\ndepicting wind. ",
+      "trad_fan": "é um ícone que representa\no vento.",
+      "text_pt": "Há um símbolo que\nrepresenta o vento."
+    },
+    {
+      "id": 189,
+      "phys_rank": 191,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Sun Crest ",
+      "trad_fan": "Símbolo do Sol",
+      "text_pt": "Brasão do Sol"
+    },
+    {
+      "id": 190,
+      "phys_rank": 192,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an icon\ndepicting the sun. ",
+      "trad_fan": "é um ícone que representa\no sol.",
+      "text_pt": "Há um símbolo que\nrepresenta o sol."
+    },
+    {
+      "id": 191,
+      "phys_rank": 193,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are three\nprojecting lines. ",
+      "trad_fan": "Há três linhas que     \nse destacam.",
+      "text_pt": "Há três linhas em\nrelevo."
+    },
+    {
+      "id": 192,
+      "phys_rank": 194,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Moon Crest ",
+      "trad_fan": "Símbolo da lua",
+      "text_pt": "Brasão da Lua"
+    },
+    {
+      "id": 193,
+      "phys_rank": 195,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's an icon\ndepicting the moon. ",
+      "trad_fan": "é um ícone que representa\na lua.",
+      "text_pt": "Há um símbolo que\nrepresenta a lua."
+    },
+    {
+      "id": 194,
+      "phys_rank": 196,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are two\nprojecting lines. ",
+      "trad_fan": "Há duas linhas em\nrelevo.",
+      "text_pt": "Há duas linhas em\nrelevo."
+    },
+    {
+      "id": 195,
+      "phys_rank": 197,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,3c}{BR2:169,ffff}Square Crank ",
+      "trad_fan": "{IF:6,3c}{BR2:169,ffff}Maniv. quadrada",
+      "text_pt": "{IF:6,3c}{BR2:169,ffff}Manivela Quadrada"
+    },
+    {
+      "id": 196,
+      "phys_rank": 199,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The end is shaped\nsquare. ",
+      "trad_fan": "A ponta é quadrada.",
+      "text_pt": "A ponta tem formato\nquadrado."
+    },
+    {
+      "id": 197,
+      "phys_rank": 200,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,3d}{BR2:16a,ffff}Hexagon Crank ",
+      "trad_fan": "{IF:6,3d}{BR2:16a,ffff}Manivela hexagonal",
+      "text_pt": "{IF:6,3d}{BR2:16a,ffff}Manivela Hexagonal"
+    },
+    {
+      "id": 198,
+      "phys_rank": 202,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The end is shaped\nhexagonal. ",
+      "trad_fan": "A ponta é\nhexagonal.",
+      "text_pt": "A ponta tem formato\nhexagonal."
+    },
+    {
+      "id": 199,
+      "phys_rank": 203,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Closet Key ",
+      "trad_fan": "Chave Armário",
+      "text_pt": "Chave do Armário"
+    },
+    {
+      "id": 200,
+      "phys_rank": 204,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a design of a\nfemale's side face\nbeautifully embossed on{BTN}{PAGE}the key. ",
+      "trad_fan": "O perfil de uma mulher\nestá gravado na chave.",
+      "text_pt": "O perfil de uma mulher\nestá belamente gravado\nem relevo na chave."
+    },
+    {
+      "id": 201,
+      "phys_rank": 205,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Emblem Key ",
+      "trad_fan": "Ch. emblema",
+      "text_pt": "Chave do Emblema"
+    },
+    {
+      "id": 202,
+      "phys_rank": 206,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The key's designed with\nan emblem of the\nSpencer Family, whose{BTN}{PAGE}history is as old as\nRaccoon City. ",
+      "trad_fan": "A chave tem o emblema da\nfamília Spencer, ligada à\norigem de Raccoon City.",
+      "text_pt": "Traz o emblema da\nfamília Spencer, cuja\nhistória é tão antiga{BTN}{PAGE}quanto Raccoon City."
+    },
+    {
+      "id": 203,
+      "phys_rank": 207,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Stone Ring ",
+      "trad_fan": "Octógono de Pedra",
+      "text_pt": "Anel de Pedra"
+    },
+    {
+      "id": 204,
+      "phys_rank": 208,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's an octagonal ring\nmade from stone. ",
+      "trad_fan": "Um anel octogonal  \nde pedra.",
+      "text_pt": "É um anel octogonal\nfeito de pedra."
+    },
+    {
+      "id": 205,
+      "phys_rank": 209,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Metal Object ",
+      "trad_fan": "Item o metálico",
+      "text_pt": "Objeto Metálico"
+    },
+    {
+      "id": 206,
+      "phys_rank": 210,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An object made from\nalloy. There's an\nemblem engraving. ",
+      "trad_fan": "Um objeto de liga metálica.\nHá um emblema gravado.",
+      "text_pt": "Um objeto feito de liga\nmetálica. Há um emblema\ngravado nele."
+    },
+    {
+      "id": 207,
+      "phys_rank": 211,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Survival Knife ",
+      "trad_fan": "Faca Tática",
+      "text_pt": "Faca de Sobrevivência"
+    },
+    {
+      "id": 208,
+      "phys_rank": 212,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a survival knife.\nComes in handy in\ndesperate situations. ",
+      "trad_fan": "Uma faca de sobrev.\nútil nas\nsituações desesperadas.",
+      "text_pt": "Faca de sobrevivência.\nMuito útil em situações\ndesesperadoras."
+    },
+    {
+      "id": 209,
+      "phys_rank": 213,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Battery ",
+      "trad_fan": "Bateria",
+      "text_pt": "Bateria"
+    },
+    {
+      "id": 210,
+      "phys_rank": 214,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "With this, you can\noperate the elevator. ",
+      "trad_fan": "Permite operar o\nelevador.",
+      "text_pt": "Com isto, é possível\noperar o elevador."
+    },
+    {
+      "id": 211,
+      "phys_rank": 215,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Ink Ribbon ",
+      "trad_fan": "Fita de Tinta",
+      "text_pt": "Fita de Tinta"
+    },
+    {
+      "id": 212,
+      "phys_rank": 216,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "To be used with a\ntypewriter. ",
+      "trad_fan": "Usada em uma máquina\nde escrever.",
+      "text_pt": "Para ser usada em uma\nmáquina de escrever."
+    },
+    {
+      "id": 213,
+      "phys_rank": 217,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Emblem ",
+      "trad_fan": "Emblema",
+      "text_pt": "Emblema"
+    },
+    {
+      "id": 214,
+      "phys_rank": 218,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's galled all around\nthe outer edges due to\nfrequent fitting. ",
+      "trad_fan": "Bordas danificadas por ter\nsido removido é recolocado\nvárias vezes.",
+      "text_pt": "As bordas estão gastas\nde tanto ser encaixado\ne removido."
+    },
+    {
+      "id": 215,
+      "phys_rank": 219,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Gold Emblem ",
+      "trad_fan": "Emblema ouro",
+      "text_pt": "Emblema Dourado"
+    },
+    {
+      "id": 216,
+      "phys_rank": 220,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,47}{BR2:ffff,16b}Musical Score ",
+      "trad_fan": "{IF:6,47}{BR2:ffff,16b}Partitura",
+      "text_pt": "{IF:6,47}{BR2:ffff,16b}Partitura Musical"
+    },
+    {
+      "id": 217,
+      "phys_rank": 222,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's titled, \n“Moonlight Sonata”. ",
+      "trad_fan": "Chama-se “Sonata ao\nLuar”.",
+      "text_pt": "O título é:\n“Sonata ao Luar”."
+    },
+    {
+      "id": 218,
+      "phys_rank": 223,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The complete musical\nscore of the “Moonlight\nSonata”. ",
+      "trad_fan": "A partitura completa da\n“Sonata ao Luar”.",
+      "text_pt": "A partitura completa da\n“Sonata ao Luar”."
+    },
+    {
+      "id": 219,
+      "phys_rank": 224,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Red Gemstone ",
+      "trad_fan": "Joia Verm.",
+      "text_pt": "Joia Vermelha"
+    },
+    {
+      "id": 220,
+      "phys_rank": 225,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's beautifully cut and\npolished to a mirror-{BTN}{PAGE}like surface. ",
+      "trad_fan": "Esta pedra brilhante e\npolida reflete muita luz.",
+      "text_pt": "Lapidada e polida até\nficar com superfície\nespelhada."
+    },
+    {
+      "id": 221,
+      "phys_rank": 226,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Blue Gemstone ",
+      "trad_fan": "Joia azul",
+      "text_pt": "Joia Azul"
+    },
+    {
+      "id": 222,
+      "phys_rank": 227,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Yellow Gemstone ",
+      "trad_fan": "Joia amar.",
+      "text_pt": "Joia Amarela"
+    },
+    {
+      "id": 223,
+      "phys_rank": 228,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Broken Shotgun ",
+      "trad_fan": "Doze ruim",
+      "text_pt": "Escopeta Quebrada"
+    },
+    {
+      "id": 224,
+      "phys_rank": 229,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's broken and can't be\nfired. Maybe there's\nanother use for this... ",
+      "trad_fan": "Não dá para atirar com\na esp. avariada{BTN}{PAGE}Talvez exista\noutro jeito de\nusá-la...",
+      "text_pt": "Está quebrada e não\ndispara. Talvez haja\noutro uso para ela…"
+    },
+    {
+      "id": 225,
+      "phys_rank": 230,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,4c}{BR2:16c,ffff}Herbicide ",
+      "trad_fan": "{IF:6,4c}{BR2:16c,ffff}Herbicida",
+      "text_pt": "{IF:6,4c}{BR2:16c,ffff}Herbicida"
+    },
+    {
+      "id": 226,
+      "phys_rank": 232,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A chemical agent to\ndestroy plant growth. ",
+      "trad_fan": "Um agente químico que\ndestrói as plantas.",
+      "text_pt": "Um agente químico para\ndestruir vegetação."
+    },
+    {
+      "id": 227,
+      "phys_rank": 233,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Lighter ",
+      "trad_fan": "Isqueiro",
+      "text_pt": "Isqueiro"
+    },
+    {
+      "id": 228,
+      "phys_rank": 234,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:7,0}{BR2:16d,ffff}Words are carved on it.\n“Don't play with fire! \nLove, Jessica” ",
+      "trad_fan": "{IF:7,0}{BR2:16d,ffff}No isqueiro estão\ngravadas as palavras: “Não\nbrinque com fogo! {BTN}{PAGE}Beijos, Jessica”",
+      "text_pt": "{IF:7,0}{BR2:16d,ffff}Há palavras gravadas:\n“Não brinque com fogo!\nCom amor, Jessica”"
+    },
+    {
+      "id": 229,
+      "phys_rank": 236,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Serum ",
+      "trad_fan": "Soro",
+      "text_pt": "Soro"
+    },
+    {
+      "id": 230,
+      "phys_rank": 237,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's just enough for\none dose. ",
+      "trad_fan": "Dá para uma dose.",
+      "text_pt": "Há apenas o suficiente\npara uma dose."
+    },
+    {
+      "id": 231,
+      "phys_rank": 238,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Transceiver ",
+      "trad_fan": "Rádio",
+      "text_pt": "Rádio Comunicador"
+    },
+    {
+      "id": 232,
+      "phys_rank": 239,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It hasn't been used. ",
+      "trad_fan": "Ainda não foi\nusada.",
+      "text_pt": "Ainda não foi usado."
+    },
+    {
+      "id": 233,
+      "phys_rank": 240,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Empty Bottle ",
+      "trad_fan": "Garrafa vazia",
+      "text_pt": "Frasco Vazio"
+    },
+    {
+      "id": 234,
+      "phys_rank": 241,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's nothing inside. ",
+      "trad_fan": "Está vazio.",
+      "text_pt": "Não há nada dentro."
+    },
+    {
+      "id": 235,
+      "phys_rank": 242,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's nothing inside. ",
+      "trad_fan": "Está vazio.",
+      "text_pt": "Não há nada dentro."
+    },
+    {
+      "id": 236,
+      "phys_rank": 243,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Water ",
+      "trad_fan": "Ag.",
+      "text_pt": "Água"
+    },
+    {
+      "id": 237,
+      "phys_rank": 244,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's water inside\nthe bottle. ",
+      "trad_fan": "Há água na\ngarrafa.",
+      "text_pt": "Há água dentro do\nfrasco."
+    },
+    {
+      "id": 238,
+      "phys_rank": 245,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "UMB No.3 ",
+      "trad_fan": "UMB Nº3",
+      "text_pt": "UMB Nº3"
+    },
+    {
+      "id": 239,
+      "phys_rank": 246,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can synthesize\nV-JOLT using this\nchemical. ",
+      "trad_fan": "Você pode produzir V-JOLT\ncom esta substância\nquímica.",
+      "text_pt": "É possível sintetizar\nV-JOLT usando este\ncomposto químico."
+    },
+    {
+      "id": 240,
+      "phys_rank": 247,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "NP-004 ",
+      "trad_fan": "NP-004",
+      "text_pt": "NP-004"
+    },
+    {
+      "id": 241,
+      "phys_rank": 248,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "To complete the\nsynthesis of V-JOLT,\nyou need to combine{BTN}{PAGE}another chemical. ",
+      "trad_fan": "Para produzir V-JOLT,\né preciso adicionar outra\nsubstância química.",
+      "text_pt": "Para concluir a síntese\ndo V-JOLT, é preciso\ncombinar outro{BTN}{PAGE}composto químico."
+    },
+    {
+      "id": 242,
+      "phys_rank": 249,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Yellow-6 ",
+      "trad_fan": "Amar.-6",
+      "text_pt": "Amarelo-6"
+    },
+    {
+      "id": 243,
+      "phys_rank": 250,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "UMB No.7 ",
+      "trad_fan": "UMB Nº7",
+      "text_pt": "UMB Nº7"
+    },
+    {
+      "id": 244,
+      "phys_rank": 251,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "UMB No.10 ",
+      "trad_fan": "UMB Nº10",
+      "text_pt": "UMB Nº10"
+    },
+    {
+      "id": 245,
+      "phys_rank": 252,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "VP-017 ",
+      "trad_fan": "VP-017",
+      "text_pt": "VP-017"
+    },
+    {
+      "id": 246,
+      "phys_rank": 253,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You're almost done\nsynthesizing V-JOLT. ",
+      "trad_fan": "A síntese do V-JOLT\nestá quase pronta.",
+      "text_pt": "A síntese do V-JOLT\nestá quase pronta."
+    },
+    {
+      "id": 247,
+      "phys_rank": 254,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "V-JOLT ",
+      "trad_fan": "V-JOLT",
+      "text_pt": "V-JOLT"
+    },
+    {
+      "id": 248,
+      "phys_rank": 255,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a distinctively\nbrown liquid. ",
+      "trad_fan": "é um líquido de cor\nmarrom característica.",
+      "text_pt": "É um líquido de cor\nmarrom-escura\ncaracterística."
+    },
+    {
+      "id": 249,
+      "phys_rank": 256,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You can't mix them. ",
+      "trad_fan": "Não é possível\nmisturá-los.",
+      "text_pt": "Não é possível\nmisturá-los."
+    },
+    {
+      "id": 250,
+      "phys_rank": 257,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You failed in the\nsynthesis of V-JOLT! ",
+      "trad_fan": "Falha ao produzir\nV-JOLT!",
+      "text_pt": "Você falhou na síntese\ndo V-JOLT!"
+    },
+    {
+      "id": 251,
+      "phys_rank": 258,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's starting to fume\nwith toxic gas! ",
+      "trad_fan": "Gás tóxico\ncomeça a\nescapar…",
+      "text_pt": "Está começando a exalar\ngás tóxico!"
+    },
+    {
+      "id": 252,
+      "phys_rank": 259,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's not safe to mix\nthem here. ",
+      "trad_fan": "é melhor fazer a\nmistura em outro lugar.",
+      "text_pt": "Não é seguro misturá-los\naqui."
+    },
+    {
+      "id": 253,
+      "phys_rank": 260,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Chris doesn't have the\nnecessary backgrounds\nin chemistry to mix. It{BTN}{PAGE}won't do him any good\nto keep the empty\nbottle. ",
+      "trad_fan": "Chris não entende o\nsuficiente de química.{BTN}{PAGE}Não adianta carregar\numa garrafa vazia.",
+      "text_pt": "Chris não tem o preparo\nem química necessário.{BTN}{PAGE}Não adianta guardar o\nfrasco vazio."
+    },
+    {
+      "id": 254,
+      "phys_rank": 261,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It hasn't been used. ",
+      "trad_fan": "Ainda não foi\nusada.",
+      "text_pt": "Ainda não foi usado."
+    },
+    {
+      "id": 255,
+      "phys_rank": 262,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "? ",
+      "trad_fan": " ?",
+      "text_pt": "?"
+    },
+    {
+      "id": 256,
+      "phys_rank": 263,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,5a}{BR2:16e,ffff}Unprinted Book ",
+      "trad_fan": "{IF:6,5a}{BR2:16e,ffff}Livro sem texto",
+      "text_pt": "{IF:6,5a}{BR2:16e,ffff}Livro em Branco"
+    },
+    {
+      "id": 257,
+      "phys_rank": 265,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a book with a red\ncover. ",
+      "trad_fan": "Um livro com \ncapa vermelha.",
+      "text_pt": "É um livro de capa\nvermelha."
+    },
+    {
+      "id": 258,
+      "phys_rank": 266,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a book with a red\ncover.{BTN}{PAGE}Nothing is printed on\nany of the pages. Is\nthere a special way to{BTN}{PAGE}use it? ",
+      "trad_fan": "Um livro com\ncapa vermelha. As\npáginas estão vazias.{BTN}{PAGE}Tem algum uso\nespecial?",
+      "text_pt": "É um livro de capa\nvermelha.{BTN}{PAGE}Não há nada impresso\nnas páginas. Teria algum\nuso especial?"
+    },
+    {
+      "id": 259,
+      "phys_rank": 267,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Last Book Vol.1 ",
+      "trad_fan": "Livro final, Vol. 1",
+      "text_pt": "Último Livro Vol. 1"
+    },
+    {
+      "id": 260,
+      "phys_rank": 268,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The words on the cover,\nwhat can it mean? ",
+      "trad_fan": "O que significam     \npalavras na    \ncapa?",
+      "text_pt": "O que significam as\npalavras na capa?"
+    },
+    {
+      "id": 261,
+      "phys_rank": 269,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Last Book Vol.2 ",
+      "trad_fan": "Dernier livro, Vol. 2",
+      "text_pt": "Último Livro Vol. 2"
+    },
+    {
+      "id": 262,
+      "phys_rank": 270,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The words on the cover,\nwhat can it mean? ",
+      "trad_fan": "O que significam     \npalavras na    \ncapa?",
+      "text_pt": "O que significam as\npalavras na capa?"
+    },
+    {
+      "id": 263,
+      "phys_rank": 271,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A medal was hidden\ninside the book. ",
+      "trad_fan": "O livro escondia um\nmedalhão.",
+      "text_pt": "Havia uma medalha\nescondida dentro do\nlivro."
+    },
+    {
+      "id": 264,
+      "phys_rank": 272,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "MO Disk ",
+      "trad_fan": "Disco MO",
+      "text_pt": "Disco MO"
+    },
+    {
+      "id": 265,
+      "phys_rank": 273,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It appears to be a disk\nfor rebooting a system\nof some sort. ",
+      "trad_fan": "Parece ser um disco para\nreinicializar um sistema.",
+      "text_pt": "Parece ser um disco para\nreinicializar algum tipo\nde sistema."
+    },
+    {
+      "id": 266,
+      "phys_rank": 274,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Dog Whistle ",
+      "trad_fan": "Apito de Cachorro",
+      "text_pt": "Apito de Cachorro"
+    },
+    {
+      "id": 267,
+      "phys_rank": 275,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "By blowing into it, it\ngenerates frequencies\nonly audile to the ears{BTN}{PAGE}of dogs.  You can call a\ndog with this whistle. ",
+      "trad_fan": "Este apito produz um som\naudível apenas por cães.{BTN}{PAGE}Pode chamar um cão\ncom ele.",
+      "text_pt": "Ao soprar, gera\nfrequências audíveis\napenas por cães.{BTN}{PAGE}Você pode chamar um cão\ncom este apito."
+    },
+    {
+      "id": 268,
+      "phys_rank": 276,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You blew the Dog\nWhistle. ",
+      "trad_fan": "Você soprou o\napito para cães.",
+      "text_pt": "Você soprou o Apito de\nCachorro."
+    },
+    {
+      "id": 269,
+      "phys_rank": 277,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fuse Unit ",
+      "trad_fan": "Fusíveis",
+      "text_pt": "Unidade de Fusíveis"
+    },
+    {
+      "id": 270,
+      "phys_rank": 278,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's an assembly of\nmany large fuses.  It's\nrated for high currents{BTN}{PAGE}of electricity. ",
+      "trad_fan": "Conjunto de\nvários fusíveis grandes.{BTN}{PAGE}Foram feitos para\ninstalações de alta\ncorrente.",
+      "text_pt": "Conjunto de grandes\nfusíveis projetado para\nalta corrente elétrica."
+    },
+    {
+      "id": 271,
+      "phys_rank": 279,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Capsule ",
+      "trad_fan": "Cápsula",
+      "text_pt": "Cápsula"
+    },
+    {
+      "id": 272,
+      "phys_rank": 280,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 273,
+      "phys_rank": 281,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Jewelry Box ",
+      "trad_fan": "Porta-joias",
+      "text_pt": "Porta-joias"
+    },
+    {
+      "id": 274,
+      "phys_rank": 282,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "You got the {GRN}{VAR:cb}{/C}.",
+      "trad_fan": "Você obteve:\n{GRN}{VAR:cb}{/C}.",
+      "text_pt": "Você obteve:\n{GRN}{VAR:cb}{/C}."
+    },
+    {
+      "id": 275,
+      "phys_rank": 283,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It hasn't been used. ",
+      "trad_fan": "Ainda não foi\nusada.",
+      "text_pt": "Ainda não foi usado."
+    },
+    {
+      "id": 276,
+      "phys_rank": 284,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Insecticide Spray ",
+      "trad_fan": "Spray inseticida",
+      "text_pt": "Spray Inseticida"
+    },
+    {
+      "id": 277,
+      "phys_rank": 285,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a pump-action\nspray. There's plenty of\ninsecticide inside. ",
+      "trad_fan": "é um borrifador.{BTN}{PAGE}Contém bastante\ninseticida.",
+      "text_pt": "É um borrifador manual.\nContém bastante\ninseticida."
+    },
+    {
+      "id": 278,
+      "phys_rank": 286,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "First Aid Box ",
+      "trad_fan": "Kit de 1ºs socorros",
+      "text_pt": "Caixa de 1ºs Socorros"
+    },
+    {
+      "id": 279,
+      "phys_rank": 287,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 280,
+      "phys_rank": 288,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A First Aid Spray was\ninside. ",
+      "trad_fan": "Continha um spray de\nprimeiros socorros.",
+      "text_pt": "Havia um Spray de 1ºs\nSocorros dentro."
+    },
+    {
+      "id": 281,
+      "phys_rank": 289,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Jewelry Box ",
+      "trad_fan": "Porta-joias",
+      "text_pt": "Porta-joias"
+    },
+    {
+      "id": 282,
+      "phys_rank": 290,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a round\nrecession approximately\n4{CM} in diameter. ",
+      "trad_fan": "Há uma cavidade\nredonda de uns 4 cm de\ndiâmetro.",
+      "text_pt": "Há um encaixe redondo\ncom cerca de 4{CM} de\ndiâmetro."
+    },
+    {
+      "id": 283,
+      "phys_rank": 291,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There was a Broach\ninside. ",
+      "trad_fan": "Havia um broche\ndentro.",
+      "text_pt": "Havia um Broche dentro."
+    },
+    {
+      "id": 284,
+      "phys_rank": 292,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Select a piece. \n{IF:7,c}{BR2:ffff,16f}A: OK B: Quit ",
+      "trad_fan": "Selecionar um  \nmorceau. \n{IF:7,c}{BR2:ffff,16f}A : OK B : Sair",
+      "text_pt": "Selecione uma peça.\n{IF:7,c}{BR2:ffff,16f}A: OK B: Sair"
+    },
+    {
+      "id": 285,
+      "phys_rank": 294,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": false,
+      "orig": "Place the piece. \n{IF:7,c}{BR2:ffff,170}A: OK B: Back \n{BR1:171}",
+      "trad_fan": "Posicione a peça. \n{IF:7,c}{BR2:ffff,170}A: OK B: Voltar \n{RAW:0009}",
+      "text_pt": "Posicione a peça.\n{IF:7,c}{BR2:ffff,170}A: OK B: Voltar\n{BR1:171}"
+    },
+    {
+      "id": 286,
+      "phys_rank": 297,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It doesn't seem to fit. ",
+      "trad_fan": "Não parece\nencaixar.",
+      "text_pt": "Não parece encaixar."
+    },
+    {
+      "id": 287,
+      "phys_rank": 298,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fine adjust the piece. \n{IF:7,c}{BR2:ffff,172}A: OK B: Back ",
+      "trad_fan": "Ajuste bem a\npeça. \n{IF:7,c}{BR2:ffff,172}A: OK B: Voltar",
+      "text_pt": "Ajuste a peça.\n{IF:7,c}{BR2:ffff,172}A: OK B: Voltar"
+    },
+    {
+      "id": 288,
+      "phys_rank": 300,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Quit the puzzle? ",
+      "trad_fan": "Sair do enigma?",
+      "text_pt": "Sair do enigma?"
+    },
+    {
+      "id": 289,
+      "phys_rank": 301,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Jewelry Box ",
+      "trad_fan": "Porta-joias",
+      "text_pt": "Porta-joias"
+    },
+    {
+      "id": 290,
+      "phys_rank": 302,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There must be a way to\nopen this box. ",
+      "trad_fan": "Deve haver um\njeito de abrir esta\ncaixa.",
+      "text_pt": "Deve haver um jeito de\nabrir esta caixa."
+    },
+    {
+      "id": 291,
+      "phys_rank": 303,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a switch.\nWill you press the\nswitch? ",
+      "trad_fan": "Há um interruptor.     \nDeseja apertar  \naqui?",
+      "text_pt": "Há um botão.\nDeseja apertá-lo?"
+    },
+    {
+      "id": 292,
+      "phys_rank": 304,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Nothing's happening. ",
+      "trad_fan": "Nada acontece.",
+      "text_pt": "Nada está acontecendo."
+    },
+    {
+      "id": 293,
+      "phys_rank": 305,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a design of the\nsun and the moon.{BTN}{PAGE}On the plate it says,\n”Sunshine will awaken\nme.” ",
+      "trad_fan": "Há um desenho do sol e da\nlua. Na placa está escrito:{BTN}{PAGE}“Eu despertarei com a\nluz do sol.”",
+      "text_pt": "Há o desenho do sol e da\nlua.{BTN}{PAGE}Na placa diz:\n“A luz do sol me\ndespertará.”"
+    },
+    {
+      "id": 294,
+      "phys_rank": 306,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Appears as if you\nfailed. ",
+      "trad_fan": "Parece que você\nfalhou.",
+      "text_pt": "Parece que você falhou."
+    },
+    {
+      "id": 295,
+      "phys_rank": 307,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There was a mask\ninside. ",
+      "trad_fan": "Havia uma máscara\ndentro.",
+      "text_pt": "Havia uma máscara\ndentro."
+    },
+    {
+      "id": 296,
+      "phys_rank": 308,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "First Aid Box ",
+      "trad_fan": "Kit de 1ºs socorros",
+      "text_pt": "Caixa de 1ºs Socorros"
+    },
+    {
+      "id": 297,
+      "phys_rank": 309,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 298,
+      "phys_rank": 310,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There was a Green\nHerb inside. ",
+      "trad_fan": "Havia uma erva verde\ndentro.",
+      "text_pt": "Havia uma Erva Verde\ndentro."
+    },
+    {
+      "id": 299,
+      "phys_rank": 311,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "First Aid Box ",
+      "trad_fan": "Kit de 1ºs socorros",
+      "text_pt": "Caixa de 1ºs Socorros"
+    },
+    {
+      "id": 300,
+      "phys_rank": 312,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 301,
+      "phys_rank": 313,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There was a Blue Herb\ninside. ",
+      "trad_fan": "Havia uma erva azul\ndentro.",
+      "text_pt": "Havia uma Erva Azul\ndentro."
+    },
+    {
+      "id": 302,
+      "phys_rank": 314,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Signal Rockets ",
+      "trad_fan": "Sinalizadores",
+      "text_pt": "Sinalizadores"
+    },
+    {
+      "id": 303,
+      "phys_rank": 315,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Pryotechnic Signal\nRockets.\nI can signal Brad with{BTN}{PAGE}this. ",
+      "trad_fan": "Sinalizadores\npirotécnicos.\n{BTN}{PAGE}Posso usá-los para\navisar Brad.",
+      "text_pt": "Sinalizadores\npirotécnicos.{BTN}{PAGE}Posso fazer sinal para\no Brad com isto."
+    },
+    {
+      "id": 304,
+      "phys_rank": 316,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Broken Flamethrower ",
+      "trad_fan": "Lança-chamas qbr.",
+      "text_pt": "Lança-chamas Quebrado"
+    },
+    {
+      "id": 305,
+      "phys_rank": 317,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The muzzle is broken. \nIt can't be fired. ",
+      "trad_fan": "A ponta está quebrada.\nNão dá para usar.",
+      "text_pt": "O bico está quebrado.\nNão pode ser disparado."
+    },
+    {
+      "id": 306,
+      "phys_rank": 318,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Wooden Mount ",
+      "trad_fan": "Placa de madeira",
+      "text_pt": "Suporte de Madeira"
+    },
+    {
+      "id": 307,
+      "phys_rank": 319,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a paper\nattached on the inside.\nNothing is written on it.",
+      "trad_fan": "Há um papel dentro.\nNão há nada escrito.",
+      "text_pt": "Há um papel fixado na\nparte interna. Não há\nnada escrito nele."
+    },
+    {
+      "id": 308,
+      "phys_rank": 320,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's a paper\nattached on the inside.\nNothing is written on it.",
+      "trad_fan": "Há um papel dentro.\nNão há nada escrito.",
+      "text_pt": "Há um papel fixado na\nparte interna. Não há\nnada escrito nele."
+    },
+    {
+      "id": 309,
+      "phys_rank": 321,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Slide Filter ",
+      "trad_fan": "Filtro slides",
+      "text_pt": "Filtro de Slides"
+    },
+    {
+      "id": 310,
+      "phys_rank": 322,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There are red colored\nslides are inside.\nNothing's on it. ",
+      "trad_fan": "Há slides vermelhos\ndentro.{BTN}{PAGE}Não há nada neles.",
+      "text_pt": "Há slides vermelhos\ndentro. Não há nada\nneles."
+    },
+    {
+      "id": 311,
+      "phys_rank": 323,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Control Room Key ",
+      "trad_fan": "Chave sala controle",
+      "text_pt": "Chave do Controle"
+    },
+    {
+      "id": 312,
+      "phys_rank": 324,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a key for entering\nthe Control Room. ",
+      "trad_fan": "Esta chave abre a\nsala de controle.",
+      "text_pt": "É uma chave para entrar\nna Sala de Controle."
+    },
+    {
+      "id": 313,
+      "phys_rank": 325,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fuel Supply Capsule ",
+      "trad_fan": "Frasco Combustível",
+      "text_pt": "Cápsula de Combustível"
+    },
+    {
+      "id": 314,
+      "phys_rank": 326,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's empty. ",
+      "trad_fan": "Está vazio.",
+      "text_pt": "Está vazia."
+    },
+    {
+      "id": 315,
+      "phys_rank": 327,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Dagger ",
+      "trad_fan": "Adaga",
+      "text_pt": "Adaga"
+    },
+    {
+      "id": 316,
+      "phys_rank": 328,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "By stabbing this\ndagger you'll be able to\nprotect yourself and{BTN}{PAGE}escape from hostile\nsituations. ",
+      "trad_fan": "Este punhal pode ser usado\npara se defender e escapar\nde situações perigosas.",
+      "text_pt": "Cravando esta adaga,\nvocê pode se defender e\nescapar de situações{BTN}{PAGE}hostis."
+    },
+    {
+      "id": 317,
+      "phys_rank": 329,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Flash Grenade ",
+      "trad_fan": "Granada de luz",
+      "text_pt": "Granada de Luz"
+    },
+    {
+      "id": 318,
+      "phys_rank": 330,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A self defense item.\nNormally used to\ndisturb the offender's{BTN}{PAGE}vision. ",
+      "trad_fan": "Uma ferramenta de defesa.\né usada para cegar\ntemporariamente o agressor.",
+      "text_pt": "Um item de autodefesa.\nUsado para ofuscar a\nvisão do agressor."
+    },
+    {
+      "id": 319,
+      "phys_rank": 331,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Stun Gun ",
+      "trad_fan": "ARMA DE CHOQUE",
+      "text_pt": "Arma de Choque"
+    },
+    {
+      "id": 320,
+      "phys_rank": 332,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A self defense item.\nYou'll be able to take\ndown an assailant,{BTN}{PAGE}leaving him disoriented\nmomentarily. ",
+      "trad_fan": "Uma arma de defesa.\nPode protegê-lo de um\nagressor, desorientando-o.",
+      "text_pt": "Um item de autodefesa.\nDerruba o agressor,\ndeixando-o{BTN}{PAGE}desorientado por alguns\ninstantes."
+    },
+    {
+      "id": 321,
+      "phys_rank": 333,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Bee Specimen ",
+      "trad_fan": "Exemplar de abelha",
+      "text_pt": "Espécime de Abelha"
+    },
+    {
+      "id": 322,
+      "phys_rank": 334,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a giant bee\nspecimen for mounting. \nIt's well preserved. ",
+      "trad_fan": "Um espécime de abelha\ngigante em exposição.{BTN}{PAGE}Está muito bem conservado.",
+      "text_pt": "Um espécime de abelha\ngigante para exposição.\nEstá bem conservado."
+    },
+    {
+      "id": 323,
+      "phys_rank": 335,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,74}{BR2:173,ffff}Lure w/out hook ",
+      "trad_fan": "{IF:6,74}{BR2:173,ffff}Isca sem anzol",
+      "text_pt": "{IF:6,74}{BR2:173,ffff}Isca sem Anzol"
+    },
+    {
+      "id": 324,
+      "phys_rank": 337,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a lure shaped like a\nbee. There's no hook on\nit. ",
+      "trad_fan": "é uma isca\nque retrata uma\nabelha.{BTN}{PAGE}Ela não tem\nanzol.",
+      "text_pt": "É uma isca em formato\nde abelha. Não tem\nanzol."
+    },
+    {
+      "id": 325,
+      "phys_rank": 338,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Fishhook ",
+      "trad_fan": "Anzol",
+      "text_pt": "Anzol"
+    },
+    {
+      "id": 326,
+      "phys_rank": 339,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a hook for fishing. ",
+      "trad_fan": "Um anzol de pesca.",
+      "text_pt": "É um anzol de pesca."
+    },
+    {
+      "id": 327,
+      "phys_rank": 340,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Lure of a bee ",
+      "trad_fan": "Isca de abelha",
+      "text_pt": "Isca de Abelha"
+    },
+    {
+      "id": 328,
+      "phys_rank": 341,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a lure shaped like a\nbee with the hook\nattached. ",
+      "trad_fan": "Uma isca em forma de abelha\ncom um anzol preso.",
+      "text_pt": "É uma isca em formato\nde abelha com um anzol\npreso."
+    },
+    {
+      "id": 329,
+      "phys_rank": 342,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,77}{BR2:174,ffff}X-Ray of CLARK ",
+      "trad_fan": "{IF:6,77}{BR2:174,ffff}Rádio de CLARK",
+      "text_pt": "{IF:6,77}{BR2:174,ffff}Raio-X de CLARK"
+    },
+    {
+      "id": 330,
+      "phys_rank": 344,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A name is on it.\n“CLARK DAVID” ",
+      "trad_fan": "Um nome é escrito\naqui. “CLARK DAVID”",
+      "text_pt": "Há um nome escrito:\n“CLARK DAVID”"
+    },
+    {
+      "id": 331,
+      "phys_rank": 345,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,78}{BR2:175,ffff}X-Ray of GAIL ",
+      "trad_fan": "{IF:6,78}{BR2:175,ffff}Raio-X GAIL",
+      "text_pt": "{IF:6,78}{BR2:175,ffff}Raio-X de GAIL"
+    },
+    {
+      "id": 332,
+      "phys_rank": 347,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A name is on it.\n“GAIL HOLLAND” ",
+      "trad_fan": "Nome inscrito\naqui.\n“GAIL HOLLAND“",
+      "text_pt": "Há um nome escrito:\n“GAIL HOLLAND”"
+    },
+    {
+      "id": 333,
+      "phys_rank": 348,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Battery Pack ",
+      "trad_fan": "Bateria",
+      "text_pt": "Pacote de Baterias"
+    },
+    {
+      "id": 334,
+      "phys_rank": 349,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An ordinary battery\nsold in stores.  Looks\nlike it could be used as{BTN}{PAGE}spares for the stun gun.",
+      "trad_fan": "Uma bateria comum,\ncomo as vendidas\nno comércio.{BTN}{PAGE}Talvez sirva para\na arma de\nchoque.",
+      "text_pt": "Uma bateria comum.\nParece servir de recarga\npara a Arma de Choque."
+    },
+    {
+      "id": 335,
+      "phys_rank": 350,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Shaft ",
+      "trad_fan": "Eixo",
+      "text_pt": "Eixo"
+    },
+    {
+      "id": 336,
+      "phys_rank": 351,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It appears to be some\nsort of key to start the\npower supply.{BTN}{PAGE}Symbols are carved in\nits side. ",
+      "trad_fan": "Parece uma chave para\nativar a energia.{BTN}{PAGE}Há símbolos gravados\nna lateral.",
+      "text_pt": "Parece ser uma espécie\nde chave para ativar a\nenergia.{BTN}{PAGE}Há símbolos gravados na\nlateral."
+    },
+    {
+      "id": 337,
+      "phys_rank": 352,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Cylinder ",
+      "trad_fan": "Cilindro",
+      "text_pt": "Cilindro"
+    },
+    {
+      "id": 338,
+      "phys_rank": 353,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "A circular metal object\nwith a hole in the\ncenter. Symbols are{BTN}{PAGE}carved in its side. ",
+      "trad_fan": "Item o metálico circular\ncom o centro oco.{BTN}{PAGE}Há símbolos gravados\nna lateral.",
+      "text_pt": "Um objeto metálico\ncircular com centro oco.{BTN}{PAGE}Há símbolos gravados na\nlateral."
+    },
+    {
+      "id": 339,
+      "phys_rank": 354,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Cylinder Shaft ",
+      "trad_fan": "Eixo cilíndrico",
+      "text_pt": "Eixo Cilíndrico"
+    },
+    {
+      "id": 340,
+      "phys_rank": 355,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Symbols are carved in\nits side. Will you turn\nit? ",
+      "trad_fan": "Há símbolos gravados\nao lado. Quer\ngirá-los?",
+      "text_pt": "Há símbolos gravados na\nlateral. Deseja girá-lo?"
+    },
+    {
+      "id": 341,
+      "phys_rank": 356,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,7d}{BR2:176,ffff}Mask w/out all ",
+      "trad_fan": "{IF:6,7d}{BR2:176,ffff}Másc. da Morte",
+      "text_pt": "{IF:6,7d}{BR2:176,ffff}Máscara sem os Três"
+    },
+    {
+      "id": 342,
+      "phys_rank": 358,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a death mask\nwithout eyes, nose, or\nmouth. ",
+      "trad_fan": "Máscara sem olhos,\nnariz e boca.",
+      "text_pt": "Uma máscara da morte\nsem olhos, nariz nem\nboca."
+    },
+    {
+      "id": 343,
+      "phys_rank": 359,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,7e}{BR2:176,ffff}Mask w/out eyes ",
+      "trad_fan": "{IF:6,7e}{BR2:176,ffff}Másc. da Morte",
+      "text_pt": "{IF:6,7e}{BR2:176,ffff}Máscara sem Olhos"
+    },
+    {
+      "id": 344,
+      "phys_rank": 360,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a death mask\nwithout eyes. ",
+      "trad_fan": "Máscara sem olhos.",
+      "text_pt": "Uma máscara da morte\nsem olhos."
+    },
+    {
+      "id": 345,
+      "phys_rank": 361,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,7f}{BR2:176,ffff}Mask w/out nose ",
+      "trad_fan": "{IF:6,7f}{BR2:176,ffff}Másc. da Morte",
+      "text_pt": "{IF:6,7f}{BR2:176,ffff}Máscara sem Nariz"
+    },
+    {
+      "id": 346,
+      "phys_rank": 362,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's death mask without\na nose. ",
+      "trad_fan": "Máscara sem nariz.",
+      "text_pt": "Uma máscara da morte\nsem nariz."
+    },
+    {
+      "id": 347,
+      "phys_rank": 363,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,80}{BR2:176,ffff}Mask w/out mouth ",
+      "trad_fan": "{IF:6,80}{BR2:176,ffff}Másc. da Morte",
+      "text_pt": "{IF:6,80}{BR2:176,ffff}Máscara sem Boca"
+    },
+    {
+      "id": 348,
+      "phys_rank": 364,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "It's a death mask\nwithout a mouth. ",
+      "trad_fan": "Máscara sem boca.",
+      "text_pt": "Uma máscara da morte\nsem boca."
+    },
+    {
+      "id": 349,
+      "phys_rank": 365,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "{IF:6,81}{BR2:177,ffff}Music, mid-pages",
+      "trad_fan": "{IF:6,80}Partitura, meio",
+      "text_pt": "{IF:6,81}{BR2:177,ffff}Partitura (Meio)"
+    },
+    {
+      "id": 350,
+      "phys_rank": 367,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "The beginning and the\nlast sections of the\nmusic are missing. ",
+      "trad_fan": "O início e o fim da\npartitura desapareceram.",
+      "text_pt": "Faltam o início e a\nparte final da\npartitura."
+    },
+    {
+      "id": 351,
+      "phys_rank": 368,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "Map ",
+      "trad_fan": "Mapa",
+      "text_pt": "Mapa"
+    },
+    {
+      "id": 352,
+      "phys_rank": 369,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "There's nothing\nwritten. ",
+      "trad_fan": "Não há nada escrito.",
+      "text_pt": "Não há nada escrito."
+    },
+    {
+      "id": 353,
+      "phys_rank": 370,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "First Aid Box ",
+      "trad_fan": "Kit de 1ºs socorros",
+      "text_pt": "Caixa de 1ºs Socorros"
+    },
+    {
+      "id": 354,
+      "phys_rank": 371,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 355,
+      "phys_rank": 372,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An herb mix of green\nand blue herb was\ninside. ",
+      "trad_fan": "Havia uma mistura de\nervas verdes e azuis\ndentro.",
+      "text_pt": "Havia uma mistura de\nErvas Verde e Azul\ndentro."
+    },
+    {
+      "id": 356,
+      "phys_rank": 373,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "First Aid Box ",
+      "trad_fan": "Kit de 1ºs socorros",
+      "text_pt": "Caixa de 1ºs Socorros"
+    },
+    {
+      "id": 357,
+      "phys_rank": 374,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "",
+      "trad_fan": "",
+      "text_pt": ""
+    },
+    {
+      "id": 358,
+      "phys_rank": 375,
+      "shared_with": null,
+      "lead_zero": true,
+      "terminated": true,
+      "orig": "An herb mix of two\ngreen herbs was inside. ",
+      "trad_fan": "Havia uma mistura de duas\nervas verdes dentro.",
+      "text_pt": "Havia uma mistura de\n2 Ervas Verdes dentro."
+    },
+    {
+      "id": 359,
+      "phys_rank": 119,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Coin ",
+      "trad_fan": "Peça",
+      "text_pt": "Moeda"
+    },
+    {
+      "id": 360,
+      "phys_rank": 141,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Musical Score ",
+      "trad_fan": "Partitura musical",
+      "text_pt": "Partitura Musical"
+    },
+    {
+      "id": 361,
+      "phys_rank": 198,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Crank ",
+      "trad_fan": "Manivela",
+      "text_pt": "Manivela"
+    },
+    {
+      "id": 362,
+      "phys_rank": 201,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Crank ",
+      "trad_fan": "Manivela",
+      "text_pt": "Manivela"
+    },
+    {
+      "id": 363,
+      "phys_rank": 221,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Moonlight Sonata ",
+      "trad_fan": "Sonata ao Luar",
+      "text_pt": "Sonata ao Luar"
+    },
+    {
+      "id": 364,
+      "phys_rank": 231,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Chemical ",
+      "trad_fan": "Produto químico",
+      "text_pt": "Composto Químico"
+    },
+    {
+      "id": 365,
+      "phys_rank": 235,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "It's a brass lighter\ncoated with gold. ",
+      "trad_fan": "um isqueiro de\nlatão banhado a ouro.",
+      "text_pt": "É um isqueiro de latão\nbanhado a ouro."
+    },
+    {
+      "id": 366,
+      "phys_rank": 264,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Red Book ",
+      "trad_fan": "Livro rubro",
+      "text_pt": "Livro Vermelho"
+    },
+    {
+      "id": 367,
+      "phys_rank": 293,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Y: OK B: Quit ",
+      "trad_fan": "Y : OK B : Sair",
+      "text_pt": "Y: OK B: Sair"
+    },
+    {
+      "id": 368,
+      "phys_rank": 295,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": false,
+      "orig": "Y: OK B: Back \n",
+      "trad_fan": "Y: OK B: Voltar \n \n",
+      "text_pt": "Y: OK B: Voltar\n"
+    },
+    {
+      "id": 369,
+      "phys_rank": 296,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "L·R: Rotate ",
+      "trad_fan": "LR: Girar",
+      "text_pt": "L·R: Girar"
+    },
+    {
+      "id": 370,
+      "phys_rank": 299,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Y: OK B: Back ",
+      "trad_fan": "Y: OK B: Voltar",
+      "text_pt": "Y: OK B: Voltar"
+    },
+    {
+      "id": 371,
+      "phys_rank": 336,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Lure of a bee ",
+      "trad_fan": "Isca de abelha",
+      "text_pt": "Isca de Abelha"
+    },
+    {
+      "id": 372,
+      "phys_rank": 343,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "X-Ray ",
+      "trad_fan": "Radiografia",
+      "text_pt": "Radiografia"
+    },
+    {
+      "id": 373,
+      "phys_rank": 346,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "X-Ray ",
+      "trad_fan": "Radiografia",
+      "text_pt": "Radiografia"
+    },
+    {
+      "id": 374,
+      "phys_rank": 357,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Death Mask ",
+      "trad_fan": "MASCARA DA MORTE",
+      "text_pt": "Máscara da Morte"
+    },
+    {
+      "id": 375,
+      "phys_rank": 366,
+      "shared_with": null,
+      "lead_zero": false,
+      "terminated": true,
+      "orig": "Musical Score ",
+      "trad_fan": "Partitura musical",
+      "text_pt": "Partitura Musical"
+    }
+  ]
+}
