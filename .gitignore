@@ -1,0 +1,45 @@
+# Imagens de disco e dumps (NUNCA versionar arquivos do jogo)
+*.iso
+*.ciso
+*.gcm
+*.rvz
+*.gcz
+*.nkit
+*.dol
+*.dat
+*.tpl
+*.bin
+*.thp
+*.adp
+
+# Patches binários grandes (distribuídos via GitHub Releases)
+*.xdelta
+*.vcdiff
+*.bps
+*.ups
+*.ips
+
+# Pastas de trabalho locais
+original/
+tradFans/
+corrigido/
+work/
+tmp/
+dist/
+build/
+extracted/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

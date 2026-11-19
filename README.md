@@ -1,0 +1,17 @@
+# Resident Evil Remake (GameCube) — Patch de Tradução PT-BR Revisada
+
+Revisão completa e correção integral da tradução em Português do Brasil (PT-BR) de **Resident Evil Remake** (*Biohazard* / `GBIE08` — Nintendo GameCube, Discos 1 e 2), distribuída em formato de **patch** para as ISOs originais em inglês (USA).
+
+> [!IMPORTANT]
+> Este repositório **não contém** ISOs, ROMs ou arquivos proprietários do jogo. O projeto distribui apenas scripts, bancos de texto revisados, documentação e patches diferenciais para aplicação sobre cópias legítimas do jogo.
+
+---
+
+## Status do Repositório
+
+Repositório inicializado. Próximas etapas planejadas:
+- [ ] Geração e validação dos patches para o Disco 1 e Disco 2 (versão USA)
+- [ ] Inclusão dos scripts de extração, revisão, empacotamento e validação
+- [ ] Documentação completa dos créditos da tradução original
+- [ ] Publicação do `CHANGELOG.md` detalhado com todas as correções
+- [ ] Guia passo a passo de aplicação do patch (PC / Dolphin / Wii / GameCube)
