@@ -596,18 +596,23 @@ class DiscReader:
 GC_MINI_DVD_SIZE = 1459978240  # 0x57058000
 
 
-def rebuild_gc_iso(base_iso_path: Path, out_iso_path: Path, replacements: Dict[str, bytes]) -> None:
+def rebuild_gc_iso(
+    base_iso_path: Path,
+    out_iso_path: Path,
+    replacements: Dict[str, bytes],
+    dol_replacement: Optional[bytes] = None,
+) -> None:
     """
-    Creates a clean GameCube ISO from base_iso_path (raw .iso), replacing specified files.
+    Creates a clean GameCube ISO from base_iso_path (.iso, .gcm, or .ciso), replacing specified files
+    and optionally patching main.dol.
     - If a replacement file fits within the original allocated gap before the next file on disc,
       it is written in-place!
-    - If it grows beyond its original gap, it is allocated cleanly in the free space after the last
-      file on disc (aligned to 0x800 = 2048 bytes, standard DVD sector alignment, which also satisfies 32B!),
+    - If it grows beyond its original gap, it is allocated cleanly in the largest free region on disc
+      (aligned to 0x800 = 2048 bytes, standard DVD sector alignment, which also satisfies 32B!),
       and the old slot is zeroed cleanly.
     - Updates fst.bin offsets & sizes accurately.
     """
     reader = DiscReader(base_iso_path)
-    assert not reader.is_ciso, "base_iso_path must be a raw .iso"
     info = reader.parse_gc()
     files = info["files"]
     fst_idx_map = info["fst_index_map"]
@@ -626,23 +631,50 @@ def rebuild_gc_iso(base_iso_path: Path, out_iso_path: Path, replacements: Dict[s
             next_off = sorted_by_off[idx + 1][1][0]
             max_gap[fpath] = next_off - foff
         else:
-            max_gap[fpath] = (fsz + 0x7FF) & ~0x7FF
+            max_gap[fpath] = GC_MINI_DVD_SIZE - foff
 
-    # Start allocation cursor after the last file on disc, aligned to 0x800
+    # Choose the largest contiguous free region (either after last file or between FST and first file)
+    fst_end = ((info["fst_off"] + info["fst_size"]) + 0x7FF) & ~0x7FF
+    first_off = sorted_by_off[0][1][0]
+    head_free = max(0, first_off - fst_end)
     last_off, last_sz = sorted_by_off[-1][1]
-    alloc_cursor = ((last_off + last_sz) + 0x7FF) & ~0x7FF
+    tail_start = ((last_off + last_sz) + 0x7FF) & ~0x7FF
+    tail_free = max(0, GC_MINI_DVD_SIZE - tail_start)
+
+    if tail_free >= head_free:
+        alloc_cursor = tail_start
+        alloc_limit = GC_MINI_DVD_SIZE
+    else:
+        alloc_cursor = fst_end
+        alloc_limit = first_off
 
     out_iso_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Copy base ISO in 8MB chunks first
-    with open(base_iso_path, "rb") as src, open(out_iso_path, "wb") as dst:
-        while True:
-            buf = src.read(8 * 1024 * 1024)
-            if not buf:
-                break
-            dst.write(buf)
+    # Copy base image in 8MB chunks (seamlessly decompresses .ciso to standard 1.46GB .iso)
+    chunk_size = 8 * 1024 * 1024
+    with open(out_iso_path, "wb") as dst:
+        if not reader.is_ciso:
+            with open(base_iso_path, "rb") as src:
+                while True:
+                    buf = src.read(chunk_size)
+                    if not buf:
+                        break
+                    dst.write(buf)
+        else:
+            pos = 0
+            while pos < GC_MINI_DVD_SIZE:
+                take = min(chunk_size, GC_MINI_DVD_SIZE - pos)
+                dst.write(reader.read_at(pos, take))
+                pos += take
 
     with open(out_iso_path, "r+b") as dst:
+        if dol_replacement is not None:
+            max_dol_sz = info["fst_off"] - info["dol_off"]
+            if len(dol_replacement) > max_dol_sz:
+                raise ValueError(f"Patched main.dol ({len(dol_replacement)}) exceeds space before FST ({max_dol_sz})")
+            dst.seek(info["dol_off"])
+            dst.write(dol_replacement)
+
         for rpath, new_bytes in sorted(replacements.items()):
             old_off, old_sz = files[rpath]
             new_sz = len(new_bytes)
@@ -659,7 +691,7 @@ def rebuild_gc_iso(base_iso_path: Path, out_iso_path: Path, replacements: Dict[s
                 dst.seek(old_off)
                 dst.write(b"\x00" * old_sz)
                 new_off = alloc_cursor
-                if new_off + new_sz > GC_MINI_DVD_SIZE:
+                if new_off + new_sz > alloc_limit:
                     raise ValueError(f"Disc full! Cannot fit {rpath} ({new_sz} bytes) at 0x{new_off:x}")
                 dst.seek(new_off)
                 dst.write(new_bytes)
