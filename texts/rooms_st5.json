@@ -667,7 +667,7 @@
             "terminated": true,
             "orig": "Bio Organic Weapons Research\nGroup — Development Staff ",
             "trad_fan": "Grupo de Pesquisa de Armas\nbio-orgânicas — Desenvolvimento                    ",
-            "text_pt": "Grupo de Pesquisa de Armas\nBio-Orgânicas — Desenvolvimento"
+            "text_pt": "Pesquisa de Armas Bio-Orgânicas\n— Equipe de Desenvolvimento"
           },
           {
             "id": 9,
@@ -1313,7 +1313,7 @@
             "terminated": true,
             "orig": "{RED}{RED}“WARNING: Fuel may explode\n{X:70}if shaken or jarred”{W:120}{BTN}{PAGE}{/C}It looks like a refueling device.",
             "trad_fan": "{RED}“Atenção\n risco de explosão\n{X:70}em caso de impacto.”{W:120}\n\n{C:c4}ispositivo de abastecimento\nde combustível.                  ",
-            "text_pt": "{RED}{RED}“AVISO: O combustível pode\n{X:70}explodir se for agitado”{W:120}{BTN}{PAGE}{/C}Parece ser um dispositivo de\nreabastecimento."
+            "text_pt": "{RED}{RED}“AVISO: Pode explodir se for\n{X:70}agitado ou sofrer impacto”{W:120}{BTN}{PAGE}{/C}Parece ser um dispositivo de\nreabastecimento."
           },
           {
             "id": 11,
@@ -1635,7 +1635,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Eu te vi no jardim\ninterno...{W:100}{PAGE}Finalmente consegui te\nalcançar. {W:70}          ",
-            "text_pt": "Eu vi você lá no pátio…{W:100}{PAGE}Finalmente consegui te\nalcançar.{W:70}"
+            "text_pt": "Eu vi você lá no pátio…{W:100}{PAGE}Finalmente consegui alcançar\nvocê.{W:70}"
           },
           {
             "id": 3,
@@ -1847,7 +1847,7 @@
             "terminated": true,
             "orig": "{RED}“WARNING: Fuel may explode\n{X:70}if shaken or jarred”{W:120}{BTN}{PAGE}{/C}A refueling device for the\npower room.{BTN}{PAGE}It's not working right now\nbecause there's no fuel.{BTN}{PAGE}There's an empty capsule.",
             "trad_fan": "{RED}“Atenção\n risco de explosão\n{X:70}em caso de impacto.”{W:120}\n\n{C:c4}ispositivo de abastecimento\nda sala de alta tensão.\n\nnão funciona sem combustível.\nhá uma cápsula vazia.                                          ",
-            "text_pt": "{RED}“AVISO: O combustível pode\n{X:70}explodir se for agitado”{W:120}{BTN}{PAGE}{/C}Dispositivo de abastecimento\npara a Sala de Energia.{BTN}{PAGE}Não está funcionando agora\nporque está sem combustível.{BTN}{PAGE}Há uma cápsula vazia."
+            "text_pt": "{RED}“AVISO: Pode explodir se for\n{X:70}agitado ou sofrer impacto”{W:120}{BTN}{PAGE}{/C}Dispositivo de abastecimento\npara a Sala de Energia.{BTN}{PAGE}Não está funcionando agora\nporque está sem combustível.{BTN}{PAGE}Há uma cápsula vazia."
           },
           {
             "id": 1,
@@ -1857,7 +1857,7 @@
             "terminated": true,
             "orig": "{RED}“WARNING: Fuel may explode\n{X:70}if shaken or jarred”{W:120}{BTN}{PAGE}{/C}A refueling device for the\npower room.{BTN}{PAGE}It's not working right now\nbecause there's no fuel.",
             "trad_fan": "{RED}“Atenção\n risco de explosão\n{X:70}em caso de impacto.”{W:120}\n\n{C:c4}ispositivo de abastecimento\nda sala de alta tensão.\n\nnão funciona sem combustível.                                      ",
-            "text_pt": "{RED}“AVISO: O combustível pode\n{X:70}explodir se for agitado”{W:120}{BTN}{PAGE}{/C}Dispositivo de abastecimento\npara a Sala de Energia.{BTN}{PAGE}Não está funcionando agora\nporque está sem combustível."
+            "text_pt": "{RED}“AVISO: Pode explodir se for\n{X:70}agitado ou sofrer impacto”{W:120}{BTN}{PAGE}{/C}Dispositivo de abastecimento\npara a Sala de Energia.{BTN}{PAGE}Não está funcionando agora\nporque está sem combustível."
           },
           {
             "id": 2,
@@ -2581,7 +2581,7 @@
             "terminated": true,
             "orig": "{W:30}",
             "trad_fan": "Exatamente assim: {W:30}",
-            "text_pt": "Bem assim:{W:30}"
+            "text_pt": "Bem assim.{W:30}"
           },
           {
             "id": 19,
@@ -2621,7 +2621,7 @@
             "terminated": true,
             "orig": "{W:80}",
             "trad_fan": "Não sei se você quer\nmorrer agora. {W:80}",
-            "text_pt": "Não sei se você quer\nmorrer agora.{W:80}"
+            "text_pt": "Acho que você não quer\nmorrer ainda.{W:80}"
           },
           {
             "id": 23,
@@ -3391,7 +3391,7 @@
             "terminated": true,
             "orig": "{W:70}",
             "trad_fan": "Não culpe Barry. {W:70}",
-            "text_pt": "Não dá para culpar o Barry.{W:70}"
+            "text_pt": "Tem que adorar o Barry…{W:70}"
           },
           {
             "id": 100,
@@ -3411,7 +3411,7 @@
             "terminated": true,
             "orig": "{W:60}",
             "trad_fan": "Você fez a família dele de\nrefém! {W:60}",
-            "text_pt": "Você fez a família dele de\nrefém!{W:60}"
+            "text_pt": "Você e a Umbrella fizeram a\nfamília dele de refém!{W:60}"
           },
           {
             "id": 102,

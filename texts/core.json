@@ -201,7 +201,7 @@
       "terminated": true,
       "orig": "{SE:1,25}The sign reads,{BTN}{PAGE}“WILL NOT OPEN UNLESS IN\n{X:70}FIRST CLASS EMERGENCY”",
       "trad_fan": "{SE:1,25}A placa diz:{BTN}{PAGE}“ABRIR SOMENTE EM CASO DE\n{X:70}EMERGêNCIA ABSOLUTA”. ",
-      "text_pt": "{SE:1,25}A placa diz:{BTN}{PAGE}“NÃO ABRIR EXCETO EM\n{X:70}EMERGÊNCIA MÁXIMA”"
+      "text_pt": "{SE:1,25}A placa diz:{BTN}{PAGE}“NÃO SE ABRE EXCETO EM\n{X:70}EMERGÊNCIA MÁXIMA”"
     },
     {
       "id": 20,
@@ -331,7 +331,7 @@
       "terminated": true,
       "orig": "You used the\n{GRN}Control Room Key{/C}.{SE:1,29}",
       "trad_fan": "Você usou a {GRN}chave da\nsala de controle{/C}. {SE:1,29}         ",
-      "text_pt": "Você usou a\n{GRN}Chave do Controle{/C}.{SE:1,29}"
+      "text_pt": "Você usou a\n{GRN}Chave Sala de Controle{/C}.{SE:1,29}"
     },
     {
       "id": 33,
@@ -991,7 +991,7 @@
       "terminated": true,
       "orig": "You can't treat your wounds\nanymore. ",
       "trad_fan": "Não dá para tratar mais\nos ferimentos.     ",
-      "text_pt": "Você não precisa mais tratar\nseus ferimentos."
+      "text_pt": "Você não pode mais tratar\nseus ferimentos."
     },
     {
       "id": 99,
@@ -1121,7 +1121,7 @@
       "terminated": true,
       "orig": "{OP2:0}This is not the Resident Evil\nGame Disc.\nPlease insert the Resident\nEvil Game Disc.",
       "trad_fan": "{OP2:0}Este não é o disco de\nResident Evil.\nInsira o disco correto.",
-      "text_pt": "{OP2:0}Este não é o disco de\nResident Evil.\nInsira o disco de jogo\nResident Evil."
+      "text_pt": "{OP2:0}Este não é o disco de\nResident Evil.\nInsira o disco de jogo de\nResident Evil."
     },
     {
       "id": 112,
@@ -1601,7 +1601,7 @@
       "terminated": true,
       "orig": "",
       "trad_fan": "{OP2:0}O helicóptero da equipe Bravo\nfoi abandonado. ",
-      "text_pt": "{OP2:0}O helicóptero da Equipe Bravo\nestava caído."
+      "text_pt": "{OP2:0}O helicóptero da Equipe Bravo\nestava abandonado."
     },
     {
       "id": 160,
@@ -1721,7 +1721,7 @@
       "terminated": true,
       "orig": "",
       "trad_fan": "{OP2:0}Este caso foi muito\nestranho.     ",
-      "text_pt": "{OP2:0}Esse caso todo foi uma\nloucura."
+      "text_pt": "{OP2:0}Esse caso foi estranho demais."
     },
     {
       "id": 172,
@@ -1731,7 +1731,7 @@
       "terminated": true,
       "orig": "",
       "trad_fan": "{OP2:0}Muito.  ",
-      "text_pt": "{OP2:0}É verdade."
+      "text_pt": "{OP2:0}Estranho demais…"
     },
     {
       "id": 173,

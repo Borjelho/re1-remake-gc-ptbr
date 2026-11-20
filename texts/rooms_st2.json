@@ -157,7 +157,7 @@
             "terminated": true,
             "orig": "Suits of heavy-looking armor\nline the wall.",
             "trad_fan": "Pesadas armaduras ladeiam o\nmuro ",
-            "text_pt": "Armaduras de aparência pesada\nestão alinhadas pela parede."
+            "text_pt": "Armaduras de aparência pesada\nestão alinhadas junto à parede."
           },
           {
             "id": 3,
@@ -697,7 +697,7 @@
             "terminated": true,
             "orig": "The water tank smells like\nsomething once lived in there.{BTN}{PAGE}Perhaps someone was using it\nto raise some kind of creature. ",
             "trad_fan": "O tanque tem cheiro de algo\nque viveu aqui.{BTN}{PAGE}Talvez fosse usado para\ncriar alguma criatura.                         ",
-            "text_pt": "O tanque d'água tem cheiro de\nque algo já viveu ali.{BTN}{PAGE}Talvez alguém o usasse para\ncriar algum tipo de criatura."
+            "text_pt": "O tanque de água cheira como\nse algo já tivesse vivido ali.{BTN}{PAGE}Talvez alguém o usasse para\ncriar algum tipo de criatura."
           },
           {
             "id": 1,
@@ -862,7 +862,7 @@
             "terminated": true,
             "orig": "{W:20}{PAGE}{W:115}",
             "trad_fan": "Na minha opinião,{W:20}{PAGE}era a parte mais importante e\nalguém não queria que{W:65}{PAGE}nos a encontrasse. {W:50}                   ",
-            "text_pt": "Na minha opinião,{W:20}{PAGE}era a parte mais importante,\ne alguém não queria que{W:65}{PAGE}nós a encontrássemos.{W:50}"
+            "text_pt": "Na minha opinião,{W:20}{PAGE}era a parte mais importante,\ne alguém não queria que{W:65}{PAGE}ninguém a visse.{W:50}"
           },
           {
             "id": 9,
@@ -1080,7 +1080,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Quem...? {W:30}",
-            "text_pt": "Quem...?{W:30}"
+            "text_pt": "Você...?{W:30}"
           },
           {
             "id": 1,
@@ -1120,7 +1120,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Demônios... aqui... {W:85}     ",
-            "text_pt": "Demônios... aqui...{W:85}"
+            "text_pt": "Demônios... por toda parte...{W:85}"
           },
           {
             "id": 5,
@@ -1170,7 +1170,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Ele precisa de SORO. Eu deixei\num em outra sala. {W:100}          ",
-            "text_pt": "Ele precisa de soro. Eu deixei\num pouco em outra sala.{W:100}"
+            "text_pt": "Ele precisa de soro. Eu o deixei\nem outra sala.{W:100}"
           },
           {
             "id": 10,
@@ -1340,7 +1340,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Quem fez isso? {W:60}",
-            "text_pt": "Quem fez isso?{W:60}"
+            "text_pt": "O que fez isso com você?{W:60}"
           },
           {
             "id": 27,
@@ -1470,7 +1470,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Bem.{W:50}{PAGE}Os outros... {W:50}   ",
-            "text_pt": "Certo...{W:50}{PAGE}Os outros...{W:50}"
+            "text_pt": "Estou bem...{W:50}{PAGE}Os outros...{W:50}"
           }
         ]
       }
@@ -1636,7 +1636,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Você deve melhorar, eu apliquei\nSORO em você. Mas repito={W:100}{PAGE}não... {W:69}              ",
-            "text_pt": "Você vai melhorar, apliquei\no soro. Mas lembre-se:{W:100}{PAGE}nada de...{W:69}"
+            "text_pt": "Você vai ficar bem, apliquei\no soro. E de novo,{W:100}{PAGE}não faça nada...{W:69}"
           },
           {
             "id": 13,
@@ -1646,7 +1646,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Imprudências? Vou tentar\nlembrar disso. {W:86}      ",
-            "text_pt": "Imprudências? Vou tentar\nme lembrar disso.{W:86}"
+            "text_pt": "Que você não faria? Vou tentar\nme lembrar disso.{W:86}"
           },
           {
             "id": 14,
@@ -1853,7 +1853,7 @@
             "terminated": true,
             "orig": "{W:60}",
             "trad_fan": "E hora de retribuir\no favor… {W:60}             ",
-            "text_pt": "É hora de retribuir\no favor...{W:60}"
+            "text_pt": "Hora do troco!{W:60}"
           },
           {
             "id": 1,
@@ -2231,7 +2231,7 @@
             "terminated": true,
             "orig": "It's attached to something and\nrefuses to budge. ",
             "trad_fan": "Está preso a alguma coisa e\nnão se move.                 ",
-            "text_pt": "Está preso a alguma coisa\ne não sai do lugar."
+            "text_pt": "Está presa a alguma coisa\ne não sai do lugar."
           },
           {
             "id": 5,
@@ -2465,7 +2465,7 @@
             "terminated": true,
             "orig": "Inside the cardboard box lies\nthe discarded shell of a molting{BTN}{PAGE}spider.",
             "trad_fan": "Na caixa de papelão se\nencontra a casca de uma{BTN}{PAGE}aranha que está na muda. ",
-            "text_pt": "Dentro da caixa de papelão\nestá a casca descartada de{BTN}{PAGE}uma aranha."
+            "text_pt": "Dentro da caixa de papelão\nestá a casca descartada de{BTN}{PAGE}uma aranha em muda."
           }
         ]
       }

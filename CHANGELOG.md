@@ -2,7 +2,7 @@
 
 Este documento registra todas as correções textuais, de gameplay, de *lore*, de sincronia e de integridade binária aplicadas sobre a tradução fã original de **Resident Evil Remake** (*Biohazard* / `GBIE08` — Nintendo GameCube, Discos 1 e 2).
 
-> Para consultar **todas as 1.970 entradas modificadas linha por linha** (Original USA × Tradução Fã × Revisada), acesse [docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md).
+> Para consultar **todas as 1.972 entradas modificadas linha por linha** (Original USA × Tradução Fã × Revisada), acesse [docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md).
 
 ---
 
@@ -11,14 +11,49 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 | Arquivo / Setor | Total de Entradas | Entradas Revisadas | Cobertura |
 | :--- | :---: | :---: | :---: |
 | `etc/core.dat` (`texts/core.json`) | 219 | 202 | 92,2% |
-| `subscr/subscr.dat` — Tabela 1: Itens e Menus (`texts/subscr_items.json`) | 376 | 301 | 80,1% |
+| `subscr/subscr.dat` — Tabela 1: Itens e Menus (`texts/subscr_items.json`) | 376 | 303 | 80,6% |
 | `subscr/subscr.dat` — Tabela 2: Documentos (`texts/subscr_docs.json`) | 44 | 31 | 70,5% |
 | Estágio 1 — Mansão 1º Andar (`texts/rooms_st1.json`) | 373 | 347 | 93,0% |
 | Estágio 2 — Mansão 2º Andar e Cripta (`texts/rooms_st2.json`) | 230 | 223 | 97,0% |
 | Estágio 3 — Pátio e Residência (`texts/rooms_st3.json`) | 245 | 231 | 94,3% |
 | Estágio 4 — Cavernas, Aqua Ring e Altar (`texts/rooms_st4.json`) | 291 | 278 | 95,5% |
 | Estágio 5 — Laboratório Subterrâneo (`texts/rooms_st5.json`) | 362 | 357 | 98,6% |
-| **Total Geral (112 salas + arquivos globais)** | **2.140** | **1.970** | **92,1%** |
+| **Total Geral (112 salas + arquivos globais)** | **2.140** | **1.972** | **92,1%** |
+
+---
+
+## [v1.0.1] — Segunda Revisão Integral (Tradução, Lore, Gênero e Consistência)
+
+Revisão completa das 2.140 entradas textuais com **86 correções adicionais** distribuídas pelos 8 bancos JSON em `texts/`:
+
+### 1. Correções Críticas de Sentido, Lore e Gênero (7)
+
+- **Carta de Jessica Trevor (`Doc [42]`):** corrigida inversão de sentido herdada da tradução fã — as injeções devolvem temporariamente a lucidez a Jessica (*"consegue pensar direito, mas fica chocada e triste"*).
+- **Diário de Lisa Trevor (`Doc [43]`):** corrigido falso cognato residual do francês (*attaché* → `"papai colado"` / `"mamãe colada"` e `"qundo colei maMãe"` em 1ª pessoa, alinhado a `Doc [23]`).
+- **Vaso de ervas esgotado (`core[98]`):** corrigida inversão de sentido em gameplay de `"Você não precisa mais tratar seus ferimentos."` para **`"Você não pode mais tratar seus ferimentos."`**.
+- **Salão Principal — abertura de Chris (`st1/r106.dat:s12[5]`):** corrigida legenda de Jill de `"Nada."` para **`"Não..."`** conforme o áudio inglês da cena.
+- **Altar — Wesker e Lisa Trevor (`st3/r315.dat:s12[0]`):** corrigido erro de concordância de gênero e interlocutor (`"péssimo"` no masculino) para **`"Você é um belo desastre..."`**.
+- **Estátua da águia (`st2/r215.dat:s11[4]`):** corrigida concordância feminina referente à joia (*"Está presa a alguma coisa..."*).
+- **Richard no Quarto dos Soro (`st2/r20d.dat:s12[39]`):** corrigida fala de `"Certo..."` para **`"Estou bem..."`** (*"I'm okay... The others..."*).
+
+### 2. Fidelidade ao Roteiro/Áudio do Remake de 2002
+
+- Removidos resquícios do RE1 de 1996 e da base PAL francesa nas legendas de cena:
+  - **Mansão 1º Andar:** `st1/r105.dat:s12[13]` (Kenneth morto por *"essa coisa"*), `st1/r106.dat:s12[8, 33, 87]` (Wesker protegendo a área; Barry instruindo a não sair do salão; *"Vão vocês dois"*), `st1/r100.dat:s12[11]` (fala de Rebecca restaurada sem `"produtos químicos"` inventados).
+  - **Mansão 2º Andar:** `st2/r210.dat:s12[0]` (**`"Hora do troco!"`** para *"Payback time!"*), `st2/r20e.dat:s12[12..13]` (diálogo de Rebecca e Chris fiel ao áudio), `st2/r20d.dat:s12[4, 26]` (*"Demônios... por toda parte..."* e *"O que fez isso com você?"*).
+  - **Laboratório e Final:** `st5/r513.dat:s12[101]` (**`"Você e a Umbrella fizeram a família dele de refém!"`**, restaurando o gatilho da réplica imediata de Wesker em `s12[103]`) e `core[171..172]` (eco dramático na FMV final: *"Esse caso foi estranho demais."* / *"Estranho demais…"*).
+
+### 3. Glossário, Consistência, Puzzles e Gramática
+
+- **Glossário e nomes unificados:**
+  - *Diário do Zelador* (`Doc [07]`): alinhado ao glossário canônico com **`"Coceira. Gostoso."`**, `"Coceira coceira"` e `"pegajosa"` (em vez de `"suada"`).
+  - `subscr_items[372, 373]`: unificados de `"Radiografia"` para **`"Raio-X"`** (em consistência com `[329, 331]` `"Raio-X de CLARK/GAIL"`).
+  - *Esquiva de Emergência* (`Doc [21]`): padronizado `"menu ITEM DE DEFESA"` (em vez de `"OBJ. DE DEFESA"`).
+  - Itens e chaves: Lança-foguetes infinito (`subscr_items[98]` → *"Dispara foguetes em sequência contínua."*), **`"Chave Sala de Controle"`** (`subscr_items[311]` e `core[32]`), **`"Carregador de Pistola"`** (`[104]`), **`"Objeto de Pedra e Metal"`** (`[177]`), **`"Cilindro com Eixo"`** (`[339]`), além de ajustes descritivos em `[8, 74, 96, 130, 334]`.
+- **Pistas, avisos, gramática e estilo:**
+  - Pistas e mecânicas: `core[19]` (`"NÃO SE ABRE EXCETO EM EMERGÊNCIA MÁXIMA"`), `st1/r106.dat:s11[10]` (pista do encaixe vazio), válvulas e comporta do Aquário (`st4/r411.dat:s11[1, 3..5, 19..20, 27, 30..31]`), risco de impacto além de agitação na Cápsula de Combustível (`st5/r50a.dat:s11[10]`, `st5/r50f.dat:s11[0..1]`).
+  - Correções gramaticais e de estilo: `st3/r312.dat:s11[1]` (`"Brasão/Brasões encaixado(s)."`), rádio de Brad (`st3/r304.dat:s12[7]` no plural `"Estão me ouvindo?!"`), `st3/r317.dat:s11[1]` (sujeito explícito para a pólvora), `st4/r40d.dat:s11[0]` (`"amontoados"`), `Doc [11]` (clareza de sujeito) e polimentos pontuais em `core`, `subscr_docs` e `st1`–`st5`.
+- **Buffers fixos de `subscr/subscr.dat`:** Tabela 1 ocupando **`25.088 / 25.344 bytes`** (256 B livres); Tabela 2 ocupando **`51.360 / 55.360 bytes`** (4.000 B livres).
 
 ---
 
@@ -29,7 +64,7 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 | Setor / ID | Antes (Tradução Fã) | Original (USA) | Depois (Revisada) |
 | :--- | :--- | :--- | :--- |
 | **Descarte de Corpos** (`Doc [06]`) | *"2. Destruição dos cadáveres"* | *"2. Destruction of the head"* | **"2. DESTRUIÇÃO DA CABEÇA"** (corrige falso cognato do francês que ocultava a regra contra *Crimson Heads*) |
-| **Cápsula de Nitro** (`Item [138]`) | Opcodes `{IF:6,81}{BR2:177,ffff}` truncados | Alerta dinâmico de explosão se correr | **Opcodes e aviso de explosão restaurados 100%** |
+| **Cápsula de Combustível / Nitro** (`Item [138]`) e **Partitura** (`Item [349]`) | `[138]`: 2ª página truncada após `{RED}` (sem aviso nem `{/C}`); `[349]`: opcodes `{IF:6,81}{BR2:177,ffff}` truncados | `[138]`: alerta de explosão se correr; `[349]`: ramificação de texto | **Aviso de explosão do `[138]` e opcodes `{IF:6,81}{BR2:177,ffff}` do `[349]` restaurados 100%** |
 | **Carta de John à Ada** (`Doc [15]`) | Sentido invertido (*não* tornar público) | *"make this accident public"* | **"tornar este acidente público"** + instrução alinhada ao terminal ROPLS (*"meu nome como usuário e o seu nome como senha"*) |
 | **Relatório V-JOLT** (`Doc [12]`) | Abreviações ambíguas (*"Ag. 1"*, *"Amar.-6"*) | Cores e proporções exatas | **Cores e fórmulas escritas por extenso** (*Água*, *Amarelo-6*, *Vermelho*, *Verde*, *Laranja*, *Azul*, *Marrom-escuro*) |
 | **Dica da Gazua** (`core[2]`) | Dica suprimida (*"Fechadura antiga..."*) | *"If I had a lock pick I could probably open it."* | **"Com uma Gazua, eu provavelmente a abriria."** |
@@ -50,8 +85,8 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
   - *"Peça"* (`[170]`) → **"Moeda"**
   - *"Grimório"* (`[175]`) → **"Livro das Maldições"**
   - *"Dernier livro"*, *"morceau"*, *"Item o..."* → eliminados integralmente
-- **Diferenciação clara das 4 Máscaras da Morte** (`[341, 343, 345, 347]`):
-  - **"Máscara da Morte (sem os Três)"**, **"Máscara da Morte (sem Olhos)"**, **"Máscara da Morte (sem Nariz)"** e **"Máscara da Morte (sem Boca)"**
+- **Diferenciação clara das 4 Máscaras da Morte** (`[341, 343, 345, 347]` após examinar; `[374]` `"Máscara da Morte"` antes de examinar):
+  - **"Máscara sem os Três"**, **"Máscara sem Olhos"**, **"Máscara sem Nariz"** e **"Máscara sem Boca"**
 - **Desambiguação de itens homônimos:**
   - **"Bateria"** (elevador do pátio) vs. **"Pacote de Baterias"** (munição da arma de choque da Jill)
 - **Restauração de opcodes e tipografia:**
@@ -60,7 +95,7 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 
 ### 3. Documentos, Diários e Manuais (`subscr/subscr.dat` — Tabela 2)
 
-- **Diário do Zelador (`Doc [07]`):** todas as datas em francês (*"9 mai 1998"*, *"11 mai"*, etc.) traduzidas para o português (*"9 de maio de 1998"*...), mantendo o clássico *"Coceira. Gostoso."* (*Itchy. Tasty.*).
+- **Diário do Zelador (`Doc [07]`):** todas as datas em francês (*"9 mai 1998"*, *"11 mai"*, etc.) traduzidas para o português (*"9 de maio de 1998"*...), mantendo o clássico *"Itchy. Tasty."* (padronizado para *"Coceira. Gostoso."* na v1.0.1).
 - **Diário de Lisa Trevor (`Doc [43]`):** retraduzido preservando a escrita infantil/fonética original de 1967 (*"sinto fauta de vose"* para *"I mis yuo"*).
 - **Manual dos S.T.A.R.S. (`Doc [30]` e `Doc [31]`):** removido vazamento de texto em francês no fim de `Doc [30]` e restaurado integralmente o `Doc [31]` (que estava sobrescrito), mantendo encadeamento *fall-through* e limite de `55.360 bytes` (ocupando `51.232 bytes`).
 - **Paginação `{PAGE}` e largura de linha:** revisadas em todos os 44 documentos para evitar corte de palavras na tela de leitura do GameCube.

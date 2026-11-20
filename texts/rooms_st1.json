@@ -34,7 +34,7 @@
             "terminated": true,
             "orig": "There are several kinds of\nserum here. Many of them are{BTN}{PAGE}of a sickly color. ",
             "trad_fan": "Há vários tipos de soro.{BTN}{PAGE}A maioria tem uma cor\nsuspeita.",
-            "text_pt": "Há vários tipos de soro aqui.{BTN}{PAGE}Muitos deles têm uma\ncor estranha."
+            "text_pt": "Há vários tipos de soro aqui.{BTN}{PAGE}Muitos deles têm uma\ncor doentia."
           },
           {
             "id": 3,
@@ -44,7 +44,7 @@
             "terminated": true,
             "orig": "This shelf is full of pills and\nelixirs you've never seen.{BTN}{PAGE}Many of them have changed\ncolors. ",
             "trad_fan": "Nesta estante há remédios e\nelixires desconhecidos.{BTN}{PAGE}A maioria deles mudou\nde cor.",
-            "text_pt": "Esta estante está cheia de\npílulas e elixires estranhos.{BTN}{PAGE}Muitos deles mudaram de cor."
+            "text_pt": "Esta estante está cheia de\npílulas e elixires desconhecidos.{BTN}{PAGE}Muitos deles mudaram de cor."
           },
           {
             "id": 4,
@@ -199,7 +199,7 @@
             "terminated": true,
             "orig": "{W:150}",
             "trad_fan": "Devem ter preços de\natacado. Maioria{W:75}{PAGE}dos materiais e\nremédios é da{W:50}{PAGE}empresa Umbrella. {W:25}",
-            "text_pt": "Há tantos suprimentos\ne produtos químicos aqui...{W:75}{PAGE}A maioria destes materiais\ne medicamentos{W:50}{PAGE}é da Umbrella.{W:25}"
+            "text_pt": "Alguém aqui sabe mesmo\nconseguir um bom acordo...{W:75}{PAGE}A maioria dos suprimentos\nmédicos aqui{W:50}{PAGE}é da Umbrella.{W:25}"
           },
           {
             "id": 12,
@@ -603,7 +603,7 @@
             "terminated": true,
             "orig": "“When the two have run each\n{X:70}other through, the path to your{BTN}{PAGE}destiny will open.” ",
             "trad_fan": "“Quando os dois se\n{X:70}atravessarem, o caminho para{BTN}{PAGE}seu destino se abrirá”.",
-            "text_pt": "“Quando os dois atravessarem\n{X:70}um ao outro, o caminho para{BTN}{PAGE}o seu destino se abrirá.”"
+            "text_pt": "“Quando os dois transpassarem\n{X:70}um ao outro, o caminho para{BTN}{PAGE}o seu destino se abrirá.”"
           },
           {
             "id": 3,
@@ -673,7 +673,7 @@
             "terminated": true,
             "orig": "“When the two have run each\n{X:70}other through, the path to your{BTN}{PAGE}destiny will open.” {BTN}{PAGE}It looks like you can turn the\ngears inside the clock.{BTN}{PAGE}Try it?\n{YESNO}{BR2:d,ffff}",
             "trad_fan": "“Quando as duas espadas\n{X:70}atravessarem os cavaleiros,{BTN}{PAGE}o caminho para seu destino\nse abrirá”.{BTN}{PAGE}Parece que você pode girar as\nengrenagens{BTN}{PAGE}do relógio.{BTN}{PAGE}Tentar?\n{YESNO}{BR2:d,ffff}",
-            "text_pt": "“Quando os dois atravessarem\n{X:70}um ao outro, o caminho para{BTN}{PAGE}o seu destino se abrirá.”{BTN}{PAGE}Parece que é possível girar as\nengrenagens do relógio.{BTN}{PAGE}Tentar?\n{YESNO}{BR2:d,ffff}"
+            "text_pt": "“Quando os dois transpassarem\n{X:70}um ao outro, o caminho para{BTN}{PAGE}o seu destino se abrirá.”{BTN}{PAGE}Parece que é possível girar as\nengrenagens do relógio.{BTN}{PAGE}Tentar?\n{YESNO}{BR2:d,ffff}"
           },
           {
             "id": 10,
@@ -768,7 +768,7 @@
             "terminated": true,
             "orig": "{W:10}",
             "trad_fan": "Jill, {W:10}",
-            "text_pt": "Jill,{W:10}"
+            "text_pt": "Jill.{W:10}"
           },
           {
             "id": 5,
@@ -858,7 +858,7 @@
             "terminated": true,
             "orig": "{W:85}",
             "trad_fan": "Encontrei Kenneth... morto\npor esse monstro...{W:85}",
-            "text_pt": "Kenneth também foi morto...\ntalvez por esta criatura.{W:85}"
+            "text_pt": "Encontrei o Kenneth... morto\npor essa coisa.{W:85}"
           },
           {
             "id": 14,
@@ -999,7 +999,7 @@
             "terminated": true,
             "orig": "An oil painting in a large\nframe. {BTN}{PAGE}It's been well-preserved, and\nthe people in it are still vividly{BTN}{PAGE}depicted. ",
             "trad_fan": "Um quadro em uma grande\nmoldura.{BTN}{PAGE}A tela está bem conservada\ne as figuras mantêm{BTN}{PAGE}suas cores originais.",
-            "text_pt": "Uma pintura a óleo em uma\ngrande moldura.{BTN}{PAGE}Está bem conservada, e as\npessoas nela ainda são{BTN}{PAGE}retratadas com vivacidade."
+            "text_pt": "Uma pintura a óleo em uma\ngrande moldura.{BTN}{PAGE}Está bem conservada, e as\npessoas nela continuam{BTN}{PAGE}retratadas com vivacidade."
           },
           {
             "id": 5,
@@ -1059,7 +1059,7 @@
             "terminated": true,
             "orig": "There's something about that\nother indentation... ",
             "trad_fan": "Esta cavidade tem algo\nde estranho... ",
-            "text_pt": "Há algo naquele outro\nencaixe..."
+            "text_pt": "Aquele outro encaixe tem algo\nde estranho..."
           },
           {
             "id": 11,
@@ -1144,7 +1144,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Nada.  {W:40}",
-            "text_pt": "Nada.{W:40}"
+            "text_pt": "Não...{W:40}"
           },
           {
             "id": 6,
@@ -1174,7 +1174,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Certo. Jill e eu ficaremos\naqui protegendo a área.{W:60}{PAGE}{W:30}",
-            "text_pt": "Certo. Jill e eu ficaremos\nno salão por precaução.{W:90}"
+            "text_pt": "Certo. Jill e eu ficaremos\naqui protegendo a área.{W:90}"
           },
           {
             "id": 9,
@@ -1424,7 +1424,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": " Fique no hall?          {W:60}",
-            "text_pt": "Vamos ficar neste salão?{W:60}"
+            "text_pt": "E não vamos sair deste salão.{W:60}"
           },
           {
             "id": 34,
@@ -1964,7 +1964,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Certo. Sigam juntos.              {W:60}",
-            "text_pt": "Certo. Continuem juntos.{W:60}"
+            "text_pt": "Certo. Vão vocês dois.{W:60}"
           },
           {
             "id": 88,
@@ -2147,7 +2147,7 @@
             "terminated": true,
             "orig": "It looks like the water still\nworks.",
             "trad_fan": "Parece que ainda há\nágua corrente.   ",
-            "text_pt": "Parece que a água ainda\nfunciona."
+            "text_pt": "Parece que o encanamento\nainda funciona."
           },
           {
             "id": 3,
@@ -2167,7 +2167,7 @@
             "terminated": true,
             "orig": "A picture of a knight mounted\non a horse.",
             "trad_fan": "Um cavaleiro em seu cavalo.",
-            "text_pt": "Um quadro de um cavaleiro\nmontado a cavalo."
+            "text_pt": "Um quadro de um cavaleiro\nmontado em um cavalo."
           },
           {
             "id": 5,

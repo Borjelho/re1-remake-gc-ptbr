@@ -1,6 +1,6 @@
 """
 Master Repacker & GameCube ISO Builder for Resident Evil Remake PT-BR (GBIE08).
-Reads revised JSONs from tools/revised/ and builds corrigido/game.iso (Disc 1) and corrigido/disc2.iso (Disc 2)
+Reads revised JSONs from texts/ and builds corrigido/game.iso (Disc 1) and corrigido/disc2.iso (Disc 2)
 without modifying original/ or tradFans/.
 """
 from __future__ import annotations

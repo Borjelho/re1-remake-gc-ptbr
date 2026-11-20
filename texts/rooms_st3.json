@@ -698,7 +698,7 @@
             "terminated": true,
             "orig": "{W:33}",
             "trad_fan": "Está me ouvindo !? {W:33}",
-            "text_pt": "Está me ouvindo?!{W:33}"
+            "text_pt": "Estão me ouvindo?!{W:33}"
           },
           {
             "id": 8,
@@ -1815,7 +1815,7 @@
             "terminated": true,
             "orig": "Crest(s) are fitted.",
             "trad_fan": "Símbolo(s) está-estão no\nlugar. ",
-            "text_pt": "Brasão(ões) encaixado(s)."
+            "text_pt": "Brasão/Brasões encaixado(s)."
           },
           {
             "id": 2,
@@ -2063,7 +2063,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Você está muito mal… {W:40} ",
-            "text_pt": "Você está péssimo...{W:40}"
+            "text_pt": "Você é um belo desastre...{W:40}"
           },
           {
             "id": 1,
@@ -2520,7 +2520,7 @@
             "terminated": true,
             "orig": "The barrels are full of\ngunpowder.{BTN}{PAGE}But it's so damp here that\nthey're probably of no use.",
             "trad_fan": "Os barris estão cheios de\npólvora.{BTN}{PAGE}Mas está tão úmido aqui que\nprovavelmente não servem.                        ",
-            "text_pt": "Os barris estão cheios de\npólvora.{BTN}{PAGE}Mas a umidade é tanta que\nprovavelmente é inútil."
+            "text_pt": "Os barris estão cheios de\npólvora.{BTN}{PAGE}Mas está tão úmido aqui que\nela provavelmente não serve."
           },
           {
             "id": 2,
@@ -2722,7 +2722,7 @@
             "terminated": true,
             "orig": "You unlocked it. ",
             "trad_fan": "Você destrancou a\nporta.         ",
-            "text_pt": "Você destrancou."
+            "text_pt": "Você destrancou a porta."
           },
           {
             "id": 8,

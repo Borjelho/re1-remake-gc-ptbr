@@ -11,13 +11,13 @@ Revisão completa e correção integral da tradução em Português do Brasil (P
 
 A tradução fã original de GameCube trouxe um trabalho pioneiro incrível — incluindo tradução de gráficos, telas de menu, `main.dol`, texturas TPL e sincronização de legendas —, mas boa parte dos textos havia sido traduzida a partir do francês (PAL) ou limitada por ponteiros fixos, gerando falsos cognatos, erros de puzzles e abreviações forçadas.
 
-Esta revisão auditou e corrigiu **1.970 de 2.140 entradas textuais (92,1% do jogo)** diretamente contra o roteiro original em inglês da ISO USA (`GBIE08`), mantendo intactos todos os gráficos traduzidos e a sincronia das legendas:
+Esta revisão auditou e corrigiu **1.972 de 2.140 entradas textuais (92,1% do jogo)** diretamente contra o roteiro original em inglês da ISO USA (`GBIE08`), mantendo intactos todos os gráficos traduzidos e a sincronia das legendas:
 
 - **Puzzles e gameplay corrigidos:** regra dos *Crimson Heads* em *Descarte de Corpos* (`"2. DESTRUIÇÃO DA CABEÇA"`), fórmula completa do *V-JOLT* por extenso, sentido real da *Carta de John à Ada* e login ROPLS (`JOHN`/`ADA`), restauração do aviso/opcodes da *Cápsula de Nitro*, dicas de portas/chaves e gazua da Jill.
 - **Zero abreviações forçadas e zero francês residual:** ponteiros reconstruídos dinamicamente (`"Escopeta Quebrada"` em vez de `"Doze ruim"`, `"Erva Vermelha"`, `"Água"`, `"Amarelo-6"`, `"Raio-X de CLARK/GAIL"`, `"Chave-Mestra"`, 4 Máscaras da Morte claramente diferenciadas, datas em português no *Diário do Zelador*, remoção de `"Ça va ?"`, `"LAs"`, `"morceau"`, `"Dernier"`, etc.).
 - **Integridade técnica 100% validada:** zero opcodes truncados, sincronia 60Hz das legendas de abertura preservada, concordância de gênero de Jill/Rebecca e Chris/Barry/Wesker ajustada, e alinhamento estrito de 32 bytes em todos os arquivos `.dat`.
 
-Leia o registro completo em **[CHANGELOG.md](CHANGELOG.md)** ou consulte todas as 1.970 alterações linha por linha em **[docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md)**.
+Leia o registro completo em **[CHANGELOG.md](CHANGELOG.md)** ou consulte todas as 1.972 alterações linha por linha em **[docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md)**.
 
 ---
 
@@ -70,7 +70,7 @@ re1-remake-gc-ptbr/
 ├── README.md                    # Documentação principal e guia de uso
 ├── CHANGELOG.md                 # Resumo detalhado das correções por categoria
 ├── docs/
-│   └── DIFF_COMPLETO.md         # Tabela completa com todas as 1.970 entradas alteradas
+│   └── DIFF_COMPLETO.md         # Tabela completa com todas as 1.972 entradas alteradas
 ├── patch/
 │   ├── README.md                # Detalhes técnicos e SHA-256 do patch
 │   └── re1_ptbr_assets.patch    # Deltas XOR+LZMA dos gráficos traduzidos e main.dol (7,95 MB)
@@ -85,7 +85,7 @@ re1-remake-gc-ptbr/
     ├── apply_patch.py           # Aplicador universal de patch (usuário final)
     ├── create_patch.py          # Gerador do pacote de deltas binários
     ├── extract_texts.py         # Extrator de tabelas de texto das ISOs
-    ├── revise_*.py              # Scripts de revisão estruturada (core, itens, documentos)
+    ├── revise_*.py              # Scripts históricos (não rodar sobre texts/ já editados)
     ├── build_isos.py            # Reempacotador completo a partir de uma ISO base
     ├── validate_isos.py         # Validador independente ponta a ponta (FST, opcodes, MD5)
     ├── deep_linguistic_audit.py # Auditoria linguística e de glossário

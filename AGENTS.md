@@ -45,8 +45,8 @@ As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório 
 - **Magics das tabelas de ponteiros:** `0x7052973C`, `0x70F5993C` e `0xF018AB3C`.
 - **`.dat` padrão:** 16 slots tipados + tabela de offsets. O **slot 11** guarda os textos de exame/puzzles/sistema e o **slot 12** as legendas sincronizadas. Todo subarquivo é alinhado a **32 bytes (`0x20`)**.
 - **`subscr/subscr.dat`** tem regiões fixas que não podem crescer:
-  - Tabela 1 (itens/menus): `0x106320..0x10C620` = **25.344 bytes** (uso atual: 25.056).
-  - Tabela 2 (documentos): `0x1CCD00..0x1DA540` = **55.360 bytes** (uso atual: 51.232).
+  - Tabela 1 (itens/menus): `0x106320..0x10C620` = **25.344 bytes** (uso atual: 25.088).
+  - Tabela 2 (documentos): `0x1CCD00..0x1DA540` = **55.360 bytes** (uso atual: 51.360).
 - **`etc/core.dat` — legendas da FMV de abertura (60Hz):** as entradas `152→213`, `153→214`, `154→215`, `155→216→217` e `161→218` são **`terminated: false`** e continuam (*fall-through*) na entrada fisicamente seguinte, por meio de `{IF:7,13}{BR2:ffff,...}`. **Não adicione terminador e não mude `phys_rank`**, senão as legendas em 60Hz quebram. `subscr_docs` 30→31→32 também são encadeados.
 - **Arquivos compartilhados:** `etc/core.dat`, `subscr/subscr.dat` e as salas presentes nos dois discos precisam ficar **idênticos byte a byte** no Disco 1 e no Disco 2. `st5/*` existe só no Disco 2.
 
@@ -82,7 +82,7 @@ As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório 
 | Battery (elevador) | Bateria | — |
 | Battery Pack (arma de choque) | Pacote de Baterias | Bateria |
 | Last Book Vol. 1/2 | Último Livro Vol. 1/2 | Dernier livro |
-| Death Mask | Máscara da Morte (sem os Três / sem Olhos / sem Nariz / sem Boca) | Máscara sem traços |
+| Death Mask | Máscara da Morte (examinadas: Máscara sem os Três / sem Olhos / sem Nariz / sem Boca) | Máscara sem traços |
 | Itchy. Tasty. | Coceira. Gostoso. | — |
 
 Termos proibidos (o validador e a auditoria procuram): `Ça`, `LAs`, `ÇEles`, `morceau`, `Dernier`, `maman`, `Item o`, `mai 1998`, `Grimório`, `Doze`, `preços de atacado`.

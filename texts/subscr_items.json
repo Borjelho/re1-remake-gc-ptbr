@@ -94,7 +94,7 @@
       "terminated": true,
       "orig": "Unequip defense item ",
       "trad_fan": "Retirar item de\ndefesa",
-      "text_pt": "Desequipar item de\ndefesa"
+      "text_pt": "Desequipar item de defesa"
     },
     {
       "id": 9,
@@ -754,7 +754,7 @@
       "terminated": true,
       "orig": "Carbon-reinforced\nalloy blade with\nserrated edges.{BTN}{PAGE}Chris has been using it\nsince his days in the Air\nForce. ",
       "trad_fan": "Lâmina serrilhada de liga\nde carbono reforçada.\nChris começou a usá-la{BTN}{PAGE}quando estava na Força Aérea.",
-      "text_pt": "Lâmina de liga de\ncarbono com fio\nserrilhado.{BTN}{PAGE}Chris a utiliza desde\nseus tempos na Força\nAérea."
+      "text_pt": "Lâmina de liga reforçada\ncom carbono e fio\nserrilhado.{BTN}{PAGE}Chris a utiliza desde\nseus tempos na Força\nAérea."
     },
     {
       "id": 75,
@@ -974,7 +974,7 @@
       "terminated": true,
       "orig": "Fires 12 Gauge Shells.\nA S.T.A.R.S. custom\narsenal and also{BTN}{PAGE}Richard's favorite. ",
       "trad_fan": "Dispara cartuchos de\ncalibre 12. Tal\ninstrumento usado por{BTN}{PAGE}S.T.A.R.S. é também\na arma favorita de\nRichard.",
-      "text_pt": "Dispara cartuchos\ncalibre 12. Armamento\ndos S.T.A.R.S.{BTN}{PAGE}e também a arma\nfavorita de Richard."
+      "text_pt": "Dispara cartuchos\ncalibre 12. Arma\npersonalizada S.T.A.R.S.{BTN}{PAGE}e também a favorita\nde Richard."
     },
     {
       "id": 97,
@@ -994,7 +994,7 @@
       "terminated": true,
       "orig": "Launches\nfire-and-forget\nrockets continuously.{BTN}{PAGE}Extremely destructive. ",
       "trad_fan": "Permite disparar vários\nfoguetes.{BTN}{PAGE}é extremamente eficaz.",
-      "text_pt": "Dispara foguetes\nteleguiados sem parar.{BTN}{PAGE}Extremamente destrutivo."
+      "text_pt": "Dispara foguetes em\nsequência contínua.{BTN}{PAGE}Extremamente destrutivo."
     },
     {
       "id": 99,
@@ -1054,7 +1054,7 @@
       "terminated": true,
       "orig": "Handgun Magazine ",
       "trad_fan": "Balas de Pistola",
-      "text_pt": "Munição de Pistola"
+      "text_pt": "Carregador de Pistola"
     },
     {
       "id": 105,
@@ -1314,7 +1314,7 @@
       "terminated": true,
       "orig": "You can carry with you\nfuel to light a few times\nusing a lighter. ",
       "trad_fan": "Você pode levar combustível\npara usar com um\nisqueiro.",
-      "text_pt": "Permite carregar\nquerosene suficiente\npara acender algumas{BTN}{PAGE}vezes com um isqueiro."
+      "text_pt": "Permite levar combustível\npara acender algumas vezes\ncom um isqueiro."
     },
     {
       "id": 131,
@@ -1784,7 +1784,7 @@
       "terminated": true,
       "orig": "Stone & Metal Object ",
       "trad_fan": "Item o de metal-pedra",
-      "text_pt": "Obj. de Pedra e Metal"
+      "text_pt": "Objeto de Pedra e Metal"
     },
     {
       "id": 178,
@@ -3124,7 +3124,7 @@
       "terminated": true,
       "orig": "Control Room Key ",
       "trad_fan": "Chave sala controle",
-      "text_pt": "Chave do Controle"
+      "text_pt": "Chave Sala de Controle"
     },
     {
       "id": 312,
@@ -3354,7 +3354,7 @@
       "terminated": true,
       "orig": "An ordinary battery\nsold in stores.  Looks\nlike it could be used as{BTN}{PAGE}spares for the stun gun.",
       "trad_fan": "Uma bateria comum,\ncomo as vendidas\nno comércio.{BTN}{PAGE}Talvez sirva para\na arma de\nchoque.",
-      "text_pt": "Uma bateria comum.\nParece servir de recarga\npara a Arma de Choque."
+      "text_pt": "Uma bateria comum vendida\nem lojas. Serve de recarga\npara a Arma de Choque."
     },
     {
       "id": 335,
@@ -3404,7 +3404,7 @@
       "terminated": true,
       "orig": "Cylinder Shaft ",
       "trad_fan": "Eixo cilíndrico",
-      "text_pt": "Eixo Cilíndrico"
+      "text_pt": "Cilindro com Eixo"
     },
     {
       "id": 340,
@@ -3734,7 +3734,7 @@
       "terminated": true,
       "orig": "X-Ray ",
       "trad_fan": "Radiografia",
-      "text_pt": "Radiografia"
+      "text_pt": "Raio-X"
     },
     {
       "id": 373,
@@ -3744,7 +3744,7 @@
       "terminated": true,
       "orig": "X-Ray ",
       "trad_fan": "Radiografia",
-      "text_pt": "Radiografia"
+      "text_pt": "Raio-X"
     },
     {
       "id": 374,

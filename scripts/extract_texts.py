@@ -1,6 +1,6 @@
 """
 Extracts all Resident Evil Remake (GBIE08) text tables from Original (EN) and Fan-Translated (PT-BR) ISOs,
-verifies 100% bit-exact table reconstruction on all original tables, and writes structured JSONs to tools/extracted/.
+verifies 100% bit-exact table reconstruction on all original tables, and writes structured JSONs to extracted/.
 """
 from __future__ import annotations
 

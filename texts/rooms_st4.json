@@ -1373,7 +1373,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "Nunca ouviu falar? E apenas\na maior empresa da região.{W:40}{PAGE}Eles fabricam a maior parte dos\nmedicamentos aqui,{W:20}{PAGE}uma especialidade de\nRaccoon City. {W:40}{PAGE}Isso mesmo. {W:20}        ",
-            "text_pt": "Nunca ouviu falar? É só a\nmaior empresa da região.{W:42}{PAGE}Fabricam boa parte destes\nremédios aqui,{W:38}{PAGE}produção local de\nRaccoon City.{W:25}{PAGE}Prontinho.{W:15}"
+            "text_pt": "Nunca ouviu falar? São só os\nmaiores contribuintes daqui.{W:42}{PAGE}Fabricam boa parte destes\nremédios aqui,{W:38}{PAGE}produção local de\nRaccoon City.{W:25}{PAGE}Prontinho.{W:15}"
           },
           {
             "id": 6,
@@ -1443,7 +1443,7 @@
             "terminated": true,
             "orig": "",
             "trad_fan": "E só a maior\nempresa da região. {W:75}",
-            "text_pt": "É só a maior empresa\nda região.{W:75}"
+            "text_pt": "São só os maiores\ncontribuintes daqui.{W:75}"
           },
           {
             "id": 13,
@@ -2242,7 +2242,7 @@
             "terminated": true,
             "orig": "The materials are packed up\ntightly. This place looks just{BTN}{PAGE}like a garbage dump. ",
             "trad_fan": "Os objetos formam um bolo\ncompacto {BTN}{PAGE}Este lugar parece uma\nlixeira. ",
-            "text_pt": "Os materiais estão bem\nempilhados.{BTN}{PAGE}Este lugar parece um\ndepósito de lixo."
+            "text_pt": "Os materiais estão todos\namontoados.{BTN}{PAGE}Este lugar parece um\ndepósito de lixo."
           },
           {
             "id": 1,
@@ -2446,7 +2446,7 @@
             "terminated": true,
             "orig": "The door appears to be locked\nby some sort of safety{BTN}{PAGE}mechanism. Better release the\nsafety mechanism first.",
             "trad_fan": "A porta parece trancada\npor um sistema de segurança. {BTN}{PAGE}E melhor primeiro cuidar\ndo mecanismo. ",
-            "text_pt": "A porta parece estar travada\npor uma trava de segurança.{BTN}{PAGE}É melhor liberar a trava\nde segurança primeiro."
+            "text_pt": "A porta parece estar bloqueada\npor um mecanismo de segurança.{BTN}{PAGE}É melhor liberar a trava\nde segurança primeiro."
           },
           {
             "id": 2,
@@ -2466,7 +2466,7 @@
             "terminated": true,
             "orig": "“Caution! In case of a drop in\n{X:70}oil pressure control,{BTN}{PAGE}open valve #1” ",
             "trad_fan": "“Atenção! Em caso de queda\n{X:70}na pressão do óleo,{BTN}{PAGE}abrir a válvula nº1.” ",
-            "text_pt": "“Atenção! Se cair o controle\n{X:70}da pressão do óleo,{BTN}{PAGE}abra a válvula nº1.”"
+            "text_pt": "“Atenção! Em caso de queda na\n{X:70}pressão do óleo,{BTN}{PAGE}abra a válvula nº1”"
           },
           {
             "id": 4,
@@ -2476,7 +2476,7 @@
             "terminated": true,
             "orig": "“Caution! In case of a drop in\n{X:70}oil pressure control,{BTN}{PAGE}open valve #2” ",
             "trad_fan": "“Atenção… Se a pressão do\n{X:70}óleo cair, abra a válvula{BTN}{PAGE}nº2.“                     ",
-            "text_pt": "“Atenção! Se cair o controle\n{X:70}da pressão do óleo,{BTN}{PAGE}abra a válvula nº2.”"
+            "text_pt": "“Atenção! Em caso de queda na\n{X:70}pressão do óleo,{BTN}{PAGE}abra a válvula nº2”"
           },
           {
             "id": 5,
@@ -2486,7 +2486,7 @@
             "terminated": true,
             "orig": "“Caution! In case of a drop in\n{X:70}oil pressure control,{BTN}{PAGE}open valve #3” ",
             "trad_fan": "“Atenção… Se a pressão do\n{X:70}óleo cair, abra a válvula{BTN}{PAGE}nº3.“                     ",
-            "text_pt": "“Atenção! Se cair o controle\n{X:70}da pressão do óleo,{BTN}{PAGE}abra a válvula nº3.”"
+            "text_pt": "“Atenção! Em caso de queda na\n{X:70}pressão do óleo,{BTN}{PAGE}abra a válvula nº3”"
           },
           {
             "id": 6,
@@ -2626,7 +2626,7 @@
             "terminated": true,
             "orig": "“Oil pressure lost: Shelter\n{X:70}operation terminated”{BTN}{PAGE}“Restore oil pressure, then\n{X:70}release the safety”",
             "trad_fan": "“Pressão do óleo perdida:\n{X:70}operação interrompida“{BTN}{PAGE}“Restaure a pressão do óleo\n{X:70}e libere a segurança“                                                   ",
-            "text_pt": "“Queda na pressão do óleo:\n{X:70}comporta interrompida”{BTN}{PAGE}“Restaure a pressão do óleo\n{X:70}e libere a trava”"
+            "text_pt": "“Queda na pressão do óleo:\n{X:70}operação interrompida”{BTN}{PAGE}“Restaure a pressão do óleo\n{X:70}e libere a trava”"
           },
           {
             "id": 20,
@@ -2636,7 +2636,7 @@
             "terminated": true,
             "orig": "“Oil pressure lost: Shelter\n{X:70}operation terminated”{BTN}{PAGE}“Restore oil pressure, then\n{X:70}release the safety”",
             "trad_fan": "“Pressão do óleo perdida:\n{X:70}operação interrompida“{BTN}{PAGE}“Restaure a pressão do óleo\n{X:70}e libere a segurança“                                                   ",
-            "text_pt": "“Queda na pressão do óleo:\n{X:70}comporta interrompida”{BTN}{PAGE}“Restaure a pressão do óleo\n{X:70}e libere a trava”"
+            "text_pt": "“Queda na pressão do óleo:\n{X:70}operação interrompida”{BTN}{PAGE}“Restaure a pressão do óleo\n{X:70}e libere a trava”"
           },
           {
             "id": 21,
@@ -2706,7 +2706,7 @@
             "terminated": true,
             "orig": "The safety has been released.{BTN}{PAGE}You'll have to operate it by\nhand now.",
             "trad_fan": "O mecanismo de segurança\nfoi liberado.{BTN}{PAGE}Agora você terá que operar\nmanualmente.          ",
-            "text_pt": "A trava de segurança foi\nliberada.{BTN}{PAGE}Agora você terá que operá-la\nmanualmente."
+            "text_pt": "A trava de segurança foi\nliberada.{BTN}{PAGE}Agora você terá que operar a\ncomporta manualmente."
           },
           {
             "id": 28,
@@ -2736,7 +2736,7 @@
             "terminated": true,
             "orig": "The safety has been released.{BTN}{PAGE}You'll have to operate it by\nhand now.",
             "trad_fan": "O mecanismo de segurança\nfoi liberado.{BTN}{PAGE}Agora você terá que operar\nmanualmente.          ",
-            "text_pt": "A trava de segurança foi\nliberada.{BTN}{PAGE}Agora você terá que operá-la\nmanualmente."
+            "text_pt": "A trava de segurança foi\nliberada.{BTN}{PAGE}Agora você terá que operar a\ncomporta manualmente."
           },
           {
             "id": 31,
@@ -2746,7 +2746,7 @@
             "terminated": true,
             "orig": "The safety has been released.{BTN}{PAGE}You'll have to operate it by\nhand now.",
             "trad_fan": "O mecanismo de segurança\nfoi liberado.{BTN}{PAGE}Agora você terá que operar\nmanualmente.          ",
-            "text_pt": "A trava de segurança foi\nliberada.{BTN}{PAGE}Agora você terá que operá-la\nmanualmente."
+            "text_pt": "A trava de segurança foi\nliberada.{BTN}{PAGE}Agora você terá que operar a\ncomporta manualmente."
           },
           {
             "id": 32,
