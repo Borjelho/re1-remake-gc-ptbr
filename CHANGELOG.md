@@ -22,6 +22,20 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 
 ---
 
+## [Não lançado] — Menu da Tela de Título (`etc/title.dat`)
+
+- **Refeitos os 9 sprites RGBA8 do menu inicial (`etc/title.dat`, TPL `0x76700`)** com tipografia serifada proporcional (*Palatino Linotype*) e canal RGB branco puro (`255, 255, 255`) fiel ao original USA, preservando integralmente a tela de splash/créditos da equipe original (`0x60`):
+  - `CARREGAR PARTIDA` → **`CARREGAR JOGO`** (`LOAD GAME`)
+  - `NOVA PARTIDA` → **`NOVO JOGO`** (`NEW GAME`)
+  - `OPÇÕES` *(esticado)* → **`OPÇÕES`** *(proporcional)* (`OPTION`)
+  - `FÁCIL` / `NORMAL` / `DIFÍCIL` *(re-renderizados com altura e brilho uniformes)*
+  - `MAIS UMA VEZ` → **`MAIS UMA VEZ...`** (`ONCE AGAIN....`)
+  - `MODO SOBREVIVÊNCIA` → **`SOBREVIVÊNCIA REAL`** (`REAL SURVIVAL`)
+  - `MODO INVISÍVEL` → **`INIMIGO INVISÍVEL`** (`INVISIBLE ENEMY`)
+- Atualizado `patch/re1_ptbr_assets.patch` (`8.295.842 bytes`, SHA-256 `3e2fe39b993ecde55ad8c3716576a0ea9c386a37a440e9d728c8432cb5738edf`).
+
+---
+
 ## [v1.0.1] — Segunda Revisão Integral (Tradução, Lore, Gênero e Consistência)
 
 Revisão completa das 2.140 entradas textuais com **86 correções adicionais** distribuídas pelos 8 bancos JSON em `texts/`:

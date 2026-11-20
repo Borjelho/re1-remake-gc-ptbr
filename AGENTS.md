@@ -87,10 +87,13 @@ As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório 
 
 Termos proibidos (o validador e a auditoria procuram): `Ça`, `LAs`, `ÇEles`, `morceau`, `Dernier`, `maman`, `Item o`, `mai 1998`, `Grimório`, `Doze`, `preços de atacado`.
 
-## 5. Fluxo de Trabalho Obrigatório
+## 5. Fluxo de Trabalho
+
+- **ISOs locais (`corrigido/` e `dist/`):** **não é necessário regerar as ISOs após cada alteração ou commit.** Rode `build_isos.py`, `validate_isos.py` e o teste com `apply_patch.py` apenas quando precisar validar um lote de mudanças ou gerar builds para teste/release.
+- **Patches binários:** sempre que houver alteração em **gráficos ou assets binários**, é ideal atualizar `patch/re1_ptbr_assets.patch` (`create_patch.py`) e o SHA-256 em `patch/README.md`. Para mudanças apenas de texto, não é necessário regerar o `.patch`, pois os textos são compilados de `texts/` na hora da aplicação.
 
 ```bash
-# 1. Edite text_pt em texts/*.json
+# Validação completa (quando necessário, ex.: antes de release ou após lote de mudanças):
 python scripts/deep_linguistic_audit.py        # revise os achados (alguns são falsos positivos conhecidos, ver abaixo)
 python scripts/build_isos.py                   # precisa de tradFans/ -> gera corrigido/
 python scripts/validate_isos.py                # PRECISA terminar com "ALL QUALITY GATES PASSED WITH 0 ERRORS!"
@@ -99,7 +102,6 @@ python scripts/apply_patch.py --disc1 original/"Resident Evil (USA) (Disc 1).cis
 # confirme que dist/ fica idêntico arquivo a arquivo a corrigido/ (1.940 arquivos no D1, 1.706 no D2) e apague dist/
 python scripts/generate_changelog_diff.py      # atualiza docs/DIFF_COMPLETO.md
 ```
-- **Só regenere `patch/re1_ptbr_assets.patch`** (`create_patch.py`) se os **gráficos** mudarem. Mudanças de texto não exigem um patch novo, porque os textos são compilados de `texts/` na hora da aplicação. Se regenerar, atualize o SHA-256 em `patch/README.md`.
 - Falsos positivos conhecidos da auditoria: `E você?` / `E a minha família?` (conjunção "E", correta), `reservatório` em `st4/r407` e `st5/r500` (uso literal, correto) e `:\n{VAR}?` em `subscr_items[23,26]` (o `?` vem depois de uma variável).
 - Atualize o `CHANGELOG.md` quando houver mudanças relevantes.
 

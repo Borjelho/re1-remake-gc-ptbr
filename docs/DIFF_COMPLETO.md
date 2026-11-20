@@ -151,35 +151,35 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `[149]` | Not a single drop of kerosene<br>remains. | Não resta uma gota de<br>querosene.          | Não resta uma única gota de<br>querosene. |
 | `[150]` | You refilled your fuel canteen<br>with kerosene. | Você encheu o reservatório<br>com querosene.      | Você encheu seu cantil com<br>querosene. |
 | `[151]` | `(vazio)` | {OP2:0}Julho 1998, Floresta Raccoon   | {OP2:0}Julho de 1998, Floresta de Raccoon |
-| `[152]` | `(vazio)` | {OP2:0}A equipe Alpha sobrevoa a zona<br>florestal ao {IF:7,13}{BR2:ffff,d5}{W:14}         | {OP2:0}A Equipe Alpha sobrevoa a zona<br>florestal {IF:7,13}{BR2:ffff,d5}{W:14} |
-| `[153]` | `(vazio)` | {OP2:0}em busca do helicóptero<br>de nossos companheiros, {IF:7,13}{BR2:ffff,d6}{W:18}              | {OP2:0}em busca do helicóptero de<br>nossos colegas, {IF:7,13}{BR2:ffff,d6}{W:18} |
-| `[154]` | `(vazio)` | {OP2:0}Houve assassinatos estranhos<br>recentemente em {IF:7,13}{BR2:ffff,d7}{W:13}      | {OP2:0}Assassinatos bizarros ocorreram<br>recentemente em {IF:7,13}{BR2:ffff,d7}{W:13} |
-| `[155]` | `(vazio)` | {OP2:0}Relatos inacreditáveis dizem<br>que famílias foram {IF:7,13}{BR2:ffff,d8}{W:14}            | {OP2:0}Há relatos chocantes de famílias<br>inteiras {IF:7,13}{BR2:ffff,d8}{W:14} |
-| `[156]` | `(vazio)` | {OP2:0}A equipe Bravo foi enviada<br>para investigar.  | {OP2:0}A Equipe Bravo foi enviada<br>para investigar… |
-| `[157]` | `(vazio)` | {OP2:0}...mas perdemos todo o<br>contato.  | {OP2:0}…mas perdemos todo o<br>contato. |
-| `[158]` | `(vazio)` | {OP2:0}Olhe, Chris!  | {OP2:0}Olhe, Chris! |
-| `[159]` | `(vazio)` | {OP2:0}O helicóptero da equipe Bravo<br>foi abandonado.  | {OP2:0}O helicóptero da Equipe Bravo<br>estava abandonado. |
-| `[160]` | `(vazio)` | {OP2:0}Só restava o corpo de<br>Kevin.  | {OP2:0}Só restava o corpo de<br>Kevin lá dentro. |
-| `[161]` | `(vazio)` | {OP2:0}Continuamos procurando<br>os outros {IF:7,13}{BR2:ffff,da}{W:10}            | {OP2:0}Continuamos as buscas pelos<br>outros {IF:7,13}{BR2:ffff,da}{W:10} |
-| `[162]` | `(vazio)` | {OP2:0}Foi aí que o pesadelo<br>começou.  | {OP2:0}E então, tudo se transformou<br>em um pesadelo. |
-| `[163]` | `(vazio)` | {OP2:0}Ei, Brad!  | {OP2:0}Ei, Brad! |
-| `[164]` | `(vazio)` | {OP2:0}Mas onde vai?!  | {OP2:0}Aonde ele vai?! |
-| `[165]` | `(vazio)` | {OP2:0}Chris, por aqui!  | {OP2:0}Chris, por aqui! |
-| `[166]` | `(vazio)` | {OP2:0}Droga!  | {OP2:0}Droga! |
-| `[167]` | `(vazio)` | {OP2:0}Rápido, mansão!  | {OP2:0}Corram para aquela mansão! |
-| `[168]` | `(vazio)` | {OP2:0}Está cansado?       | {OP2:0}Cansada? |
-| `[169]` | `(vazio)` | {OP2:0}Chris, desculpe por...          | {OP2:0}Chris, me desculpe por… |
-| `[170]` | `(vazio)` | {OP2:0}Rebecca, você fez tudo<br>o que podia.         | {OP2:0}Rebecca, você deu o seu<br>melhor. |
-| `[171]` | `(vazio)` | {OP2:0}Este caso foi muito<br>estranho.      | {OP2:0}Esse caso foi estranho demais. |
-| `[172]` | `(vazio)` | {OP2:0}Muito.   | {OP2:0}Estranho demais… |
-| `[173]` | `(vazio)` | {OP2:0}Esposa?     | {OP2:0}Sua esposa? |
-| `[174]` | `(vazio)` | {OP2:0}Sim... minha esposa e filhas...  | {OP2:0}Sim… minha esposa e filhas… |
-| `[175]` | `(vazio)` | {OP2:0}Elas ainda me esperam.       | {OP2:0}Elas estão esperando por mim. |
-| `[176]` | `(vazio)` | {OP2:0}A mais velha...  | {OP2:0}A mais velha… |
-| `[177]` | `(vazio)` | {OP2:0}...Eu não queria...       | {OP2:0}…Me desculpe, não quis… |
-| `[178]` | `(vazio)` | {OP2:0}Tudo bem.     | {OP2:0}Tudo bem. |
-| `[179]` | `(vazio)` | {OP2:0}Ele está vivo.  | {OP2:0}Ele sobreviveu. |
-| `[180]` | `(vazio)` | {OP2:0}Eu sei.      | {OP2:0}Eu sei. |
+| `[152]` | {OP2:0}Alpha team is flying around the<br>forest zone {IF:7,13}{BR2:ffff,d5}{W:14} | {OP2:0}A equipe Alpha sobrevoa a zona<br>florestal ao {IF:7,13}{BR2:ffff,d5}{W:14}         | {OP2:0}A Equipe Alpha sobrevoa a zona<br>florestal {IF:7,13}{BR2:ffff,d5}{W:14} |
+| `[153]` | {OP2:0}where we are searching for the<br>helicopter of our compatriots, {IF:7,13}{BR2:ffff,d6}{W:18} | {OP2:0}em busca do helicóptero<br>de nossos companheiros, {IF:7,13}{BR2:ffff,d6}{W:18}              | {OP2:0}em busca do helicóptero de<br>nossos colegas, {IF:7,13}{BR2:ffff,d6}{W:18} |
+| `[154]` | {OP2:0}Bizarre murder cases have recently<br>occurred in {IF:7,13}{BR2:ffff,d7}{W:13} | {OP2:0}Houve assassinatos estranhos<br>recentemente em {IF:7,13}{BR2:ffff,d7}{W:13}      | {OP2:0}Assassinatos bizarros ocorreram<br>recentemente em {IF:7,13}{BR2:ffff,d7}{W:13} |
+| `[155]` | {OP2:0}There are outlandish reports of<br>families {IF:7,13}{BR2:ffff,d8}{W:14} | {OP2:0}Relatos inacreditáveis dizem<br>que famílias foram {IF:7,13}{BR2:ffff,d8}{W:14}            | {OP2:0}Há relatos chocantes de famílias<br>inteiras {IF:7,13}{BR2:ffff,d8}{W:14} |
+| `[156]` | {OP2:0}The Bravo team was sent in to<br>investigate. | {OP2:0}A equipe Bravo foi enviada<br>para investigar.  | {OP2:0}A Equipe Bravo foi enviada<br>para investigar… |
+| `[157]` | {OP2:0}But we lost contact. | {OP2:0}...mas perdemos todo o<br>contato.  | {OP2:0}…mas perdemos todo o<br>contato. |
+| `[158]` | {OP2:0}Look Chris! | {OP2:0}Olhe, Chris!  | {OP2:0}Olhe, Chris! |
+| `[159]` | {OP2:0}Bravo team's helicopter was a derelict. | {OP2:0}O helicóptero da equipe Bravo<br>foi abandonado.  | {OP2:0}O helicóptero da Equipe Bravo<br>estava abandonado. |
+| `[160]` | {OP2:0}Save for the remaining body of Kevin. | {OP2:0}Só restava o corpo de<br>Kevin.  | {OP2:0}Só restava o corpo de<br>Kevin lá dentro. |
+| `[161]` | {OP2:0}We continued our search for the<br>other {IF:7,13}{BR2:ffff,da}{W:10} | {OP2:0}Continuamos procurando<br>os outros {IF:7,13}{BR2:ffff,da}{W:10}            | {OP2:0}Continuamos as buscas pelos<br>outros {IF:7,13}{BR2:ffff,da}{W:10} |
+| `[162]` | {OP2:0}And it turned into a nightmare. | {OP2:0}Foi aí que o pesadelo<br>começou.  | {OP2:0}E então, tudo se transformou<br>em um pesadelo. |
+| `[163]` | {OP2:0}Hey Brad! | {OP2:0}Ei, Brad!  | {OP2:0}Ei, Brad! |
+| `[164]` | {OP2:0}Where the hell's he going!? | {OP2:0}Mas onde vai?!  | {OP2:0}Aonde ele vai?! |
+| `[165]` | {OP2:0}Chris, this way! | {OP2:0}Chris, por aqui!  | {OP2:0}Chris, por aqui! |
+| `[166]` | {OP2:0}Damn it! | {OP2:0}Droga!  | {OP2:0}Droga! |
+| `[167]` | {OP2:0}Make for that mansion! | {OP2:0}Rápido, mansão!  | {OP2:0}Corram para aquela mansão! |
+| `[168]` | {OP2:0}Tired? | {OP2:0}Está cansado?       | {OP2:0}Cansada? |
+| `[169]` | {OP2:0}Chris, I'm sorry for— | {OP2:0}Chris, desculpe por...          | {OP2:0}Chris, me desculpe por… |
+| `[170]` | {OP2:0}Rebecca, you did just fine. | {OP2:0}Rebecca, você fez tudo<br>o que podia.         | {OP2:0}Rebecca, você deu o seu<br>melhor. |
+| `[171]` | {OP2:0}This case was just too strange. | {OP2:0}Este caso foi muito<br>estranho.      | {OP2:0}Esse caso foi estranho demais. |
+| `[172]` | {OP2:0}It was just too... | {OP2:0}Muito.   | {OP2:0}Estranho demais… |
+| `[173]` | {OP2:0}Your wife? | {OP2:0}Esposa?     | {OP2:0}Sua esposa? |
+| `[174]` | {OP2:0}Yeah. My wife and kids. | {OP2:0}Sim... minha esposa e filhas...  | {OP2:0}Sim… minha esposa e filhas… |
+| `[175]` | {OP2:0}They always wait up for me. | {OP2:0}Elas ainda me esperam.       | {OP2:0}Elas estão esperando por mim. |
+| `[176]` | {OP2:0}Even today my eldest daughter— | {OP2:0}A mais velha...  | {OP2:0}A mais velha… |
+| `[177]` | {OP2:0}I didn't mean to... | {OP2:0}...Eu não queria...       | {OP2:0}…Me desculpe, não quis… |
+| `[178]` | {OP2:0}It's OK. | {OP2:0}Tudo bem.     | {OP2:0}Tudo bem. |
+| `[179]` | {OP2:0}He's alive. | {OP2:0}Ele está vivo.  | {OP2:0}Ele sobreviveu. |
+| `[180]` | {OP2:0}I just know. | {OP2:0}Eu sei.      | {OP2:0}Eu sei. |
 | `[181]` | {OP2:0}There's not enough free space<br>on the Memory Card in Slot A.<br>In order to save, 1 file and<br>8 free blocks are required.<br>To manage the contents of<br>your Memory Card, use the<br>Memory Card Screen.<br>{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN} | {OP2:0}Espaço insuficiente na<br>Memory Card do Slot A.<br>Para salvar, é preciso um<br>arquivo e 8 blocos livres.<br>Use a tela Memory Card para<br>gerenciar os dados.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN}                                                             | {OP2:0}Não há espaço suficiente no<br>Memory Card do Slot A.<br>Para salvar, são necessários<br>1 arquivo e 8 blocos livres.<br>Para gerenciar os dados, use<br>a tela do Memory Card.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN} |
 | `[182]` | {OP2:0}There's not enough free space<br>on the Memory Card in Slot B.<br>In order to save, 1 file and<br>8 free blocks are required.<br>To manage the contents of<br>your Memory Card, use the<br>Memory Card Screen.<br>{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN} | {OP2:0}Espaço insuficiente na<br>Memory Card do Slot B.<br>Para salvar, é preciso um<br>arquivo e 8 blocos livres.<br>Use a tela Memory Card para<br>gerenciar os dados.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN}                                                             | {OP2:0}Não há espaço suficiente no<br>Memory Card do Slot B.<br>Para salvar, são necessários<br>1 arquivo e 8 blocos livres.<br>Para gerenciar os dados, use<br>a tela do Memory Card.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN} |
 | `[183]` | {OP2:0}Since the number of files will<br>exceed the limit on Memory <br>Card in Slot A, no addi-<br>tional files can be created.<br>To manage the contents of<br>your Memory Card, use the<br>Memory Card Screen.<br>{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN} | {OP2:0}O limite de arquivos da<br>Memory Card do Slot A será<br>excedido. Não é possível criar<br>novos arquivos.<br>Use a tela Memory Card para<br>gerenciar os dados.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN}                                                                                       | {OP2:0}Como o limite de arquivos no<br>Memory Card do Slot A será<br>excedido, não é possível criar<br>novos arquivos.<br>Para gerenciar os dados, use<br>a tela do Memory Card.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN} |
@@ -211,12 +211,12 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `[210]` | {OP2:0}The Memory Card in Slot B is<br>incompatible with this game.<br>{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN} | {OP2:0}A Memory Card do Slot B<br>não é compatível.<br>{CHOICE}Tentar de novo<br>{CHOICE}Continuar sem salvar{BTN}                         | {OP2:0}O Memory Card do Slot B não é<br>compatível com este jogo.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN} |
 | `[211]` | {OP2:0}The Memory Card in Slot A is<br>damaged and can't be used.<br>{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN} | {OP2:0}A Memory Card do Slot A<br>está danificada.<br>{CHOICE}Tentar de novo<br>{CHOICE}Continuar sem salvar{BTN}                                 | {OP2:0}O Memory Card do Slot A está<br>danificado e não pode ser usado.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN} |
 | `[212]` | {OP2:0}The Memory Card in Slot B is<br>damaged and can't be used.<br>{X:35}{CHOICE}Retry{CHOICE}Continue Without Saving{BTN} | {OP2:0}A Memory Card do Slot B<br>está danificada.<br>{CHOICE}Tentar de novo<br>{CHOICE}Continuar sem salvar{BTN}                                 | {OP2:0}O Memory Card do Slot B está<br>danificado e não pode ser usado.<br>{X:35}{CHOICE}Tentar de novo<br>{X:35}{CHOICE}Continuar sem salvar{BTN} |
-| `[213]` | `(vazio)` | {W:66}{PAGE}noroeste de Raccoon City,  | {W:66}{PAGE}a noroeste de Raccoon City, |
-| `[214]` | `(vazio)` | {W:89}{PAGE}a equipe Bravo, que sumiu<br>durante a missão.  | {W:89}{PAGE}a Equipe Bravo, que desapareceu<br>durante a missão. |
-| `[215]` | `(vazio)` | {W:62}{PAGE}Raccoon City.  | {W:62}{PAGE}Raccoon City. |
-| `[216]` | `(vazio)` | {W:66}{PAGE}atacadas por um grupo de<br>cerca de dez pessoas. {IF:7,13}{BR2:ffff,d9}{W:14}          | {W:66}{PAGE}atacadas por um grupo de<br>cerca de dez pessoas. {IF:7,13}{BR2:ffff,d9}{W:14} |
-| `[217]` | `(vazio)` | {W:66}{PAGE}Parece que as vítimas<br>foram devoradas.  | {W:66}{PAGE}As vítimas aparentemente<br>foram devoradas. |
-| `[218]` | `(vazio)` | {W:50}{PAGE}membros da equipe.  | {W:50}{PAGE}membros da equipe. |
+| `[213]` | {W:66}{PAGE}situated in northwest Raccoon City | {W:66}{PAGE}noroeste de Raccoon City,  | {W:66}{PAGE}a noroeste de Raccoon City, |
+| `[214]` | {W:89}{PAGE}Bravo team, who disappeared during<br>the middle of their mission. | {W:89}{PAGE}a equipe Bravo, que sumiu<br>durante a missão.  | {W:89}{PAGE}a Equipe Bravo, que desapareceu<br>durante a missão. |
+| `[215]` | {W:62}{PAGE}Raccoon City. | {W:62}{PAGE}Raccoon City.  | {W:62}{PAGE}Raccoon City. |
+| `[216]` | {W:66}{PAGE}being attacked by a group of about<br>ten people. {IF:7,13}{BR2:ffff,d9}{W:14} | {W:66}{PAGE}atacadas por um grupo de<br>cerca de dez pessoas. {IF:7,13}{BR2:ffff,d9}{W:14}          | {W:66}{PAGE}atacadas por um grupo de<br>cerca de dez pessoas. {IF:7,13}{BR2:ffff,d9}{W:14} |
+| `[217]` | {W:66}{PAGE}Victims were apparently eaten. | {W:66}{PAGE}Parece que as vítimas<br>foram devoradas.  | {W:66}{PAGE}As vítimas aparentemente<br>foram devoradas. |
+| `[218]` | {W:50}{PAGE}members. | {W:50}{PAGE}membros da equipe.  | {W:50}{PAGE}membros da equipe. |
 
 </details>
 
@@ -593,29 +593,29 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st1/r100.dat:s11[4]` | Richard is in good hands with<br>Rebecca.  | Richard está em boas<br>mãos com Rebecca.  | Richard está em boas mãos<br>com Rebecca. |
 | `st1/r100.dat:s11[5]` | Richard is sound asleep.{BTN}{PAGE}Just leave him alone for now.  | Richard está dormindo fundo.{BTN}{PAGE}E melhor deixá-lo<br>em paz por enquanto.             | Richard está em sono profundo.{BTN}{PAGE}É melhor deixá-lo em paz<br>por enquanto. |
 | `st1/r100.dat:s11[6]` | Richard is still sleeping.  | Richard ainda dorme.    | Richard ainda está dormindo. |
-| `st1/r100.dat:s12[0]` | {W:80} | Richard está bem, Chris.<br>Ele logo vai se recuperar. {W:80}  | Richard está bem, Chris.<br>Ele logo vai se recuperar.{W:80} |
-| `st1/r100.dat:s12[1]` | {W:20}{PAGE}{W:30}{W:40} | Bem... {W:20}{PAGE}{W:30}Richard precisa de você. {W:40}  | Que bom.{W:20}{PAGE}{W:30}Richard precisa de você agora.{W:40} |
-| `st1/r100.dat:s12[2]` | {W:100} | Quando Richard melhorar,  <br>iremos até você.     {W:100} | Assim que Richard melhorar,<br>nós iremos atrás de você.{W:100} |
-| `st1/r100.dat:s12[3]` | {W:50} | Rebecca. Você se sente<br>bem com uma arma?    {W:70}  | Rebecca, sabe se virar<br>com uma arma?{W:70} |
-| `st1/r100.dat:s12[4]` | {W:20} | Sim… {W:20}  | Sim…{W:20} |
-| `st1/r100.dat:s12[5]` | {W:80} | Muito bem. Vou continuar<br>investigando. {W:80}          | Certo. Vou continuar<br>investigando.{W:80} |
-| `st1/r100.dat:s12[6]` | {W:90} | Tome cuidado, tá? {W:90} | Tome cuidado… está bem?{W:90} |
-| `st1/r100.dat:s12[7]` | {W:85} | Esta sala possui vários tipos<br>de equipamentos e produtos<br>médicos.{W:30} | Há vários equipamentos e<br>medicamentos nesta sala.{W:85} |
+| `st1/r100.dat:s12[0]` | Richard's doing well, Chris.<br>He should recover soon.{W:80} | Richard está bem, Chris.<br>Ele logo vai se recuperar. {W:80}  | Richard está bem, Chris.<br>Ele logo vai se recuperar.{W:80} |
+| `st1/r100.dat:s12[1]` | Good...{W:20}{PAGE}{W:30}Richard needs you now.{W:40} | Bem... {W:20}{PAGE}{W:30}Richard precisa de você. {W:40}  | Que bom.{W:20}{PAGE}{W:30}Richard precisa de você agora.{W:40} |
+| `st1/r100.dat:s12[2]` | As soon as Richard gets better,<br>we'll come after you.{W:100} | Quando Richard melhorar,  <br>iremos até você.     {W:100} | Assim que Richard melhorar,<br>nós iremos atrás de você.{W:100} |
+| `st1/r100.dat:s12[3]` | Rebecca.<br>You OK with a gun?{W:50} | Rebecca. Você se sente<br>bem com uma arma?    {W:70}  | Rebecca, sabe se virar<br>com uma arma?{W:70} |
+| `st1/r100.dat:s12[4]` | Yes.{W:20} | Sim… {W:20}  | Sim…{W:20} |
+| `st1/r100.dat:s12[5]` | Alright.<br>I'm gonna continue my investigation.{W:80} | Muito bem. Vou continuar<br>investigando. {W:80}          | Certo. Vou continuar<br>investigando.{W:80} |
+| `st1/r100.dat:s12[6]` | Be careful. OK?{W:90} | Tome cuidado, tá? {W:90} | Tome cuidado… está bem?{W:90} |
+| `st1/r100.dat:s12[7]` | This room is equipped with all sorts of<br>medical supplies.{W:85} | Esta sala possui vários tipos<br>de equipamentos e produtos<br>médicos.{W:30} | Há vários equipamentos e<br>medicamentos nesta sala.{W:85} |
 | `st1/r100.dat:s12[8]` | {W:100}Let Rebecca treat your<br>wounds? {YESNO} | Posso tratar quase qualquer<br>ferimento.{W:80}{PAGE}Quer que eu cuide de você? {W:20}<br>{YESNO}                 | Posso tratar quase qualquer<br>ferimento.{W:80}{PAGE}Quer que eu trate seus<br>ferimentos? {W:20}{YESNO} |
-| `st1/r100.dat:s12[9]` | {W:20} | Sim, por favor. {W:20}     | Sim, por favor.{W:20} |
-| `st1/r100.dat:s12[10]` | {W:20} | Valeu. {W:20} | Obrigado.{W:20} |
-| `st1/r100.dat:s12[11]` | {W:150} | Devem ter preços de<br>atacado. Maioria{W:75}{PAGE}dos materiais e<br>remédios é da{W:50}{PAGE}empresa Umbrella. {W:25} | Alguém aqui sabe mesmo<br>conseguir um bom acordo...{W:75}{PAGE}A maioria dos suprimentos<br>médicos aqui{W:50}{PAGE}é da Umbrella.{W:25} |
-| `st1/r100.dat:s12[12]` | {W:30} | Umbrella? {W:30} | Umbrella?{W:30} |
-| `st1/r100.dat:s12[13]` | {W:25} | Nunca ouviu falar? {W:25}     | Nunca ouviu falar?{W:25} |
-| `st1/r100.dat:s12[14]` | {W:2}{W:86}{PAGE}{W:12}{W:135} | {W:2}E a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam aqui a maior<br>parte dos remédios, uma{W:75}{PAGE}especialidade de Raccoon City.{W:60} | {W:2}É a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam quase todos<br>estes remédios aqui mesmo,{W:75}{PAGE}em Raccoon City.{W:60} |
-| `st1/r100.dat:s12[15]` | {W:100} | Mas não resta muito.<br>Tome cuidado. {W:100}                    | Mas já não resta muito.<br>Tome cuidado.{W:100} |
-| `st1/r100.dat:s12[16]` | {W:35} | Cuidado, Chris. {W:35} | Cuidado, Chris.{W:35} |
-| `st1/r100.dat:s12[17]` | {W:35}{PAGE}{W:5}{W:75} | Não, tudo bem.{W:35}{PAGE}{W:5}Mas se algo acontecer comigo,<br>conto com você.{W:60}{PAGE}{W:15}             | Não, estou bem.{W:35}{PAGE}{W:5}Mas, se algo acontecer comigo,<br>conto com você.{W:75} |
-| `st1/r100.dat:s12[18]` | {W:35}{PAGE}{W:5}{W:120} | Sem problema.{W:35}{PAGE}{W:5}Mas temos poucos<br>medicamentos.{W:60}{PAGE}Tome muito cuidado. {W:60}                           | Pode deixar.{W:35}{PAGE}{W:5}Mas temos poucos<br>medicamentos.{W:60}{PAGE}Tome muito cuidado.{W:60} |
+| `st1/r100.dat:s12[9]` | Yeah, would you?{W:20} | Sim, por favor. {W:20}     | Sim, por favor.{W:20} |
+| `st1/r100.dat:s12[10]` | Thanks.{W:20} | Valeu. {W:20} | Obrigado.{W:20} |
+| `st1/r100.dat:s12[11]` | Somebody sure knows how to get a deal.{W:75}{PAGE}Most of the medical supplies here are<br>from Umbrella.{W:75} | Devem ter preços de<br>atacado. Maioria{W:75}{PAGE}dos materiais e<br>remédios é da{W:50}{PAGE}empresa Umbrella. {W:25} | Alguém aqui sabe mesmo<br>conseguir um bom acordo...{W:75}{PAGE}A maioria dos suprimentos<br>médicos aqui{W:50}{PAGE}é da Umbrella.{W:25} |
+| `st1/r100.dat:s12[12]` | Umbrella?{W:30} | Umbrella? {W:30} | Umbrella?{W:30} |
+| `st1/r100.dat:s12[13]` | Don't you know?{W:25} | Nunca ouviu falar? {W:25}     | Nunca ouviu falar?{W:25} |
+| `st1/r100.dat:s12[14]` | {W:2}They're only the biggest tax payers<br>around here. They make most of these{W:86}{PAGE}{W:12}medicines right here, home grown in<br>Raccoon City.{W:135} | {W:2}E a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam aqui a maior<br>parte dos remédios, uma{W:75}{PAGE}especialidade de Raccoon City.{W:60} | {W:2}É a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam quase todos<br>estes remédios aqui mesmo,{W:75}{PAGE}em Raccoon City.{W:60} |
+| `st1/r100.dat:s12[15]` | But there's not much left.<br>So, take care of yourself.{W:100} | Mas não resta muito.<br>Tome cuidado. {W:100}                    | Mas já não resta muito.<br>Tome cuidado.{W:100} |
+| `st1/r100.dat:s12[16]` | Take care, Chris.{W:35} | Cuidado, Chris. {W:35} | Cuidado, Chris.{W:35} |
+| `st1/r100.dat:s12[17]` | No, I'm OK. {W:35}{PAGE}{W:5}But if something should<br>happen to me, I'm counting on you.{W:75} | Não, tudo bem.{W:35}{PAGE}{W:5}Mas se algo acontecer comigo,<br>conto com você.{W:60}{PAGE}{W:15}             | Não, estou bem.{W:35}{PAGE}{W:5}Mas, se algo acontecer comigo,<br>conto com você.{W:75} |
+| `st1/r100.dat:s12[18]` | No problem.{W:35}{PAGE}{W:5}But we're very short on medical<br>supplies. So take care of yourself.{W:120} | Sem problema.{W:35}{PAGE}{W:5}Mas temos poucos<br>medicamentos.{W:60}{PAGE}Tome muito cuidado. {W:60}                           | Pode deixar.{W:35}{PAGE}{W:5}Mas temos poucos<br>medicamentos.{W:60}{PAGE}Tome muito cuidado.{W:60} |
 | `st1/r100.dat:s12[19]` | {W:30}{PAGE}{W:20}{W:35}Let Rebecca treat your<br>wounds? {YESNO} | Está bem?{W:30}{PAGE}{W:20}Quer tratamento?<br>{W:35}{YESNO}      | Você está bem?{W:30}{PAGE}{W:20}Precisa de tratamento?<br>{W:35}{YESNO} |
-| `st1/r100.dat:s12[20]` | {W:70} | Bem, acabou. Não há mais<br>remédios. {W:70} | É, acabou. Não há mais<br>remédios.{W:70} |
-| `st1/r100.dat:s12[21]` | {W:55} | Não se arrisque. {W:55}  | Não se arrisque demais.{W:55} |
-| `st1/r100.dat:s12[22]` | {W:60} | Ele deve se recuperar<br>rapidamente.{W:60} | Ele deve se recuperar<br>logo.{W:60} |
+| `st1/r100.dat:s12[20]` | Well, this is it.<br>We're out of medicine.{W:70} | Bem, acabou. Não há mais<br>remédios. {W:70} | É, acabou. Não há mais<br>remédios.{W:70} |
+| `st1/r100.dat:s12[21]` | Don't do anything I wouldn't do.{W:55} | Não se arrisque. {W:55}  | Não se arrisque demais.{W:55} |
+| `st1/r100.dat:s12[22]` | He should be fine with a little<br>more time.{W:60} | Ele deve se recuperar<br>rapidamente.{W:60} | Ele deve se recuperar<br>logo.{W:60} |
 | `st1/r100.dat:s12[27]` | {OP2:0}Let Rebecca treat your<br>wounds? {YESNO} | {OP2:0}Deixar Rebecca cuidar dos<br>ferimentos? {YESNO} | {OP2:0}Deixar Rebecca tratar seus<br>ferimentos? {YESNO} |
 | `st1/r101.dat:s11[0]` | There's nothing but cleaning<br>products inside.{BTN}{PAGE}It smells faintly unpleasant. | Só há produtos de<br>limpeza lá dentro.{BTN}{PAGE}O cheiro é bem desagradável.  | Só há produtos de limpeza<br>aqui dentro.{BTN}{PAGE}Há um odor levemente<br>desagradável. |
 | `st1/r101.dat:s11[1]` | A painting of the mansion,{BTN}{PAGE}illuminated by a bolt of<br>lightning. | Um quadro da mansão,<br>iluminada por um relâmpago{BTN}{PAGE}que corta o céu. | Uma pintura da mansão,{BTN}{PAGE}iluminada por um relâmpago. |
@@ -646,27 +646,27 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st1/r105.dat:s11[10]` | Nothing happens. Maybe it's<br>got something to do with the{BTN}{PAGE}helmet, shield, armor, and<br>sword decorations.  | Nada acontece.{BTN}{PAGE}Talvez os adornos do elmo,<br>escudo, armadura e espada{BTN}{PAGE}tenham algum efeito. | Nada acontece. Talvez tenha<br>relação com os adornos de{BTN}{PAGE}elmo, escudo, armadura e<br>espada. |
 | `st1/r105.dat:s11[11]` | Turn in which direction?<br>{CHOICE}Right {CHOICE}Left {CHOICE}Leave it{BTN} | Girar em qual sentido?<br>{CHOICE}Direita {CHOICE}Esquerda {CHOICE}Cancelar{BTN} | Girar em qual direção?<br>{CHOICE}Direita {CHOICE}Esquerda {CHOICE}Deixar{BTN} |
 | `st1/r105.dat:s11[13]` | {PAGE}Turn which gear?<br>{CHOICE}Small {CHOICE}Large {CHOICE}Leave it{BTN} | {PAGE}Girar qual engrenagem?<br>{CHOICE}A menor {CHOICE}A maior {CHOICE}Nada{BTN} | {PAGE}Girar qual engrenagem?<br>{CHOICE}Pequena {CHOICE}Grande {CHOICE}Deixar{BTN} |
-| `st1/r105.dat:s12[1]` | {W:50} | Venha ver<br>isto.                  {W:50} | Venha dar uma olhada nisto.{W:50} |
-| `st1/r105.dat:s12[2]` | {W:20} | O que é isto?         {W:20} | O que é isso?{W:20} |
-| `st1/r105.dat:s12[3]` | {W:15} | Sangue...  {W:15} | Sangue...{W:15} |
-| `st1/r105.dat:s12[4]` | {W:10} | Jill, {W:10} | Jill.{W:10} |
-| `st1/r105.dat:s12[5]` | {W:120} | tente encontrar outras<br>pistas.      {W:70}{PAGE}Vou examinar isto.   {W:50} | Veja se encontra outras<br>pistas.{W:70}{PAGE}Eu vou examinar isto.{W:50} |
-| `st1/r105.dat:s12[6]` | {W:50} | Espero que esse não seja<br>o sangue do Chris.{W:50} | Espero que este não seja<br>o sangue do Chris.{W:50} |
-| `st1/r105.dat:s12[7]` | {W:20} | Barry... {W:20} | Barry...{W:20} |
-| `st1/r105.dat:s12[8]` | {W:10} | Barry! {W:10} | Barry!{W:10} |
-| `st1/r105.dat:s12[9]` | {W:15} | O que foi?            {W:15} | O que houve?{W:15} |
-| `st1/r105.dat:s12[10]` | {W:35} | Cuidado! Um monstro.  {W:35} | Cuidado! É um monstro!{W:35} |
-| `st1/r105.dat:s12[11]` | {W:30} | Deixe comigo.            {W:30} | Deixe comigo!{W:30} |
-| `st1/r105.dat:s12[12]` | {W:55} | Mas que diabos é<br>essa coisa !?                   {W:55} | Mas que diabos é<br>essa coisa!?{W:55} |
-| `st1/r105.dat:s12[13]` | {W:85} | Encontrei Kenneth... morto<br>por esse monstro...{W:85} | Encontrei o Kenneth... morto<br>por essa coisa.{W:85} |
-| `st1/r105.dat:s12[14]` | {W:40} | Vamos avisar Wesker.{W:40} | Vamos avisar o Wesker.{W:40} |
-| `st1/r105.dat:s12[15]` | {W:45} | Já está com medo?        {W:45} | Já está ficando com medo?{W:45} |
-| `st1/r105.dat:s12[16]` | {W:25} | Isso nem parece você.   {W:40} | Isso não é do seu feitio.{W:40} |
-| `st1/r105.dat:s12[17]` | {W:20} | Quem é?      {W:20} | Quem está aí?{W:20} |
-| `st1/r105.dat:s12[18]` | {W:40} | Ali ! Pare !             {W:40} | Ei, você! Parado!{W:40} |
-| `st1/r105.dat:s12[19]` | {W:70} | Afaste-se dele, Jill! Ele está<br>louco!{W:70} | Afaste-se dele, Jill!<br>Ele enlouqueceu!{W:70} |
-| `st1/r105.dat:s12[20]` | {W:40} | Mas o que...          {W:40} | Mas que diabos...?{W:40} |
-| `st1/r105.dat:s12[21]` | {W:45} | Vamos avisar Wesker sobre<br>isso.{W:55} | Vamos avisar o Wesker<br>sobre isso.{W:55} |
+| `st1/r105.dat:s12[1]` | I think you'd better take a look<br>at this.{W:50} | Venha ver<br>isto.                  {W:50} | Venha dar uma olhada nisto.{W:50} |
+| `st1/r105.dat:s12[2]` | What is it?{W:20} | O que é isto?         {W:20} | O que é isso?{W:20} |
+| `st1/r105.dat:s12[3]` | Blood...{W:15} | Sangue...  {W:15} | Sangue...{W:15} |
+| `st1/r105.dat:s12[4]` | Jill{W:10} | Jill, {W:10} | Jill.{W:10} |
+| `st1/r105.dat:s12[5]` | See if you can find any other clues.<br>I'll be examining this.{W:120} | tente encontrar outras<br>pistas.      {W:70}{PAGE}Vou examinar isto.   {W:50} | Veja se encontra outras<br>pistas.{W:70}{PAGE}Eu vou examinar isto.{W:50} |
+| `st1/r105.dat:s12[6]` | Let's just hope it's not Chris's.{W:50} | Espero que esse não seja<br>o sangue do Chris.{W:50} | Espero que este não seja<br>o sangue do Chris.{W:50} |
+| `st1/r105.dat:s12[7]` | Barry...{W:20} | Barry... {W:20} | Barry...{W:20} |
+| `st1/r105.dat:s12[8]` | Barry!{W:10} | Barry! {W:10} | Barry!{W:10} |
+| `st1/r105.dat:s12[9]` | What is it?{W:15} | O que foi?            {W:15} | O que houve?{W:15} |
+| `st1/r105.dat:s12[10]` | Look out! It's a monster.{W:35} | Cuidado! Um monstro.  {W:35} | Cuidado! É um monstro!{W:35} |
+| `st1/r105.dat:s12[11]` | Let me take care of it!{W:30} | Deixe comigo.            {W:30} | Deixe comigo!{W:30} |
+| `st1/r105.dat:s12[12]` | What the hell is this thing!?{W:55} | Mas que diabos é<br>essa coisa !?                   {W:55} | Mas que diabos é<br>essa coisa!?{W:55} |
+| `st1/r105.dat:s12[13]` | I found Kenneth...<br>killed by this thing.{W:85} | Encontrei Kenneth... morto<br>por esse monstro...{W:85} | Encontrei o Kenneth... morto<br>por essa coisa.{W:85} |
+| `st1/r105.dat:s12[14]` | Let's report this to Wesker.{W:40} | Vamos avisar Wesker.{W:40} | Vamos avisar o Wesker.{W:40} |
+| `st1/r105.dat:s12[15]` | Got cold feet already?{W:45} | Já está com medo?        {W:45} | Já está ficando com medo?{W:45} |
+| `st1/r105.dat:s12[16]` | That's not like you.{W:25} | Isso nem parece você.   {W:40} | Isso não é do seu feitio.{W:40} |
+| `st1/r105.dat:s12[17]` | Who is it?{W:20} | Quem é?      {W:20} | Quem está aí?{W:20} |
+| `st1/r105.dat:s12[18]` | You! Freeze!{W:40} | Ali ! Pare !             {W:40} | Ei, você! Parado!{W:40} |
+| `st1/r105.dat:s12[19]` | Get away from him, Jill! He's insane!{W:70} | Afaste-se dele, Jill! Ele está<br>louco!{W:70} | Afaste-se dele, Jill!<br>Ele enlouqueceu!{W:70} |
+| `st1/r105.dat:s12[20]` | What the hell?{W:40} | Mas o que...          {W:40} | Mas que diabos...?{W:40} |
+| `st1/r105.dat:s12[21]` | We better report this to Wesker.{W:45} | Vamos avisar Wesker sobre<br>isso.{W:55} | Vamos avisar o Wesker<br>sobre isso.{W:55} |
 | `st1/r106.dat:s11[0]` | A Chinese-style urn.  | Uma urna chinesa. | Uma urna em estilo chinês. |
 | `st1/r106.dat:s11[1]` | A Chinese-style urn.  | Uma urna chinesa. | Uma urna em estilo chinês. |
 | `st1/r106.dat:s11[2]` | A heavy-looking pitcher.  | Um vaso que parece pesado. | Um jarro de aparência pesada. |
@@ -680,89 +680,89 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st1/r106.dat:s11[10]` | There's something about that<br>other indentation...  | Esta cavidade tem algo<br>de estranho...  | Aquele outro encaixe tem algo<br>de estranho... |
 | `st1/r106.dat:s11[11]` | The two emblems fit neatly<br>into the door. {BTN}{PAGE}Open it? {YESNO}  | Os dois emblemas se encaixam<br>perfeitamente na porta.{BTN}{PAGE}Abrir?<br>{YESNO} | Os dois emblemas se encaixam<br>perfeitamente na porta.{BTN}{PAGE}Abri-la?<br>{YESNO} |
 | `st1/r106.dat:s11[12]` | Wonder what's on the other<br>side of this door...  | Imagino o que há do<br>outro lado da porta...  | O que será que há do outro<br>lado desta porta...? |
-| `st1/r106.dat:s12[0]` | `(vazio)` | Todos estão bem? {W:40}        | Estão todos bem?{W:40} |
-| `st1/r106.dat:s12[2]` | `(vazio)` | Barry? Onde ele está? {W:60}  | Barry? Onde ele está?{W:60} |
-| `st1/r106.dat:s12[3]` | `(vazio)` | Está...   {W:60} | Ele...{W:60} |
-| `st1/r106.dat:s12[5]` | `(vazio)` | Nada.  {W:40} | Não...{W:40} |
-| `st1/r106.dat:s12[6]` | `(vazio)` | O que foi isso?                {W:60} | O que foi isso?{W:60} |
-| `st1/r106.dat:s12[7]` | `(vazio)` | Vou verificar. {W:60}      | Eu vou verificar.{W:60} |
-| `st1/r106.dat:s12[8]` | `(vazio)` | Certo. Jill e eu ficaremos<br>aqui protegendo a área.{W:60}{PAGE}{W:30} | Certo. Jill e eu ficaremos<br>aqui protegendo a área.{W:90} |
-| `st1/r106.dat:s12[9]` | `(vazio)` | Chris... {W:60} | Chris...{W:60} |
-| `st1/r106.dat:s12[10]` | `(vazio)` | Cuidado. {W:60} | Tome cuidado.{W:60} |
-| `st1/r106.dat:s12[11]` | `(vazio)` | Sim. {W:35} | Pode deixar.{W:35} |
-| `st1/r106.dat:s12[12]` | `(vazio)` | Conto com você para descobrir<br>de onde veio o tiro, Chris.{W:70}{PAGE}{W:30} | Conto com você para descobrir<br>de onde veio o tiro, Chris.{W:100} |
-| `st1/r106.dat:s12[13]` | `(vazio)` | Certo, Wesker. {W:40} | Entendido, Wesker.{W:40} |
-| `st1/r106.dat:s12[14]` | `(vazio)` | Wesker! ? Jill  !? {W:60} | Wesker!? Jill!?{W:60} |
-| `st1/r106.dat:s12[15]` | `(vazio)` | Onde eles foram...? {W:60}     | Para onde eles foram...?{W:60} |
-| `st1/r106.dat:s12[16]` | `(vazio)` | Que lugar é este?                     {W:60} | Que lugar é este?{W:60} |
-| `st1/r106.dat:s12[18]` | `(vazio)` | Wesker, onde está Chris?  {W:75} | Wesker, onde está o Chris?{W:75} |
-| `st1/r106.dat:s12[19]` | `(vazio)` | Jill, pare! {W:30} | Pare, Jill!{W:30} |
-| `st1/r106.dat:s12[20]` | `(vazio)` | Você não deve voltar<br>para lá. {W:60} | Você não vai querer voltar<br>lá para fora.{W:60} |
-| `st1/r106.dat:s12[21]` | `(vazio)` | Mas precisamos encontrá-lo. {W:30} | Mas precisamos encontrá-lo!{W:30} |
-| `st1/r106.dat:s12[22]` | `(vazio)` | O que foi isso?                {W:30} | O que foi isso?{W:30} |
-| `st1/r106.dat:s12[23]` | `(vazio)` | Chris...? {W:30} | Chris...?{W:30} |
-| `st1/r106.dat:s12[24]` | `(vazio)` | Não... {W:30} | Não...{W:30} |
-| `st1/r106.dat:s12[25]` | `(vazio)` | Jill, vá ver o que é isso.{W:60} | Jill, vá verificar o que foi.{W:60} |
-| `st1/r106.dat:s12[26]` | `(vazio)` | Eu vou com ela.    {W:30} | Eu vou com ela.{W:30} |
-| `st1/r106.dat:s12[27]` | `(vazio)` | Chris e eu passamos por muita<br>coisa juntos. {W:60} | Chris e eu já passamos por<br>muita coisa juntos.{W:60} |
-| `st1/r106.dat:s12[28]` | `(vazio)` | Vou proteger a área.       {W:60} | Vou proteger esta área.{W:60} |
-| `st1/r106.dat:s12[29]` | `(vazio)` | Fiquem atentos!         {W:30} | Fiquem atentos!{W:30} |
-| `st1/r106.dat:s12[31]` | `(vazio)` | Wesker!  {W:60} | Wesker!{W:60} |
-| `st1/r106.dat:s12[32]` | `(vazio)` | Jill, me ajude a encontrá-lo.{W:90} | Jill, ajude-me a procurá-lo.{W:90} |
-| `st1/r106.dat:s12[33]` | `(vazio)` |  Fique no hall?          {W:60} | E não vamos sair deste salão.{W:60} |
-| `st1/r106.dat:s12[34]` | `(vazio)` | Boa ideia.  {W:40} | Boa ideia.{W:40} |
-| `st1/r106.dat:s12[35]` | `(vazio)` | Barry. {W:60} | Barry.{W:60} |
-| `st1/r106.dat:s12[36]` | `(vazio)` | Novidades, Jill!?    {W:60} | Achou alguma coisa, Jill?{W:60} |
-| `st1/r106.dat:s12[37]` | `(vazio)` | Não há nada. {W:25} | Nada.{W:25} |
-| `st1/r106.dat:s12[38]` | `(vazio)` | O que está acontecendo? {W:60} | O que está acontecendo aqui?{W:60} |
-| `st1/r106.dat:s12[39]` | `(vazio)` | Não entendo.           {W:60} | Não consigo entender.{W:60} |
-| `st1/r106.dat:s12[40]` | `(vazio)` | Nem eu.       {W:60} | Nem eu.{W:60} |
-| `st1/r106.dat:s12[41]` | `(vazio)` | Chris e agora Wesker.       {W:60} | Primeiro o Chris, agora<br>o Wesker.{W:60} |
-| `st1/r106.dat:s12[42]` | `(vazio)` | Pouco podemos fazer.                   {W:60} | Bem, não há muito o que<br>fazer.{W:60} |
-| `st1/r106.dat:s12[43]` | `(vazio)` | Podemos procurá-lo      <br>separados.  {W:100} | Vamos procurá-lo<br>separadamente.{W:100} |
-| `st1/r106.dat:s12[44]` | `(vazio)` | Vou voltar para a sala de     <br>jantar. {W:60} | Vou verificar a sala de<br>jantar de novo.{W:60} |
-| `st1/r106.dat:s12[45]` | `(vazio)` | Certo, vou tentar a porta do   <br>outro lado.   {W:60} | Certo, vou tentar a porta<br>do outro lado.{W:60} |
-| `st1/r106.dat:s12[47]` | `(vazio)` | E fácil se perder aqui.<br>Vamos começar pelo{W:60}{PAGE}andar térreo.{W:40} | É fácil se perder aqui.<br>Vamos começar pelo{W:60}{PAGE}1º andar.{W:40} |
-| `st1/r106.dat:s12[48]` | `(vazio)` | Ah, quase esqueci.    {W:60} | Ah, quase me esqueci.{W:60} |
-| `st1/r106.dat:s12[49]` | `(vazio)` | Tenho uma gazua.              {W:60} | É uma gazua.{W:60} |
-| `st1/r106.dat:s12[50]` | `(vazio)` | Vai ser mais útil para você. {W:60} | Você fará melhor uso dela.{W:60} |
-| `st1/r106.dat:s12[52]` | `(vazio)` | Obrigada. Talvez eu precise.        {W:60} | Obrigada. Talvez eu precise.{W:60} |
-| `st1/r106.dat:s12[53]` | `(vazio)` | Se acontecer alguma coisa,           {W:70}{PAGE}nos vemos neste hall.        {W:50} | Escute, se acontecer algo,{W:70}{PAGE}vamos nos encontrar neste<br>salão.{W:50} |
+| `st1/r106.dat:s12[0]` | Is everyone alright?{W:40} | Todos estão bem? {W:40}        | Estão todos bem?{W:40} |
+| `st1/r106.dat:s12[2]` | Barry? Where's Barry?{W:60} | Barry? Onde ele está? {W:60}  | Barry? Onde ele está?{W:60} |
+| `st1/r106.dat:s12[3]` | He's...{W:60} | Está...   {W:60} | Ele...{W:60} |
+| `st1/r106.dat:s12[5]` | No...{W:40} | Nada.  {W:40} | Não...{W:40} |
+| `st1/r106.dat:s12[6]` | What was that?{W:60} | O que foi isso?                {W:60} | O que foi isso?{W:60} |
+| `st1/r106.dat:s12[7]` | I'll go and check it out.{W:60} | Vou verificar. {W:60}      | Eu vou verificar.{W:60} |
+| `st1/r106.dat:s12[8]` | Alright. Jill and I will stay and<br>secure this area.{W:90} | Certo. Jill e eu ficaremos<br>aqui protegendo a área.{W:60}{PAGE}{W:30} | Certo. Jill e eu ficaremos<br>aqui protegendo a área.{W:90} |
+| `st1/r106.dat:s12[9]` | Chris...{W:60} | Chris... {W:60} | Chris...{W:60} |
+| `st1/r106.dat:s12[10]` | Take care.{W:60} | Cuidado. {W:60} | Tome cuidado.{W:60} |
+| `st1/r106.dat:s12[11]` | Yeah.{W:35} | Sim. {W:35} | Pode deixar.{W:35} |
+| `st1/r106.dat:s12[12]` | That gunfire, I'm counting on you to<br>investigate, Chris.{W:100} | Conto com você para descobrir<br>de onde veio o tiro, Chris.{W:70}{PAGE}{W:30} | Conto com você para descobrir<br>de onde veio o tiro, Chris.{W:100} |
+| `st1/r106.dat:s12[13]` | You got it Wesker.{W:40} | Certo, Wesker. {W:40} | Entendido, Wesker.{W:40} |
+| `st1/r106.dat:s12[14]` | Wesker!? Jill!?{W:60} | Wesker! ? Jill  !? {W:60} | Wesker!? Jill!?{W:60} |
+| `st1/r106.dat:s12[15]` | Where did they go?{W:60} | Onde eles foram...? {W:60}     | Para onde eles foram...?{W:60} |
+| `st1/r106.dat:s12[16]` | What is this place?{W:60} | Que lugar é este?                     {W:60} | Que lugar é este?{W:60} |
+| `st1/r106.dat:s12[18]` | Hey Wesker, where's Chris?{W:75} | Wesker, onde está Chris?  {W:75} | Wesker, onde está o Chris?{W:75} |
+| `st1/r106.dat:s12[19]` | Jill, no!{W:30} | Jill, pare! {W:30} | Pare, Jill!{W:30} |
+| `st1/r106.dat:s12[20]` | You don't want to go back out there.{W:60} | Você não deve voltar<br>para lá. {W:60} | Você não vai querer voltar<br>lá para fora.{W:60} |
+| `st1/r106.dat:s12[21]` | But we've got to find—{W:30} | Mas precisamos encontrá-lo. {W:30} | Mas precisamos encontrá-lo!{W:30} |
+| `st1/r106.dat:s12[22]` | What was that?{W:30} | O que foi isso?                {W:30} | O que foi isso?{W:30} |
+| `st1/r106.dat:s12[23]` | Chris?{W:30} | Chris...? {W:30} | Chris...?{W:30} |
+| `st1/r106.dat:s12[24]` | No...{W:30} | Não... {W:30} | Não...{W:30} |
+| `st1/r106.dat:s12[25]` | Jill, go and investigate.{W:60} | Jill, vá ver o que é isso.{W:60} | Jill, vá verificar o que foi.{W:60} |
+| `st1/r106.dat:s12[26]` | I'm going with her.{W:30} | Eu vou com ela.    {W:30} | Eu vou com ela.{W:30} |
+| `st1/r106.dat:s12[27]` | Chris and I go back a long way.{W:60} | Chris e eu passamos por muita<br>coisa juntos. {W:60} | Chris e eu já passamos por<br>muita coisa juntos.{W:60} |
+| `st1/r106.dat:s12[28]` | Alright. You two go.<br>I'll secure this area.{W:60} | Vou proteger a área.       {W:60} | Vou proteger esta área.{W:60} |
+| `st1/r106.dat:s12[29]` | Stay sharp!{W:30} | Fiquem atentos!         {W:30} | Fiquem atentos!{W:30} |
+| `st1/r106.dat:s12[31]` | Wesker!{W:60} | Wesker!  {W:60} | Wesker!{W:60} |
+| `st1/r106.dat:s12[32]` | Jill, help me look for him.{W:90} | Jill, me ajude a encontrá-lo.{W:90} | Jill, ajude-me a procurá-lo.{W:90} |
+| `st1/r106.dat:s12[33]` | But let's not leave this hall.{W:60} |  Fique no hall?          {W:60} | E não vamos sair deste salão.{W:60} |
+| `st1/r106.dat:s12[34]` | Good idea.{W:40} | Boa ideia.  {W:40} | Boa ideia.{W:40} |
+| `st1/r106.dat:s12[35]` | Barry.{W:60} | Barry. {W:60} | Barry.{W:60} |
+| `st1/r106.dat:s12[36]` | Any luck Jill?{W:60} | Novidades, Jill!?    {W:60} | Achou alguma coisa, Jill?{W:60} |
+| `st1/r106.dat:s12[37]` | No, nothing.{W:25} | Não há nada. {W:25} | Nada.{W:25} |
+| `st1/r106.dat:s12[38]` | What's going on around here?{W:60} | O que está acontecendo? {W:60} | O que está acontecendo aqui?{W:60} |
+| `st1/r106.dat:s12[39]` | I can't figure it out.{W:60} | Não entendo.           {W:60} | Não consigo entender.{W:60} |
+| `st1/r106.dat:s12[40]` | Same here.{W:60} | Nem eu.       {W:60} | Nem eu.{W:60} |
+| `st1/r106.dat:s12[41]` | Chris and now Wesker.{W:60} | Chris e agora Wesker.       {W:60} | Primeiro o Chris, agora<br>o Wesker.{W:60} |
+| `st1/r106.dat:s12[42]` | There's not much we can do.{W:60} | Pouco podemos fazer.                   {W:60} | Bem, não há muito o que<br>fazer.{W:60} |
+| `st1/r106.dat:s12[43]` | We can search for him separately.{W:100} | Podemos procurá-lo      <br>separados.  {W:100} | Vamos procurá-lo<br>separadamente.{W:100} |
+| `st1/r106.dat:s12[44]` | I'll investigate the dining room again.{W:60} | Vou voltar para a sala de     <br>jantar. {W:60} | Vou verificar a sala de<br>jantar de novo.{W:60} |
+| `st1/r106.dat:s12[45]` | Ok, then I'll try the door on<br>the other side.{W:60} | Certo, vou tentar a porta do   <br>outro lado.   {W:60} | Certo, vou tentar a porta<br>do outro lado.{W:60} |
+| `st1/r106.dat:s12[47]` | We could easily get lost.<br>Let's start from the first floor.{W:100} | E fácil se perder aqui.<br>Vamos começar pelo{W:60}{PAGE}andar térreo.{W:40} | É fácil se perder aqui.<br>Vamos começar pelo{W:60}{PAGE}1º andar.{W:40} |
+| `st1/r106.dat:s12[48]` | Oh I almost forgot.{W:60} | Ah, quase esqueci.    {W:60} | Ah, quase me esqueci.{W:60} |
+| `st1/r106.dat:s12[49]` | It's a lock pick.{W:60} | Tenho uma gazua.              {W:60} | É uma gazua.{W:60} |
+| `st1/r106.dat:s12[50]` | You'd make better use of it.{W:60} | Vai ser mais útil para você. {W:60} | Você fará melhor uso dela.{W:60} |
+| `st1/r106.dat:s12[52]` | Thanks. I may need it.{W:60} | Obrigada. Talvez eu precise.        {W:60} | Obrigada. Talvez eu precise.{W:60} |
+| `st1/r106.dat:s12[53]` | Listen. If something happens—{W:70}{PAGE}—let's meet up in this hall.{W:60} | Se acontecer alguma coisa,           {W:70}{PAGE}nos vemos neste hall.        {W:50} | Escute, se acontecer algo,{W:70}{PAGE}vamos nos encontrar neste<br>salão.{W:50} |
 | `st1/r106.dat:s12[54]` | `(vazio)` | nos vemos neste hall.        {W:60} | Nos vemos neste salão.{W:60} |
-| `st1/r106.dat:s12[55]` | `(vazio)` | Entendeu? {W:60} | Entendido?{W:60} |
-| `st1/r106.dat:s12[56]` | `(vazio)` | OK. {W:60} | Certo.{W:60} |
-| `st1/r106.dat:s12[57]` | `(vazio)` | Barry. {W:15} | Barry.{W:15} |
-| `st1/r106.dat:s12[58]` | `(vazio)` | Jill. Alguma novidade?     {W:60} | Jill. Alguma boa notícia?{W:60} |
-| `st1/r106.dat:s12[59]` | `(vazio)` | Além de eu estar           {W:40} | Além de eu ainda estar{W:40} |
-| `st1/r106.dat:s12[60]` | `(vazio)` | Não estamos exatamente<br>seguros aqui. {W:60}             | Não dá para dizer que aqui<br>seja muito mais seguro.{W:60} |
-| `st1/r106.dat:s12[61]` | `(vazio)` | Precisamos proteger o caminho<br>até a saída.{W:60} | É melhor garantirmos uma<br>rota de fuga primeiro.{W:60} |
-| `st1/r106.dat:s12[62]` | `(vazio)` | Deve haver uma porta<br>nos fundos.{W:60} | Deve haver uma porta dos<br>fundos em algum lugar.{W:60} |
-| `st1/r106.dat:s12[63]` | `(vazio)` | Certo. Vamos nos separar<br>de novo.   {W:60} | Certo. Vamos nos separar<br>de novo.{W:60} |
-| `st1/r106.dat:s12[64]` | `(vazio)` | Ei, espere um minuto!<br>Veja o que encontrei. {W:60} | Ei, espere um segundo!<br>Veja o que encontrei.{W:60} |
-| `st1/r106.dat:s12[65]` | `(vazio)` | O quê? {W:60} | O quê?{W:60} |
-| `st1/r106.dat:s12[66]` | `(vazio)` | Granadas.    {W:60} | Uma latinha efervescente!{W:60} |
-| `st1/r106.dat:s12[67]` | `(vazio)` | Essas 'coisas' não vão<br>gostar disto.{W:60} | Vai derreter e acalmar<br>aquelas coisas.{W:60} |
-| `st1/r106.dat:s12[68]` | `(vazio)` | é sua.{W:60} | É sua.{W:60} |
-| `st1/r106.dat:s12[69]` | `(vazio)` | Espero que jamais precise<br>usar isso.       {W:60} | Espero que você não precise<br>usar isso.{W:60} |
-| `st1/r106.dat:s12[70]` | `(vazio)` | E você?  {W:60} | E você?{W:60} |
-| `st1/r106.dat:s12[71]` | `(vazio)` | Fique tranquila. Estou em<br>boa companhia.        {W:100} | Não se preocupe. Gosto da<br>parceria que temos aqui...{W:100} |
-| `st1/r106.dat:s12[72]` | `(vazio)` | Obrigado, vou pegar.       {W:60} | Entendi... Obrigada,<br>vou levar.{W:60} |
-| `st1/r106.dat:s12[73]` | `(vazio)` | Tchau.  {W:60} | Até mais.{W:60} |
-| `st1/r106.dat:s12[74]` | `(vazio)` | Tchau {W:30} | Tchau.{W:30} |
-| `st1/r106.dat:s12[75]` | `(vazio)` | Tchau.  {W:60} | Até mais.{W:60} |
-| `st1/r106.dat:s12[76]` | `(vazio)` | Tchau {W:30} | Até logo.{W:30} |
-| `st1/r106.dat:s12[77]` | `(vazio)` | Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30} | Restam apenas três membros<br>dos S.T.A.R.S. agora:{W:70} |
-| `st1/r106.dat:s12[78]` | `(vazio)` | O capitão Wesker, Jill e<br>eu.{W:60} | O capitão Wesker, Jill<br>e eu.{W:60} |
-| `st1/r106.dat:s12[79]` | `(vazio)` | Não sabemos onde<br>Barry foi parar...{W:60} | Não sabemos onde Barry<br>foi parar...{W:60} |
-| `st1/r106.dat:s12[80]` | `(vazio)` | Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30} | Restam apenas três membros<br>dos S.T.A.R.S. agora:{W:70} |
-| `st1/r106.dat:s12[81]` | `(vazio)` | O capitão Wesker, Barry e<br>eu.{W:60} | O capitão Wesker, Barry<br>e eu.{W:60} |
-| `st1/r106.dat:s12[82]` | `(vazio)` | Não sabemos onde<br>Chris foi parar... {W:60} | Não sabemos onde Chris<br>foi parar...{W:60} |
-| `st1/r106.dat:s12[83]` | `(vazio)` | Conto com você para descobrir<br>de onde veio o tiro, Jill.{W:70}{PAGE}{W:40} | Conto com você para descobrir<br>de onde veio o tiro, Jill.{W:110} |
-| `st1/r106.dat:s12[84]` | `(vazio)` | Sem problema, Wesker.{W:25} | Pode deixar, Wesker.{W:25} |
-| `st1/r106.dat:s12[86]` | `(vazio)` | Entendo... {W:60} | Entendo...{W:60} |
-| `st1/r106.dat:s12[87]` | `(vazio)` | Certo. Sigam juntos.              {W:60} | Certo. Vão vocês dois.{W:60} |
-| `st1/r106.dat:s12[88]` | `(vazio)` | Tá. {W:60} | Certo.{W:60} |
-| `st1/r106.dat:s12[89]` | `(vazio)` | ainda viva nesta<br>“casa de loucos“? Não. {W:50}             | viva nesta “casa de loucos”?<br>Não.{W:50} |
+| `st1/r106.dat:s12[55]` | Got it?{W:60} | Entendeu? {W:60} | Entendido?{W:60} |
+| `st1/r106.dat:s12[56]` | OK.{W:60} | OK. {W:60} | Certo.{W:60} |
+| `st1/r106.dat:s12[57]` | Barry.{W:15} | Barry. {W:15} | Barry.{W:15} |
+| `st1/r106.dat:s12[58]` | Got any good news?{W:60} | Jill. Alguma novidade?     {W:60} | Jill. Alguma boa notícia?{W:60} |
+| `st1/r106.dat:s12[59]` | Other than I'm still alive in this{W:40} | Além de eu estar           {W:40} | Além de eu ainda estar{W:40} |
+| `st1/r106.dat:s12[60]` | Can't say it's much safer here either.{W:60} | Não estamos exatamente<br>seguros aqui. {W:60}             | Não dá para dizer que aqui<br>seja muito mais seguro.{W:60} |
+| `st1/r106.dat:s12[61]` | We'd better secure our escape<br>route first.{W:60} | Precisamos proteger o caminho<br>até a saída.{W:60} | É melhor garantirmos uma<br>rota de fuga primeiro.{W:60} |
+| `st1/r106.dat:s12[62]` | There's gotta be a back door somewhere.{W:60} | Deve haver uma porta<br>nos fundos.{W:60} | Deve haver uma porta dos<br>fundos em algum lugar.{W:60} |
+| `st1/r106.dat:s12[63]` | Alright then. Let's split up again.{W:60} | Certo. Vamos nos separar<br>de novo.   {W:60} | Certo. Vamos nos separar<br>de novo.{W:60} |
+| `st1/r106.dat:s12[64]` | Hey, hold on a sec! Look what<br>I've found.{W:60} | Ei, espere um minuto!<br>Veja o que encontrei. {W:60} | Ei, espere um segundo!<br>Veja o que encontrei.{W:60} |
+| `st1/r106.dat:s12[65]` | What?{W:60} | O quê? {W:60} | O quê?{W:60} |
+| `st1/r106.dat:s12[66]` | A can of fizz.{W:60} | Granadas.    {W:60} | Uma latinha efervescente!{W:60} |
+| `st1/r106.dat:s12[67]` | It's sure to yellow and mellow<br>those "things."{W:60} | Essas 'coisas' não vão<br>gostar disto.{W:60} | Vai derreter e acalmar<br>aquelas coisas.{W:60} |
+| `st1/r106.dat:s12[68]` | It's yours.{W:60} | é sua.{W:60} | É sua.{W:60} |
+| `st1/r106.dat:s12[69]` | Hopefully you won't have to use it.{W:60} | Espero que jamais precise<br>usar isso.       {W:60} | Espero que você não precise<br>usar isso.{W:60} |
+| `st1/r106.dat:s12[70]` | What about you?{W:60} | E você?  {W:60} | E você?{W:60} |
+| `st1/r106.dat:s12[71]` | Oh, don't worry. I like the buddy-system<br>we have here.{W:100} | Fique tranquila. Estou em<br>boa companhia.        {W:100} | Não se preocupe. Gosto da<br>parceria que temos aqui...{W:100} |
+| `st1/r106.dat:s12[72]` | Thanks, I'll take it.{W:60} | Obrigado, vou pegar.       {W:60} | Entendi... Obrigada,<br>vou levar.{W:60} |
+| `st1/r106.dat:s12[73]` | See you later.{W:60} | Tchau.  {W:60} | Até mais.{W:60} |
+| `st1/r106.dat:s12[74]` | Ciao.{W:30} | Tchau {W:30} | Tchau.{W:30} |
+| `st1/r106.dat:s12[75]` | See you later.{W:60} | Tchau.  {W:60} | Até mais.{W:60} |
+| `st1/r106.dat:s12[76]` | Ciao.{W:30} | Tchau {W:30} | Até logo.{W:30} |
+| `st1/r106.dat:s12[77]` | There are only three S.T.A.R.S. members <br>left now.{W:60} | Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30} | Restam apenas três membros<br>dos S.T.A.R.S. agora:{W:70} |
+| `st1/r106.dat:s12[78]` | Captain Wesker, Jill, and myself.{W:60} | O capitão Wesker, Jill e<br>eu.{W:60} | O capitão Wesker, Jill<br>e eu.{W:60} |
+| `st1/r106.dat:s12[79]` | We don't know where Barry is...{W:60} | Não sabemos onde<br>Barry foi parar...{W:60} | Não sabemos onde Barry<br>foi parar...{W:60} |
+| `st1/r106.dat:s12[80]` | There are only three S.T.A.R.S. members<br>left now.{W:60} | Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30} | Restam apenas três membros<br>dos S.T.A.R.S. agora:{W:70} |
+| `st1/r106.dat:s12[81]` | Captain Wesker, Barry, and myself.{W:60} | O capitão Wesker, Barry e<br>eu.{W:60} | O capitão Wesker, Barry<br>e eu.{W:60} |
+| `st1/r106.dat:s12[82]` | We don't know where Chris is...{W:60} | Não sabemos onde<br>Chris foi parar... {W:60} | Não sabemos onde Chris<br>foi parar...{W:60} |
+| `st1/r106.dat:s12[83]` | That gunfire, I'm counting on you to<br>investigate, Jill.{W:110} | Conto com você para descobrir<br>de onde veio o tiro, Jill.{W:70}{PAGE}{W:40} | Conto com você para descobrir<br>de onde veio o tiro, Jill.{W:110} |
+| `st1/r106.dat:s12[84]` | Sure thing Wesker.{W:25} | Sem problema, Wesker.{W:25} | Pode deixar, Wesker.{W:25} |
+| `st1/r106.dat:s12[86]` | I see.{W:60} | Entendo... {W:60} | Entendo...{W:60} |
+| `st1/r106.dat:s12[87]` | Alright. You two go.{W:60} | Certo. Sigam juntos.              {W:60} | Certo. Vão vocês dois.{W:60} |
+| `st1/r106.dat:s12[88]` | OK.{W:60} | Tá. {W:60} | Certo.{W:60} |
+| `st1/r106.dat:s12[89]` | "madhouse"?{W:45}{PAGE}No.{W:15} | ainda viva nesta<br>“casa de loucos“? Não. {W:50}             | viva nesta “casa de loucos”?<br>Não.{W:50} |
 | `st1/r107.dat:s11[0]` | “Woman Drawing Water” | “Mulher tirando água“     | “Mulher Tirando Água” |
 | `st1/r107.dat:s11[1]` | A portrait hangs on the wall.{BTN}{PAGE}It almost seems like it's<br>watching you... | Há um retrato pendurado no<br>muro{BTN}{PAGE}Parece até que ele te<br>observa...  | Há um retrato na parede.{BTN}{PAGE}Quase parece que ele está<br>observando você... |
 | `st1/r107.dat:s11[2]` | Portraits and photographs<br>decorate the wall.{BTN}{PAGE}It looks like they could come<br>to life at any moment. | Retratos e fotografias<br>decoram a parede.{BTN}{PAGE}São tão realistas que parecem<br>ganhar vida a qualquer momento.                                     | Retratos e fotografias<br>decoram a parede.{BTN}{PAGE}Parece que podem ganhar vida<br>a qualquer momento. |
@@ -778,14 +778,14 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st1/r109.dat:s11[3]` | A picture of the mansion<br>against the setting sun. | Uma imagem da mansão<br>ao pôr do sol. | Um quadro da mansão contra<br>o pôr do sol. |
 | `st1/r109.dat:s11[4]` | A picture of a knight mounted<br>on a horse. | Um cavaleiro em seu cavalo. | Um quadro de um cavaleiro<br>montado em um cavalo. |
 | `st1/r109.dat:s11[5]` | You can't go back. | Você não pode voltar<br>por aqui. | Não é possível voltar. |
-| `st1/r109.dat:s12[0]` | `(vazio)` | Barry! {W:30} | Barry!{W:30} |
-| `st1/r109.dat:s12[1]` | `(vazio)` | Essa foi por pouco.{W:60}{PAGE}Você quase virou recheio<br>de sanduíche. {W:80}           | Essa foi por pouco.{W:60}{PAGE}Mais um segundo e você teria<br>virado recheio de sanduíche!{W:80} |
-| `st1/r109.dat:s12[2]` | `(vazio)` | Sério,{W:40}{PAGE}valeu.{W:50} | Pois é...{W:40}{PAGE}Obrigada.{W:50} |
-| `st1/r109.dat:s12[3]` | `(vazio)` | Mas Barry, você disse que<br>voltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas,<br>não foi?{W:60}{PAGE}Que bom ver você, mas<br>o que faz aqui?{W:75} | Mas Barry, você não disse que<br>voltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas?{W:60}{PAGE}Ainda bem que veio, mas<br>o que faz por aqui?{W:75} |
-| `st1/r109.dat:s12[4]` | `(vazio)` | Eu só queria verificar<br>uma coisa. {W:98}        | Ah, eu só queria verificar<br>uma coisa.{W:98} |
-| `st1/r109.dat:s12[5]` | `(vazio)` | Certo, vamos continuar<br>procurando Wesker e Chris.{W:80} | Enfim, vamos voltar a procurar<br>por Wesker e Chris.{W:80} |
-| `st1/r109.dat:s12[6]` | `(vazio)` | Valeu Barry. {W:28} | Obrigada, Barry.{W:28} |
-| `st1/r109.dat:s12[8]` | `(vazio)` | Eu te devo uma. {W:35}                 | Eu te devo uma.{W:35} |
+| `st1/r109.dat:s12[0]` | Barry!{W:30} | Barry! {W:30} | Barry!{W:30} |
+| `st1/r109.dat:s12[1]` | That was a close one.{W:60}{PAGE}A second late, you<br>would have fit nicely into a sandwich.{W:80} | Essa foi por pouco.{W:60}{PAGE}Você quase virou recheio<br>de sanduíche. {W:80}           | Essa foi por pouco.{W:60}{PAGE}Mais um segundo e você teria<br>virado recheio de sanduíche!{W:80} |
+| `st1/r109.dat:s12[2]` | Really.{W:40}{PAGE}Thanks.{W:50} | Sério,{W:40}{PAGE}valeu.{W:50} | Pois é...{W:40}{PAGE}Obrigada.{W:50} |
+| `st1/r109.dat:s12[3]` | But Barry, didn't you say you were going{W:60}{PAGE}back to the dining room to find other clues?{W:75}{PAGE}I'm glad and all, but why are you here?{W:75} | Mas Barry, você disse que<br>voltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas,<br>não foi?{W:60}{PAGE}Que bom ver você, mas<br>o que faz aqui?{W:75} | Mas Barry, você não disse que<br>voltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas?{W:60}{PAGE}Ainda bem que veio, mas<br>o que faz por aqui?{W:75} |
+| `st1/r109.dat:s12[4]` | I just had something I wanted to check.{W:98} | Eu só queria verificar<br>uma coisa. {W:98}        | Ah, eu só queria verificar<br>uma coisa.{W:98} |
+| `st1/r109.dat:s12[5]` | Anyway, we should get back to searching<br>for Wesker and Chris.{W:80} | Certo, vamos continuar<br>procurando Wesker e Chris.{W:80} | Enfim, vamos voltar a procurar<br>por Wesker e Chris.{W:80} |
+| `st1/r109.dat:s12[6]` | Thanks Barry.{W:28} | Valeu Barry. {W:28} | Obrigada, Barry.{W:28} |
+| `st1/r109.dat:s12[8]` | I owe you one.{W:35} | Eu te devo uma. {W:35}                 | Eu te devo uma.{W:35} |
 | `st1/r10a.dat:s11[1]` | This picture has been burnt<br>in several places.{BTN}{PAGE}You can't make out what it<br>used to be. | O quadro foi queimado em<br>vários pontos.{BTN}{PAGE}Não dá para saber o que<br>ele mostrava. | Este quadro foi queimado em<br>vários pontos.{BTN}{PAGE}Não dá para distinguir o que<br>ele retratava. |
 | `st1/r10a.dat:s11[2]` | The doorknob looks like it's<br>ready to fall apart.{BTN}{PAGE}Go through anyway?<br>{YESNO} | A maçaneta deve quebrar.{BTN}{PAGE}Passar mesmo assim?<br>{YESNO} | A maçaneta parece prestes<br>a se quebrar.{BTN}{PAGE}Passar mesmo assim?<br>{YESNO} |
 | `st1/r10a.dat:s11[3]` | The doorknob is broken.<br>You can't pass through.  | A maçaneta quebrou.<br>Você não pode passar. | A maçaneta está quebrada.<br>Não é possível passar. |
@@ -830,30 +830,30 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st1/r10f.dat:s11[4]` | Have her practice the piano?<br>{YESNO} | Pedir para tocar piano   ?<br>{YESNO} | Pedir que ela pratique piano?<br>{YESNO} |
 | `st1/r10f.dat:s11[5]` | Rebecca has a look of concern<br>in her eyes.  | Rebecca parece um pouco   <br>tensa.    | Rebecca tem um olhar de<br>preocupação. |
 | `st1/r10f.dat:s11[6]` | Rebecca is practicing the<br>piano.  | Rebecca toca piano.     | Rebecca está praticando<br>no piano. |
-| `st1/r10f.dat:s12[0]` | {W:30} | Sou eu, Chris. {W:30}    | Sou eu, Chris.{W:30} |
-| `st1/r10f.dat:s12[1]` | {W:25} | Rebecca! {W:25} | Rebecca!{W:25} |
-| `st1/r10f.dat:s12[2]` | {W:70} | Parecia a Sonata ao       <br>Luar.          {W:70} | Isso parecia a<br>“Sonata ao Luar”.{W:70} |
-| `st1/r10f.dat:s12[3]` | {W:70} | Ah, é a “Sonata ao Luar“. {W:70}               | Ah, é a “Sonata ao Luar”.{W:70} |
-| `st1/r10f.dat:s12[4]` | {W:30} | Sou eu, Chris. {W:30}    | Sou eu, Chris.{W:30} |
-| `st1/r10f.dat:s12[5]` | {W:25} | Bem? {W:25}    | Você está bem?{W:25} |
-| `st1/r10f.dat:s12[6]` | {W:90} | Sim. Preciso superar<br>minha tristeza. {W:90}       | Sim. Preciso superar<br>a minha tristeza.{W:90} |
-| `st1/r10f.dat:s12[7]` | {W:50} | E a Sonata ao Luar.{W:70} | É a “Sonata ao Luar”.{W:70} |
-| `st1/r10f.dat:s12[8]` | {W:30} | Você sabe tocar?   {W:30} | Você sabe tocar?{W:30} |
-| `st1/r10f.dat:s12[9]` | {W:40} | O que foi isso? {W:40}                | O que foi isso?{W:40} |
-| `st1/r10f.dat:s12[10]` | {W:70} | Minha interpretação não é<br>perfeita. {W:70}    | Minha interpretação está um<br>pouco enferrujada.{W:70} |
+| `st1/r10f.dat:s12[0]` | It's me, Chris.{W:30} | Sou eu, Chris. {W:30}    | Sou eu, Chris.{W:30} |
+| `st1/r10f.dat:s12[1]` | Rebecca!{W:25} | Rebecca! {W:25} | Rebecca!{W:25} |
+| `st1/r10f.dat:s12[2]` | That sounded like Moonlight Sonata.{W:70} | Parecia a Sonata ao       <br>Luar.          {W:70} | Isso parecia a<br>“Sonata ao Luar”.{W:70} |
+| `st1/r10f.dat:s12[3]` | That sounded like Moonlight Sonata.{W:70} | Ah, é a “Sonata ao Luar“. {W:70}               | Ah, é a “Sonata ao Luar”.{W:70} |
+| `st1/r10f.dat:s12[4]` | It's me, Chris.{W:30} | Sou eu, Chris. {W:30}    | Sou eu, Chris.{W:30} |
+| `st1/r10f.dat:s12[5]` | You OK?{W:25} | Bem? {W:25}    | Você está bem?{W:25} |
+| `st1/r10f.dat:s12[6]` | Yes, I'm OK. Can't grieve forever.{W:90} | Sim. Preciso superar<br>minha tristeza. {W:90}       | Sim. Preciso superar<br>a minha tristeza.{W:90} |
+| `st1/r10f.dat:s12[7]` | This is the Moonlight Sonata.{W:50} | E a Sonata ao Luar.{W:70} | É a “Sonata ao Luar”.{W:70} |
+| `st1/r10f.dat:s12[8]` | Can you play?{W:30} | Você sabe tocar?   {W:30} | Você sabe tocar?{W:30} |
+| `st1/r10f.dat:s12[9]` | What was that?{W:40} | O que foi isso? {W:40}                | O que foi isso?{W:40} |
+| `st1/r10f.dat:s12[10]` | My interpretation is off a little.{W:70} | Minha interpretação não é<br>perfeita. {W:70}    | Minha interpretação está um<br>pouco enferrujada.{W:70} |
 | `st1/r10f.dat:s12[11]` | Let Rebecca practice?<br>{W:45}{YESNO} | Preciso praticar um pouco.<br>{W:45}{YESNO} | Deixar Rebecca praticar?<br>{W:45}{YESNO} |
-| `st1/r10f.dat:s12[12]` | {W:70} | Ok... mas não se esqueça do<br>resto. {W:70}   | Certo... mas não se distraia<br>demais.{W:70} |
-| `st1/r10f.dat:s12[13]` | {W:45} | Não, não se preocupe. {W:45}  | Não, não se preocupe.{W:45} |
-| `st1/r10f.dat:s12[14]` | {W:80} | Melhor nos                <br>concentrarmos na busca.       {W:80} | É melhor nos concentrarmos<br>na busca.{W:80} |
-| `st1/r10f.dat:s12[15]` | {W:30} | Tem razão. {W:30}    | Tem razão.{W:30} |
-| `st1/r10f.dat:s12[16]` | {W:30} | Rebecca...? {W:30} | Rebecca...?{W:30} |
-| `st1/r10f.dat:s12[17]` | {W:60} | Eu sei, eu sei. Só mais<br>um pouco... {W:60}         | Eu sei, eu sei. Só mais<br>um pouco...{W:60} |
-| `st1/r10f.dat:s12[18]` | {W:40} | Chris! Chris! {W:40} | Chris! Chris!{W:40} |
-| `st1/r10f.dat:s12[19]` | {W:30} | Acho que está bom. {W:30}      | Acho que peguei o jeito.{W:30} |
-| `st1/r10f.dat:s12[20]` | {W:40} | Nada melhor que praticar.{W:40} | A prática leva à perfeição.{W:40} |
-| `st1/r10f.dat:s12[21]` | {W:30} | O que é isso…? {W:30}         | O que é isso…?{W:30} |
-| `st1/r10f.dat:s12[22]` | {W:30} | Foi para lá? {W:30}{PAGE}Sim. {W:20}      | Vai entrar aí?{W:30}{PAGE}Vou.{W:20} |
-| `st1/r10f.dat:s12[23]` | {W:45} | Tome cuidado, Chris. {W:45} | Tome cuidado, Chris.{W:45} |
+| `st1/r10f.dat:s12[12]` | Sure, but don't get too carried away.{W:70} | Ok... mas não se esqueça do<br>resto. {W:70}   | Certo... mas não se distraia<br>demais.{W:70} |
+| `st1/r10f.dat:s12[13]` | Oh I won't.{W:45} | Não, não se preocupe. {W:45}  | Não, não se preocupe.{W:45} |
+| `st1/r10f.dat:s12[14]` | We'd better get our priorities straight<br>and get back to our investigation.{W:80} | Melhor nos                <br>concentrarmos na busca.       {W:80} | É melhor nos concentrarmos<br>na busca.{W:80} |
+| `st1/r10f.dat:s12[15]` | You're right.{W:30} | Tem razão. {W:30}    | Tem razão.{W:30} |
+| `st1/r10f.dat:s12[16]` | Rebecca?{W:30} | Rebecca...? {W:30} | Rebecca...?{W:30} |
+| `st1/r10f.dat:s12[17]` | I know, I know, but just a little bit<br>longer.{W:60} | Eu sei, eu sei. Só mais<br>um pouco... {W:60}         | Eu sei, eu sei. Só mais<br>um pouco...{W:60} |
+| `st1/r10f.dat:s12[18]` | Chris! Chris!{W:40} | Chris! Chris! {W:40} | Chris! Chris!{W:40} |
+| `st1/r10f.dat:s12[19]` | I think I got it.{W:30} | Acho que está bom. {W:30}      | Acho que peguei o jeito.{W:30} |
+| `st1/r10f.dat:s12[20]` | Practice makes perfect.{W:40} | Nada melhor que praticar.{W:40} | A prática leva à perfeição.{W:40} |
+| `st1/r10f.dat:s12[21]` | Huh? What's this!?{W:30} | O que é isso…? {W:30}         | O que é isso…?{W:30} |
+| `st1/r10f.dat:s12[22]` | Were you alright in there?{W:30} | Foi para lá? {W:30}{PAGE}Sim. {W:20}      | Vai entrar aí?{W:30}{PAGE}Vou.{W:20} |
+| `st1/r10f.dat:s12[23]` | Be careful, Chris.{W:45} | Tome cuidado, Chris. {W:45} | Tome cuidado, Chris.{W:45} |
 | `st1/r10f.dat:s12[24]` | {OP2:0}Let Rebecca practice?<br>{YESNO} | {OP2:0}Deixar Rebecca praticar?<br>{YESNO}  | {OP2:0}Deixar Rebecca praticar?<br>{YESNO} |
 | `st1/r111.dat:s11[1]` | There's some kind of internal<br>organ inside.{BTN}{PAGE}You can't tell whether it came<br>from a human or an animal. | Há uma espécie de órgão<br>aqui dentro.{BTN}{PAGE}Não dá para saber se veio<br>de um humano ou animal. | Há algum tipo de órgão<br>interno aqui dentro.{BTN}{PAGE}Não dá para saber se veio<br>de um humano ou de um animal. |
 | `st1/r111.dat:s11[2]` | Delete Message | Apagar mensagem       | Apagar mensagem |
@@ -871,12 +871,12 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st1/r114.dat:s11[6]` | Not a single drop of kerosene<br>remains.  | Não resta uma gota de<br>querosene. | Não resta uma única gota<br>de querosene. |
 | `st1/r115.dat:s11[0]` | {SE:1,25}The door won't open! | {SE:1,25}A porta não abre!  | {SE:1,25}A porta não abre! |
 | `st1/r115.dat:s11[1]` | {SE:1,25}The door won't open! | {SE:1,25}A porta não abre!  | {SE:1,25}A porta não abre! |
-| `st1/r115.dat:s12[0]` | `(vazio)` | Meu Deus... o que foi que<br>eu fiz? {W:60}  | Meu Deus... O que foi que<br>eu fiz agora?{W:60} |
-| `st1/r115.dat:s12[1]` | `(vazio)` | Wesker… Barry… Socorro… {W:60}     | Wesker! Barry! Socorro!{W:60} |
-| `st1/r115.dat:s12[2]` | `(vazio)` | Jill… Está aí…? {W:60}   | Jill! Você está aí!?{W:60} |
-| `st1/r115.dat:s12[3]` | `(vazio)` | Barry!? Tire-me daqui!<br>A porta está presa.{W:100} | Barry!? Me tire daqui!<br>A porta está emperrada!{W:100} |
-| `st1/r115.dat:s12[4]` | `(vazio)` | Afaste-se…… {W:60}   | Afaste-se!{W:60} |
-| `st1/r115.dat:s12[5]` | `(vazio)` | Segure minha mão… {W:50} | Segure a minha mão!{W:50} |
+| `st1/r115.dat:s12[0]` | Oh god. What did I do now?{W:60} | Meu Deus... o que foi que<br>eu fiz? {W:60}  | Meu Deus... O que foi que<br>eu fiz agora?{W:60} |
+| `st1/r115.dat:s12[1]` | Wesker! Barry! Help!{W:60} | Wesker… Barry… Socorro… {W:60}     | Wesker! Barry! Socorro!{W:60} |
+| `st1/r115.dat:s12[2]` | Jill! You in there!?{W:60} | Jill… Está aí…? {W:60}   | Jill! Você está aí!?{W:60} |
+| `st1/r115.dat:s12[3]` | Barry!? Get me out of here!<br>The door's jammed.{W:100} | Barry!? Tire-me daqui!<br>A porta está presa.{W:100} | Barry!? Me tire daqui!<br>A porta está emperrada!{W:100} |
+| `st1/r115.dat:s12[4]` | Stand back!{W:60} | Afaste-se…… {W:60}   | Afaste-se!{W:60} |
+| `st1/r115.dat:s12[5]` | Grab my hand!{W:50} | Segure minha mão… {W:50} | Segure a minha mão!{W:50} |
 | `st1/r116.dat:s11[0]` | {SE:1,25}The door won't budge. | {SE:1,25}Porta emperrada!  | {SE:1,25}A porta não se move. |
 | `st1/r116.dat:s11[1]` | Picture stands and bronze<br>statues.{BTN}{PAGE}There's nothing of interest<br>here. | Cavaletes e estátuas de<br>bronze.{BTN}{PAGE}Não há nada interessante aqui.  | Cavaletes e estátuas de<br>bronze.{BTN}{PAGE}Não há nada de interessante<br>aqui. |
 | `st1/r116.dat:s11[2]` | There are traces of something<br>burnt here.{BTN}{PAGE}An acrid smell permeates the<br>air. | Algo queimou aqui.{BTN}{PAGE}Um cheiro acre enche o ar.  | Há vestígios de algo queimado<br>aqui.{BTN}{PAGE}Um cheiro acre impregna o ar. |
@@ -911,12 +911,12 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st1/r119.dat:s11[3]` | {IF:4,47}{BR2:5,ffff}An old-fashioned telephone.<br>The cord has been cut.  | {IF:4,47}{BR2:5,ffff}Um telefone antigo.<br>O fio foi cortado.    | {IF:4,47}{BR2:5,ffff}Um telefone antigo.<br>O fio foi cortado. |
 | `st1/r119.dat:s11[4]` | There's a switch here.<br>Press it?{OP15}{YESNO}  | Há um interruptor.<br>Apertar? {OP15}{YESNO}              | Há um interruptor aqui.<br>Apertar? {OP15}{YESNO} |
 | `st1/r119.dat:s11[5]` | It's too dark to see anything.  | Está escuro demais para<br>ver alguma coisa. | Está escuro demais para<br>ver qualquer coisa. |
-| `st1/r119.dat:s12[0]` | {W:20}{PAGE}{W:10}{W:30} | Rebecca?!{W:30}{PAGE}Ela está lá em cima?{W:40} | Rebecca!?{W:30}{PAGE}Ela está lá em cima!?{W:40} |
+| `st1/r119.dat:s12[0]` | Rebecca!{W:20}{PAGE}{W:10}Is she upstairs?{W:30} | Rebecca?!{W:30}{PAGE}Ela está lá em cima?{W:40} | Rebecca!?{W:30}{PAGE}Ela está lá em cima!?{W:40} |
 | `st1/r11a.dat:s11[0]` | There's something written<br>in the indentation:{BTN}{PAGE}“The defiler of the accursed<br>{X:70}coffin” | Há algo escrito<br>na cavidade.{BTN}{PAGE}“O profanador do caixão<br>{X:70}danado”      | Há algo escrito no encaixe:{BTN}{PAGE}“O profanador do caixão<br>{X:70}amaldiçoado” |
 | `st1/r11a.dat:s11[1]` | The crest fits perfectly in<br>the indentation.  | O símbolo se encaixa<br>perfeitamente na{BTN}{PAGE}cavidade.  | O brasão se encaixa<br>perfeitamente na cavidade. |
 | `st1/r11a.dat:s11[2]` | {SE:1,25}It's locked. | {SE:1,25}Está trancada.  | {SE:1,25}Está trancada. |
-| `st1/r11a.dat:s12[0]` |   | O que um rádio dos S.T.A.R.S.<br>faz aqui? {W:60}          | O que um rádio dos S.T.A.R.S.<br>está fazendo aqui?{W:60} |
-| `st1/r11a.dat:s12[1]` | `(vazio)` | Espero que ainda<br>funcione. {W:50}          | Espero que ainda funcione.{W:50} |
+| `st1/r11a.dat:s12[0]` | Huh? What's a S.T.A.R.S. radio<br>doing here?{W:60} | O que um rádio dos S.T.A.R.S.<br>faz aqui? {W:60}          | O que um rádio dos S.T.A.R.S.<br>está fazendo aqui?{W:60} |
+| `st1/r11a.dat:s12[1]` | Let's hope the thing still works.{W:50} | Espero que ainda<br>funcione. {W:50}          | Espero que ainda funcione.{W:50} |
 | `st1/r11b.dat:s11[0]` | Delete | Apagar     | Apagar |
 | `st1/r11b.dat:s11[1]` | A selection of gardening<br>supplies.{BTN}{PAGE}There doesn't seem to be<br>anything of use. | Ferramentas de jardim.{BTN}{PAGE}Parece que não há nada<br>interessante aqui.  | Vários materiais de<br>jardinagem.{BTN}{PAGE}Não parece haver nada útil. |
 | `st1/r11b.dat:s11[2]` | Assorted pots and a toolbox. | Potes e caixas de ferramentas.  | Vasos variados e uma caixa<br>de ferramentas. |
@@ -971,22 +971,22 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st2/r206.dat:s11[4]` | Got to protect Rebecca... | Preciso proteger Rebecca...  | Preciso proteger Rebecca... |
 | `st2/r206.dat:s11[5]` | Rebecca has a relieved look on<br>her face.  | Rebecca parece aliviada.  | Rebecca tem uma expressão<br>de alívio no rosto. |
 | `st2/r206.dat:s11[6]` | You're at a loss for words... | Sem palavras...            | Você está sem palavras... |
-| `st2/r206.dat:s12[0]` | `(vazio)` | Eu não queria te preocupar. {W:48}    | Eu não queria te preocupar.{W:48} |
-| `st2/r206.dat:s12[1]` | `(vazio)` | Rebecca! {W:20} | Rebecca!{W:20} |
-| `st2/r206.dat:s12[2]` | `(vazio)` | Chris! {W:25} | Chris!{W:25} |
-| `st2/r206.dat:s12[3]` | `(vazio)` | Tá bem? {W:35} | Você está bem?{W:35} |
-| `st2/r206.dat:s12[4]` | `(vazio)` | Eu não queria te preocupar. {W:55}    | Eu não queria te preocupar.{W:55} |
-| `st2/r206.dat:s12[5]` | `(vazio)` | Não podemos ficar aqui nem<br>mais um minuto. {W:60}    | Não podemos ficar aqui nem<br>mais um minuto.{W:60} |
-| `st2/r206.dat:s12[6]` | `(vazio)` | Temos que achar os outros e<br>sair daqui. {W:60}       | Temos que achar os outros e<br>sair daqui.{W:60} |
-| `st2/r206.dat:s12[7]` | `(vazio)` | De acordo? {W:60} | De acordo?{W:60} |
-| `st2/r206.dat:s12[8]` | `(vazio)` | Sim! {W:20} | Sim!{W:20} |
-| `st2/r206.dat:s12[9]` | `(vazio)` | Vou na frente. {W:30}   | Vou na frente.{W:30} |
-| `st2/r206.dat:s12[10]` | `(vazio)` | Até lá, Rebecca, você<br>está por sua conta. {W:70} | Até lá, Rebecca, você<br>está por sua conta.{W:70} |
-| `st2/r206.dat:s12[11]` | `(vazio)` | Entendeu? {W:60} | Entendeu?{W:60} |
-| `st2/r206.dat:s12[12]` | `(vazio)` | Eu consigo me virar. {W:40}    | Eu consigo me virar.{W:40} |
-| `st2/r206.dat:s12[13]` | `(vazio)` | Boa sorte. {W:30} | Boa sorte.{W:30} |
-| `st2/r206.dat:s12[14]` | `(vazio)` | Mantenha a calma e aja<br>com bom senso. {W:60} | Mantenha a calma e use<br>a cabeça.{W:60} |
-| `st2/r206.dat:s12[15]` | `(vazio)` | Rebecca! {W:25} | Rebecca!{W:25} |
+| `st2/r206.dat:s12[0]` | I didn't mean to get you worried.{W:48} | Eu não queria te preocupar. {W:48}    | Eu não queria te preocupar.{W:48} |
+| `st2/r206.dat:s12[1]` | Rebecca!{W:20} | Rebecca! {W:20} | Rebecca!{W:20} |
+| `st2/r206.dat:s12[2]` | Chris!{W:25} | Chris! {W:25} | Chris!{W:25} |
+| `st2/r206.dat:s12[3]` | You OK?{W:35} | Tá bem? {W:35} | Você está bem?{W:35} |
+| `st2/r206.dat:s12[4]` | I didn't mean to get you worried.{W:55} | Eu não queria te preocupar. {W:55}    | Eu não queria te preocupar.{W:55} |
+| `st2/r206.dat:s12[5]` | We can't stay here any longer.{W:60} | Não podemos ficar aqui nem<br>mais um minuto. {W:60}    | Não podemos ficar aqui nem<br>mais um minuto.{W:60} |
+| `st2/r206.dat:s12[6]` | We have to get to the others and find<br>a way out of here.{W:60} | Temos que achar os outros e<br>sair daqui. {W:60}       | Temos que achar os outros e<br>sair daqui.{W:60} |
+| `st2/r206.dat:s12[7]` | You with me?{W:60} | De acordo? {W:60} | De acordo?{W:60} |
+| `st2/r206.dat:s12[8]` | Yes!{W:20} | Sim! {W:20} | Sim!{W:20} |
+| `st2/r206.dat:s12[9]` | Then I'll go ahead.{W:30} | Vou na frente. {W:30}   | Vou na frente.{W:30} |
+| `st2/r206.dat:s12[10]` | Until then Rebecca, you're on your own.{W:70} | Até lá, Rebecca, você<br>está por sua conta. {W:70} | Até lá, Rebecca, você<br>está por sua conta.{W:70} |
+| `st2/r206.dat:s12[11]` | Got it?{W:60} | Entendeu? {W:60} | Entendeu?{W:60} |
+| `st2/r206.dat:s12[12]` | I can handle myself.{W:40} | Eu consigo me virar. {W:40}    | Eu consigo me virar.{W:40} |
+| `st2/r206.dat:s12[13]` | Good luck.{W:30} | Boa sorte. {W:30} | Boa sorte.{W:30} |
+| `st2/r206.dat:s12[14]` | Stay cool and use your better judgment.{W:60} | Mantenha a calma e aja<br>com bom senso. {W:60} | Mantenha a calma e use<br>a cabeça.{W:60} |
+| `st2/r206.dat:s12[15]` | Rebecca!{W:25} | Rebecca! {W:25} | Rebecca!{W:25} |
 | `st2/r206.dat:s12[16]` | `(vazio)` | ... {W:35} | ...{W:35} |
 | `st2/r206.dat:s12[17]` | `(vazio)` | ... {W:50} | ...{W:50} |
 | `st2/r207.dat:s11[0]` | “I left some bullets in the<br>{X:70}room on the right.{BTN}{PAGE}{X:70}I'll go ahead and look for<br>{X:70}a way out.”       -Wesker- | “Deixei algumas balas na<br>{X:70}sala à direita.{BTN}{PAGE}Vou procurar uma<br>saída.“ {X:350}-Wesker-                        | “Deixei algumas balas na<br>{X:70}sala à direita.{BTN}{PAGE}{X:70}Vou na frente procurar<br>{X:70}uma saída.”       -Wesker- |
@@ -1013,15 +1013,15 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st2/r20a.dat:s11[5]` | Various types of fishhooks.  | Vários tipos de anzóis.  | Vários tipos de anzóis. |
 | `st2/r20a.dat:s11[6]` | Assorted fishing lures.  | Iscas de pesca variadas.  | Iscas de pesca variadas. |
 | `st2/r20a.dat:s11[7]` | Nothing happens.{BTN}{PAGE}Maybe it has something to do<br>with the insect specimens...  | Nada acontece.{BTN}{PAGE}Talvez tenha relação com<br>os espécimes de insetos...                      | Nada acontece.{BTN}{PAGE}Talvez tenha algo a ver com<br>os espécimes de insetos... |
-| `st2/r20a.dat:s12[0]` | {W:20} | Jill! {W:20} | Jill!{W:20} |
-| `st2/r20a.dat:s12[1]` | {W:70} | Barry... Eu não queria te<br>assustar. {W:70}       | Barry... Eu não queria<br>te assustar.{W:70} |
-| `st2/r20a.dat:s12[2]` | {W:60} | Bem... de qualquer forma,<br>sugiro que leia isto. {W:60} | Bem... de qualquer forma,<br>sugiro que você leia isto.{W:60} |
-| `st2/r20a.dat:s12[4]` | {W:30} | Então? {W:30}  | E então?{W:30} |
-| `st2/r20a.dat:s12[5]` | {W:105} | Bem, isso confirma que esta<br>mansão não é normal. {W:105}          | Bem, isso confirma que esta<br>casa não tem nada de comum.{W:105} |
-| `st2/r20a.dat:s12[6]` | {W:50} | Isso é dizer pouco. {W:50} | Isso para dizer o mínimo.{W:50} |
-| `st2/r20a.dat:s12[7]` | {W:45} | Onde está a parte que foi<br>rasgada? {W:45}    | Onde está a parte que foi<br>rasgada?{W:45} |
-| `st2/r20a.dat:s12[8]` | {W:20}{PAGE}{W:115} | Na minha opinião,{W:20}{PAGE}era a parte mais importante e<br>alguém não queria que{W:65}{PAGE}nos a encontrasse. {W:50}                    | Na minha opinião,{W:20}{PAGE}era a parte mais importante,<br>e alguém não queria que{W:65}{PAGE}ninguém a visse.{W:50} |
-| `st2/r20a.dat:s12[9]` | {W:40} | Vamos seguir investigando. {W:40} | Vamos continuar investigando.{W:40} |
+| `st2/r20a.dat:s12[0]` | Jill!{W:20} | Jill! {W:20} | Jill!{W:20} |
+| `st2/r20a.dat:s12[1]` | Barry... I didn't mean to get you<br>that excited.{W:70} | Barry... Eu não queria te<br>assustar. {W:70}       | Barry... Eu não queria<br>te assustar.{W:70} |
+| `st2/r20a.dat:s12[2]` | Right. Anyway, you should read this.{W:60} | Bem... de qualquer forma,<br>sugiro que leia isto. {W:60} | Bem... de qualquer forma,<br>sugiro que você leia isto.{W:60} |
+| `st2/r20a.dat:s12[4]` | What do you make of it?{W:30} | Então? {W:30}  | E então?{W:30} |
+| `st2/r20a.dat:s12[5]` | Well, I guess we were right about this<br>mansion being quite unnatural.{W:105} | Bem, isso confirma que esta<br>mansão não é normal. {W:105}          | Bem, isso confirma que esta<br>casa não tem nada de comum.{W:105} |
+| `st2/r20a.dat:s12[6]` | You have a way with understatements.{W:50} | Isso é dizer pouco. {W:50} | Isso para dizer o mínimo.{W:50} |
+| `st2/r20a.dat:s12[7]` | Where's the part that's torn off?{W:45} | Onde está a parte que foi<br>rasgada? {W:45}    | Onde está a parte que foi<br>rasgada?{W:45} |
+| `st2/r20a.dat:s12[8]` | Well,{W:20}{PAGE}my only guess is that it was the<br>most important part and somebody didn't<br>want anyone to see it.{W:115} | Na minha opinião,{W:20}{PAGE}era a parte mais importante e<br>alguém não queria que{W:65}{PAGE}nos a encontrasse. {W:50}                    | Na minha opinião,{W:20}{PAGE}era a parte mais importante,<br>e alguém não queria que{W:65}{PAGE}ninguém a visse.{W:50} |
+| `st2/r20a.dat:s12[9]` | Let's continue our investigation.{W:40} | Vamos seguir investigando. {W:40} | Vamos continuar investigando.{W:40} |
 | `st2/r20b.dat:s11[0]` | An unlit fireplace. | Uma lareira apagada.    | Uma lareira apagada. |
 | `st2/r20b.dat:s11[1]` | Lines carved into the relief <br>glow red in the intense heat.  | As linhas do relevo ruborizam<br>sob o calor intenso.  | Linhas entalhadas no relevo<br>brilham vermelhas sob o calor. |
 | `st2/r20b.dat:s11[2]` | The dark forest stretches<br>as far as your eye can see.{BTN}{PAGE}There don't seem to be any<br>houses in the area. | A floresta escura se estende<br>até onde a vista alcança.{BTN}{PAGE}Não há casas por perto.                         | A floresta escura se estende<br>até onde a vista alcança.{BTN}{PAGE}Não parece haver nenhuma<br>casa na região. |
@@ -1038,97 +1038,97 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st2/r20d.dat:s11[3]` | Richard is already dead.{BTN}{PAGE}If only you'd gotten that<br>serum in time! | Richard já morreu.{BTN}{PAGE}Se ao menos tivesse achado<br>o soro a tempo!             | Richard já está morto.{BTN}{PAGE}Se ao menos você tivesse<br>trazido o soro a tempo! |
 | `st2/r20d.dat:s11[4]` | Richard is already dead.{BTN}{PAGE}What a tragic fate for such a<br>close friend! | Richard já está morto.{BTN}{PAGE}Que fim trágico para um<br>amigo tão próximo…             | Richard já está morto.{BTN}{PAGE}Que destino trágico para<br>um amigo tão próximo! |
 | `st2/r20d.dat:s11[5]` | Richard is resting peacefully.{BTN}{PAGE}You should probably just<br>leave him alone for now, | Richard descansa.{BTN}{PAGE}Talvez seja melhor<br>deixá-lo em paz por{BTN}{PAGE}agora.  | Richard descansa tranquilo.{BTN}{PAGE}É melhor deixá-lo em paz<br>por enquanto. |
-| `st2/r20d.dat:s12[0]` | `(vazio)` | Quem...? {W:30} | Você...?{W:30} |
-| `st2/r20d.dat:s12[1]` | `(vazio)` | Chris Redfield. Equipe Alpha.{W:40}{PAGE}Viemos aqui para<br>resgatá-lo. {W:50}     | Chris Redfield, Equipe Alpha.{W:40}{PAGE}Viemos aqui para<br>resgatar vocês.{W:50} |
-| `st2/r20d.dat:s12[2]` | `(vazio)` | Richard… O que<br>aconteceu? {W:70}                 | Richard... O que<br>aconteceu?{W:70} |
-| `st2/r20d.dat:s12[3]` | `(vazio)` | Chris... este lugar...{W:100}{PAGE}tire sua equipe daqui... {W:120}  | Chris... este lugar...{W:100}{PAGE}tire sua equipe daqui...{W:120} |
-| `st2/r20d.dat:s12[4]` | `(vazio)` | Demônios... aqui... {W:85}      | Demônios... por toda parte...{W:85} |
-| `st2/r20d.dat:s12[5]` | `(vazio)` | Não fale. {W:60}     | Não fale.{W:60} |
-| `st2/r20d.dat:s12[6]` | `(vazio)` | Parece que ele foi mordido<br>por uma cobra venenosa. {W:80}   | Parece que ele foi mordido<br>por uma cobra venenosa.{W:80} |
-| `st2/r20d.dat:s12[7]` | `(vazio)` | A mordida é enorme. {W:100} | A mordida é enorme.{W:100} |
-| `st2/r20d.dat:s12[8]` | `(vazio)` | Isso não pode ser uma cobra<br>comum.{W:125}{PAGE}Acredite em mim. {W:110}  | Não era uma cobra comum...{W:125}{PAGE}Acredite em mim.{W:110} |
-| `st2/r20d.dat:s12[9]` | `(vazio)` | Ele precisa de SORO. Eu deixei<br>um em outra sala. {W:100}           | Ele precisa de soro. Eu o deixei<br>em outra sala.{W:100} |
-| `st2/r20d.dat:s12[10]` | `(vazio)` | Vou buscar… ! {W:60}         | Eu vou buscar!{W:60} |
-| `st2/r20d.dat:s12[11]` | `(vazio)` | Depressa. {W:60} | Depressa.{W:60} |
-| `st2/r20d.dat:s12[12]` | `(vazio)` | Aguente. Eu volto. {W:60}     | Aguente firme. Já volto.{W:60} |
-| `st2/r20d.dat:s12[13]` | `(vazio)` | Chris, cuidado... {W:80} | Chris, cuidado...{W:80} |
-| `st2/r20d.dat:s12[14]` | `(vazio)` | Por favor, depressa,<br>Chris… {W:60}        | Por favor, depressa,<br>Chris...{W:60} |
-| `st2/r20d.dat:s12[15]` | `(vazio)` | Espero que seja o que você<br>queria. {W:60} | Espero que seja o que você<br>precisava.{W:60} |
-| `st2/r20d.dat:s12[16]` | `(vazio)` | Valeu. {W:60} | Obrigada.{W:60} |
-| `st2/r20d.dat:s12[17]` | `(vazio)` | Vou aplicar uma injeção,<br>Richard. Aguente firme. {W:100}    | Vou aplicar uma injeção,<br>Richard. Aguente firme.{W:100} |
-| `st2/r20d.dat:s12[18]` | `(vazio)` | Tome isto.{W:95}{PAGE}é um rádio.{W:95}{PAGE}Tenha cuidado, Rebecca. {W:100}               | Pegue isto.{W:95}{PAGE}É um rádio.{W:95}{PAGE}Tenha cuidado, Rebecca.{W:100} |
-| `st2/r20d.dat:s12[19]` | `(vazio)` | Richard! {W:24} | Richard!{W:24} |
-| `st2/r20d.dat:s12[20]` | `(vazio)` | Tudo bem... Ele só está<br>desmaiado. {W:80} | Tudo bem... Ele só<br>desmaiou.{W:80} |
-| `st2/r20d.dat:s12[21]` | `(vazio)` | Rebecca, não é seguro aqui.{W:75}{PAGE}Leve Richard<br>para um lugar seguro. {W:70}  | Rebecca, aqui é perigoso.{W:75}{PAGE}Leve o Richard para um<br>lugar seguro.{W:70} |
-| `st2/r20d.dat:s12[22]` | `(vazio)` | Certo. {W:60}    | Certo.{W:60} |
-| `st2/r20d.dat:s12[24]` | `(vazio)` | Richard…{W:60}{PAGE}O que aconteceu?{W:70}{PAGE}Você está ferido… {W:60}   | Richard...{W:60}{PAGE}O que aconteceu?{W:70}{PAGE}Você está ferido...{W:60} |
-| `st2/r20d.dat:s12[25]` | `(vazio)` | Este lugar é um matadouro...{W:110}{PAGE}Ahhh. Há monstros...<br>Ahh. {W:90}                | Este lugar é um matadouro...{W:110}{PAGE}Argh... Há monstros...<br>Argh...{W:90} |
-| `st2/r20d.dat:s12[26]` | `(vazio)` | Quem fez isso? {W:60} | O que fez isso com você?{W:60} |
-| `st2/r20d.dat:s12[27]` | `(vazio)` | Uma cobra gigante... ahh...{W:50}{PAGE}e ainda por cima<br>venenosa... {W:60}        | Uma cobra gigante... argh...{W:50}{PAGE}e ainda por cima<br>venenosa...{W:60} |
-| `st2/r20d.dat:s12[28]` | `(vazio)` | Venenosa!?<br>Aguente, Richard! {W:60} | Venenosa?!<br>Aguente firme, Richard!{W:60} |
-| `st2/r20d.dat:s12[29]` | `(vazio)` | Traga o soro... Eu vi um em<br>algum lugar, mas não{W:70}{PAGE}peguei. {W:30}                  | Pegue o soro... Eu vi em<br>algum lugar, mas não{W:70}{PAGE}peguei.{W:30} |
-| `st2/r20d.dat:s12[30]` | `(vazio)` | Vou buscar, certo? Você<br>vai ficar bem… {W:90}         | Vou buscar, certo? Você<br>vai ficar bem...{W:90} |
-| `st2/r20d.dat:s12[31]` | `(vazio)` | Valeu... {W:60} | Obrigado...{W:60} |
-| `st2/r20d.dat:s12[32]` | `(vazio)` | Aqui, Richard… Vou aplicar<br>uma injeção.{W:70}{PAGE}Aguente firme. {W:40}          | Aqui, Richard... Vou aplicar<br>uma injeção.{W:70}{PAGE}Aguente firme.{W:40} |
-| `st2/r20d.dat:s12[33]` | `(vazio)` | Jill, pegue meu rádio.{W:110}{PAGE}Pegue...<br>Eu... {W:55}{PAGE}    | Jill, pegue meu rádio.{W:110}{PAGE}Pegue...<br>Eu...{W:55}{PAGE} |
+| `st2/r20d.dat:s12[0]` | You?{W:30} | Quem...? {W:30} | Você...?{W:30} |
+| `st2/r20d.dat:s12[1]` | Chris Redfield. Alpha team. We're here{W:40}{PAGE}to rescue you.{W:50} | Chris Redfield. Equipe Alpha.{W:40}{PAGE}Viemos aqui para<br>resgatá-lo. {W:50}     | Chris Redfield, Equipe Alpha.{W:40}{PAGE}Viemos aqui para<br>resgatar vocês.{W:50} |
+| `st2/r20d.dat:s12[2]` | Richard! What the hell happened to you?{W:70} | Richard… O que<br>aconteceu? {W:70}                 | Richard... O que<br>aconteceu?{W:70} |
+| `st2/r20d.dat:s12[3]` | Chris...this place...get your team out{W:100}{PAGE}of here...{W:120} | Chris... este lugar...{W:100}{PAGE}tire sua equipe daqui... {W:120}  | Chris... este lugar...{W:100}{PAGE}tire sua equipe daqui...{W:120} |
+| `st2/r20d.dat:s12[4]` | Demons...everywhere...{W:85} | Demônios... aqui... {W:85}      | Demônios... por toda parte...{W:85} |
+| `st2/r20d.dat:s12[5]` | Don't talk.{W:60} | Não fale. {W:60}     | Não fale.{W:60} |
+| `st2/r20d.dat:s12[6]` | He seems to have been bitten by a<br>poisonous snake.{W:80} | Parece que ele foi mordido<br>por uma cobra venenosa. {W:80}   | Parece que ele foi mordido<br>por uma cobra venenosa.{W:80} |
+| `st2/r20d.dat:s12[7]` | But the size of the bite mark is huge.{W:100} | A mordida é enorme. {W:100} | A mordida é enorme.{W:100} |
+| `st2/r20d.dat:s12[8]` | It's not just any ordinary snake.{W:125}{PAGE}Take my word for it.{W:110} | Isso não pode ser uma cobra<br>comum.{W:125}{PAGE}Acredite em mim. {W:110}  | Não era uma cobra comum...{W:125}{PAGE}Acredite em mim.{W:110} |
+| `st2/r20d.dat:s12[9]` | He needs SERUM. I left it in<br>another room.{W:100} | Ele precisa de SORO. Eu deixei<br>um em outra sala. {W:100}           | Ele precisa de soro. Eu o deixei<br>em outra sala.{W:100} |
+| `st2/r20d.dat:s12[10]` | I'll go get it!{W:60} | Vou buscar… ! {W:60}         | Eu vou buscar!{W:60} |
+| `st2/r20d.dat:s12[11]` | Please hurry.{W:60} | Depressa. {W:60} | Depressa.{W:60} |
+| `st2/r20d.dat:s12[12]` | Hold on. I'll be back.{W:60} | Aguente. Eu volto. {W:60}     | Aguente firme. Já volto.{W:60} |
+| `st2/r20d.dat:s12[13]` | Chris, be careful.{W:80} | Chris, cuidado... {W:80} | Chris, cuidado...{W:80} |
+| `st2/r20d.dat:s12[14]` | Please hurry Chris!{W:60} | Por favor, depressa,<br>Chris… {W:60}        | Por favor, depressa,<br>Chris...{W:60} |
+| `st2/r20d.dat:s12[15]` | Hope this is what you wanted.{W:60} | Espero que seja o que você<br>queria. {W:60} | Espero que seja o que você<br>precisava.{W:60} |
+| `st2/r20d.dat:s12[16]` | Thank you.{W:60} | Valeu. {W:60} | Obrigada.{W:60} |
+| `st2/r20d.dat:s12[17]` | I'm gonna give you a shot now, Richard.<br>Hang in there.{W:100} | Vou aplicar uma injeção,<br>Richard. Aguente firme. {W:100}    | Vou aplicar uma injeção,<br>Richard. Aguente firme.{W:100} |
+| `st2/r20d.dat:s12[18]` | Here, take it. {W:95}{PAGE}It's a radio.{W:95}{PAGE} <br>Take care of yourself Rebecca.{W:100} | Tome isto.{W:95}{PAGE}é um rádio.{W:95}{PAGE}Tenha cuidado, Rebecca. {W:100}               | Pegue isto.{W:95}{PAGE}É um rádio.{W:95}{PAGE}Tenha cuidado, Rebecca.{W:100} |
+| `st2/r20d.dat:s12[19]` | Richard!{W:24} | Richard! {W:24} | Richard!{W:24} |
+| `st2/r20d.dat:s12[20]` | He's OK. He's just unconscious.{W:80} | Tudo bem... Ele só está<br>desmaiado. {W:80} | Tudo bem... Ele só<br>desmaiou.{W:80} |
+| `st2/r20d.dat:s12[21]` | Rebecca, it's not safe here.{W:75}{PAGE}Let's get Richard to a safer place.{W:70} | Rebecca, não é seguro aqui.{W:75}{PAGE}Leve Richard<br>para um lugar seguro. {W:70}  | Rebecca, aqui é perigoso.{W:75}{PAGE}Leve o Richard para um<br>lugar seguro.{W:70} |
+| `st2/r20d.dat:s12[22]` | Right.{W:60} | Certo. {W:60}    | Certo.{W:60} |
+| `st2/r20d.dat:s12[24]` | Richard! {W:65}{PAGE}What happened?{W:70}{PAGE}You're wounded!{W:60} | Richard…{W:60}{PAGE}O que aconteceu?{W:70}{PAGE}Você está ferido… {W:60}   | Richard...{W:60}{PAGE}O que aconteceu?{W:70}{PAGE}Você está ferido...{W:60} |
+| `st2/r20d.dat:s12[25]` | This whole place is a killing zone.{W:110}{PAGE}There are monsters...{W:90} | Este lugar é um matadouro...{W:110}{PAGE}Ahhh. Há monstros...<br>Ahh. {W:90}                | Este lugar é um matadouro...{W:110}{PAGE}Argh... Há monstros...<br>Argh...{W:90} |
+| `st2/r20d.dat:s12[26]` | What did this to you?{W:60} | Quem fez isso? {W:60} | O que fez isso com você?{W:60} |
+| `st2/r20d.dat:s12[27]` | A big snake…{W:50}{PAGE}and it had to be poisonous...{W:60} | Uma cobra gigante... ahh...{W:50}{PAGE}e ainda por cima<br>venenosa... {W:60}        | Uma cobra gigante... argh...{W:50}{PAGE}e ainda por cima<br>venenosa...{W:60} |
+| `st2/r20d.dat:s12[28]` | Poisonous!? <br>Richard, hold on!{W:60} | Venenosa!?<br>Aguente, Richard! {W:60} | Venenosa?!<br>Aguente firme, Richard!{W:60} |
+| `st2/r20d.dat:s12[29]` | Bring me serum.<br>I saw some but didn't bring any.{W:130} | Traga o soro... Eu vi um em<br>algum lugar, mas não{W:70}{PAGE}peguei. {W:30}                  | Pegue o soro... Eu vi em<br>algum lugar, mas não{W:70}{PAGE}peguei.{W:30} |
+| `st2/r20d.dat:s12[30]` | I'll go and get it OK?<br>You're gonna make it!{W:90} | Vou buscar, certo? Você<br>vai ficar bem… {W:90}         | Vou buscar, certo? Você<br>vai ficar bem...{W:90} |
+| `st2/r20d.dat:s12[31]` | Thanks...{W:60} | Valeu... {W:60} | Obrigado...{W:60} |
+| `st2/r20d.dat:s12[32]` | Here Richard! I'm gonna give you a shot.{W:70}{PAGE}Hang in there.{W:40} | Aqui, Richard… Vou aplicar<br>uma injeção.{W:70}{PAGE}Aguente firme. {W:40}          | Aqui, Richard... Vou aplicar<br>uma injeção.{W:70}{PAGE}Aguente firme.{W:40} |
+| `st2/r20d.dat:s12[33]` | Jill, here's my radio. Take it. {W:150}{PAGE}{W:5}I'm...{W:55} | Jill, pegue meu rádio.{W:110}{PAGE}Pegue...<br>Eu... {W:55}{PAGE}    | Jill, pegue meu rádio.{W:110}{PAGE}Pegue...<br>Eu...{W:55}{PAGE} |
 | `st2/r20d.dat:s12[34]` | `(vazio)` | Ah. {W:60} | Ai.{W:60} |
-| `st2/r20d.dat:s12[35]` | `(vazio)` | Por que isso sempre tem que<br>doer? {W:70}            | Por que essas coisas sempre<br>têm que doer?{W:70} |
-| `st2/r20d.dat:s12[36]` | `(vazio)` | Jill,{W:40}{PAGE}cuidado. {W:50} | Jill,{W:40}{PAGE}tenha cuidado.{W:50} |
+| `st2/r20d.dat:s12[35]` | Does it ever not hurt?{W:70} | Por que isso sempre tem que<br>doer? {W:70}            | Por que essas coisas sempre<br>têm que doer?{W:70} |
+| `st2/r20d.dat:s12[36]` | Jill, {W:40}{PAGE}be careful.{W:50} | Jill,{W:40}{PAGE}cuidado. {W:50} | Jill,{W:40}{PAGE}tenha cuidado.{W:50} |
 | `st2/r20d.dat:s12[37]` | `(vazio)` | ... {W:60} | ...{W:60} |
-| `st2/r20d.dat:s12[39]` | `(vazio)` | Bem.{W:50}{PAGE}Os outros... {W:50}    | Estou bem...{W:50}{PAGE}Os outros...{W:50} |
+| `st2/r20d.dat:s12[39]` | I'm OK. {W:50}{PAGE}The others...{W:50} | Bem.{W:50}{PAGE}Os outros... {W:50}    | Estou bem...{W:50}{PAGE}Os outros...{W:50} |
 | `st2/r20e.dat:s11[0]` | There are bloodstains on the<br>wall. These look fresh... | Há manchas de sangue na<br>parede.{BTN}{PAGE}Parecem recentes...     | Há manchas de sangue na<br>parede. Parecem recentes... |
 | `st2/r20e.dat:s11[1]` | Rebecca is looking at you with<br>an anxious expression. | Rebecca olha para você<br>preocupada.  | Rebecca olha para você com<br>uma expressão apreensiva. |
-| `st2/r20e.dat:s12[0]` | `(vazio)` | Veneno... {W:30} | Veneno...{W:30} |
-| `st2/r20e.dat:s12[1]` | `(vazio)` | Preciso do SORO. {W:40}     | Preciso do soro.{W:40} |
-| `st2/r20e.dat:s12[2]` | `(vazio)` | Chris! {W:30} | Chris!{W:30} |
-| `st2/r20e.dat:s12[3]` | `(vazio)` | Preciso do SORO. {W:40}     | Preciso do soro.{W:40} |
-| `st2/r20e.dat:s12[4]` | `(vazio)` | Eu vi SORO em algum<br>lugar.{W:70}{PAGE}         | Eu vi soro em algum<br>lugar.{W:70}{PAGE} |
-| `st2/r20e.dat:s12[5]` | `(vazio)` | Já volto… ! {W:30}                | Já volto!{W:30} |
-| `st2/r20e.dat:s12[6]` | `(vazio)` | Como você se sente? {W:43}  | Como você está se sentindo?{W:43} |
-| `st2/r20e.dat:s12[7]` | `(vazio)` | O que aconteceu...? {W:48}     | O que aconteceu...?{W:48} |
-| `st2/r20e.dat:s12[8]` | `(vazio)` | Foi mordido por uma<br>cobra venenosa e{W:60}{PAGE}desmaiou. {W:40} | Você foi mordido por uma<br>cobra venenosa e{W:60}{PAGE}desmaiou.{W:40} |
-| `st2/r20e.dat:s12[9]` | `(vazio)` | Devagar. {W:34} | Devagar.{W:34} |
+| `st2/r20e.dat:s12[0]` | Poison...{W:30} | Veneno... {W:30} | Veneno...{W:30} |
+| `st2/r20e.dat:s12[1]` | I need SERUM.{W:40} | Preciso do SORO. {W:40}     | Preciso do soro.{W:40} |
+| `st2/r20e.dat:s12[2]` | Chris!{W:30} | Chris! {W:30} | Chris!{W:30} |
+| `st2/r20e.dat:s12[3]` | I need SERUM.{W:40} | Preciso do SORO. {W:40}     | Preciso do soro.{W:40} |
+| `st2/r20e.dat:s12[4]` | SERUM... I remember seeing it.{W:65} | Eu vi SORO em algum<br>lugar.{W:70}{PAGE}         | Eu vi soro em algum<br>lugar.{W:70}{PAGE} |
+| `st2/r20e.dat:s12[5]` | I'll be right back! Just hang in there!{W:60} | Já volto… ! {W:30}                | Já volto!{W:30} |
+| `st2/r20e.dat:s12[6]` | How you feeling?{W:43} | Como você se sente? {W:43}  | Como você está se sentindo?{W:43} |
+| `st2/r20e.dat:s12[7]` | What happened?{W:48} | O que aconteceu...? {W:48}     | O que aconteceu...?{W:48} |
+| `st2/r20e.dat:s12[8]` | You were bitten by a poisonous snake<br>and fell unconscious.{W:100} | Foi mordido por uma<br>cobra venenosa e{W:60}{PAGE}desmaiou. {W:40} | Você foi mordido por uma<br>cobra venenosa e{W:60}{PAGE}desmaiou.{W:40} |
+| `st2/r20e.dat:s12[9]` | Easy.{W:34} | Devagar. {W:34} | Devagar.{W:34} |
 | `st2/r20e.dat:s12[10]` | `(vazio)` | Aaaaah... {W:35} | Argh...{W:35} |
-| `st2/r20e.dat:s12[11]` | `(vazio)` | Aaaaah...{W:25}{PAGE}cabeça... {W:60} | Argh...{W:25}{PAGE}minha cabeça...{W:60} |
-| `st2/r20e.dat:s12[12]` | `(vazio)` | Você deve melhorar, eu apliquei<br>SORO em você. Mas repito={W:100}{PAGE}não... {W:69}               | Você vai ficar bem, apliquei<br>o soro. E de novo,{W:100}{PAGE}não faça nada...{W:69} |
-| `st2/r20e.dat:s12[13]` | `(vazio)` | Imprudências? Vou tentar<br>lembrar disso. {W:86}       | Que você não faria? Vou tentar<br>me lembrar disso.{W:86} |
-| `st2/r20e.dat:s12[14]` | `(vazio)` | Eu te devo uma. {W:30}                 | Eu te devo uma.{W:30} |
-| `st2/r20e.dat:s12[15]` | `(vazio)` | Graças a Deus, cheguei a<br>tempo. {W:70}      | Graças a Deus cheguei<br>a tempo.{W:70} |
-| `st2/r20e.dat:s12[16]` | `(vazio)` | Chris... {W:38} | Chris...{W:38} |
-| `st2/r20e.dat:s12[17]` | `(vazio)` | Chris... {W:40} | Chris...{W:40} |
-| `st2/r20e.dat:s12[18]` | `(vazio)` | Estou envenenada? {W:40}     | Estou envenenada?{W:40} |
-| `st2/r20e.dat:s12[19]` | `(vazio)` | Preciso do soro... {W:70}     | Preciso de soro...{W:70} |
-| `st2/r20e.dat:s12[20]` | `(vazio)` | Envenenada!? {W:40} | Envenenada?!{W:40} |
-| `st2/r20e.dat:s12[21]` | `(vazio)` | Soro.... {W:50} | Soro...{W:50} |
-| `st2/r20e.dat:s12[22]` | `(vazio)` | Aguente! {W:32} | Aguente firme!{W:32} |
+| `st2/r20e.dat:s12[11]` | Oh my head's killing me.{W:60} | Aaaaah...{W:25}{PAGE}cabeça... {W:60} | Argh...{W:25}{PAGE}minha cabeça...{W:60} |
+| `st2/r20e.dat:s12[12]` | You should be fine 'cuz I gave you a<br>shot of SERUM. But again, {W:100}{PAGE}don't do anything—{W:69} | Você deve melhorar, eu apliquei<br>SORO em você. Mas repito={W:100}{PAGE}não... {W:69}               | Você vai ficar bem, apliquei<br>o soro. E de novo,{W:100}{PAGE}não faça nada...{W:69} |
+| `st2/r20e.dat:s12[13]` | That you wouldn't do? I'll try to<br>remember that.{W:86} | Imprudências? Vou tentar<br>lembrar disso. {W:86}       | Que você não faria? Vou tentar<br>me lembrar disso.{W:86} |
+| `st2/r20e.dat:s12[14]` | I owe you one.{W:30} | Eu te devo uma. {W:30}                 | Eu te devo uma.{W:30} |
+| `st2/r20e.dat:s12[15]` | Thank god, I made it in time.{W:70} | Graças a Deus, cheguei a<br>tempo. {W:70}      | Graças a Deus cheguei<br>a tempo.{W:70} |
+| `st2/r20e.dat:s12[16]` | Chris{W:38} | Chris... {W:38} | Chris...{W:38} |
+| `st2/r20e.dat:s12[17]` | Chris...{W:40} | Chris... {W:40} | Chris...{W:40} |
+| `st2/r20e.dat:s12[18]` | Am I poisoned?{W:40} | Estou envenenada? {W:40}     | Estou envenenada?{W:40} |
+| `st2/r20e.dat:s12[19]` | I need serum...{W:70} | Preciso do soro... {W:70}     | Preciso de soro...{W:70} |
+| `st2/r20e.dat:s12[20]` | Poisoned!?{W:40} | Envenenada!? {W:40} | Envenenada?!{W:40} |
+| `st2/r20e.dat:s12[21]` | Serum...{W:50} | Soro.... {W:50} | Soro...{W:50} |
+| `st2/r20e.dat:s12[22]` | Just hang in there!{W:32} | Aguente! {W:32} | Aguente firme!{W:32} |
 | `st2/r20f.dat:s11[0]` | The shelves are lined with<br>wine glasses. | As prateleiras estão cheias<br>de taças de vinho.  | As prateleiras estão repletas<br>de taças de vinho. |
 | `st2/r20f.dat:s11[1]` | It's too dark to see much of<br>anything. | Está escuro demais para<br>enxergar alguma coisa.   | Está escuro demais para<br>enxergar muita coisa. |
 | `st2/r20f.dat:s11[2]` | An unlit candlestick. | Velas apagadas.        | Um castiçal apagado. |
 | `st2/r210.dat:s11[0]` | The wine casks are stacked on<br>top of each other.  | Os barris de vinho estão<br>empilhados uns sobre os outros.  | Os barris de vinho estão<br>empilhados uns sobre os outros. |
 | `st2/r210.dat:s11[1]` | Nothing catches your interest<br>in particular.  | Nada chama sua atenção<br>em particular.     | Nada chama sua atenção<br>em particular. |
-| `st2/r210.dat:s12[0]` | {W:60} | E hora de retribuir<br>o favor… {W:60}              | Hora do troco!{W:60} |
-| `st2/r210.dat:s12[1]` | {W:60} | Jill! {W:60} | Jill!{W:60} |
-| `st2/r210.dat:s12[2]` | {W:60} | Richard ! {W:60} | Richard!{W:60} |
+| `st2/r210.dat:s12[0]` | Payback time!{W:60} | E hora de retribuir<br>o favor… {W:60}              | Hora do troco!{W:60} |
+| `st2/r210.dat:s12[1]` | Jill!{W:60} | Jill! {W:60} | Jill!{W:60} |
+| `st2/r210.dat:s12[2]` | Richard!{W:60} | Richard ! {W:60} | Richard!{W:60} |
 | `st2/r212.dat:s11[0]` | {OPD:1,80,1}Forest has given up the ghost.{BTN}{PAGE}It looks like he's been dead<br>for a while. | {OPD:1,80,1}Forest morreu.{BTN}{PAGE}Parece que morreu há<br>algum tempo.                         | {OPD:1,80,1}Forest está morto.{BTN}{PAGE}Parece que já morreu há<br>algum tempo. |
 | `st2/r212.dat:s11[1]` | A table made of glass. | Uma mesa de vidro.   | Uma mesa de vidro. |
 | `st2/r212.dat:s11[2]` | A foliage plant.{BTN}{PAGE}Someone was using the bench<br>in place of a stand. | Uma planta ornamental.{BTN}{PAGE}Alguém usou o banco<br>como suporte.      | Uma planta ornamental.{BTN}{PAGE}Alguém estava usando o banco<br>no lugar de um suporte. |
 | `st2/r212.dat:s11[3]` | A plant that's been damaged<br>by exposure to the elements. | Uma planta danificada<br>pelo tempo.        | Uma planta danificada pela<br>exposição ao tempo. |
 | `st2/r212.dat:s11[4]` | Let's just let Barry<br>investigate Forest... | Deixe Barry investigar<br>Forest...              | Melhor deixar o Barry<br>examinar o Forest... |
-| `st2/r212.dat:s12[0]` | `(vazio)` | Jill, não me assuste<br>assim… {W:60}        | Jill, não me assuste<br>assim...{W:60} |
-| `st2/r212.dat:s12[1]` |   | Fale por você, Barry… {W:60}   | Fale por você, Barry...{W:60} |
-| `st2/r212.dat:s12[2]` |   | O que faz aqui? {W:60} | O que está fazendo aqui?{W:60} |
-| `st2/r212.dat:s12[3]` |   | É... bem... {W:60} | É... bem...{W:60} |
-| `st2/r212.dat:s12[4]` |   | Você deveria dar uma olhada<br>nisso.{W:80}{PAGE}Já aviso: não é nada<br>bonito de se ver. {W:70}         | É melhor dar uma olhada<br>nisto.{W:80}{PAGE}Mas já aviso: não é nada<br>bonito de se ver.{W:70} |
-| `st2/r212.dat:s12[5]` |   | É Forest. {W:60} | É o Forest...{W:60} |
-| `st2/r212.dat:s12[6]` |   | O que pode ter deixado ele<br>assim? {W:90}            | O que poderia ter feito<br>isso com ele?{W:90} |
-| `st2/r212.dat:s12[7]` |   | Só Deus sabe, mas estou<br>decidido a descobrir. {W:110}             | Só Deus sabe, mas estou<br>decidido a descobrir.{W:110} |
-| `st2/r212.dat:s12[8]` |   | Jill, pode explorar as<br>outras áreas? {W:60}      | Jill, pode explorar as<br>outras áreas?{W:60} |
-| `st2/r212.dat:s12[9]` |   | Sim, claro. {W:30} | Sim, claro.{W:30} |
-| `st2/r212.dat:s12[10]` |   | Jill, Forest não vai mais<br>usar. {W:80} | Jill, o Forest não vai mais<br>usar isto.{W:80} |
-| `st2/r212.dat:s12[11]` |   | Não sabemos o que nos<br>espera.{W:60}{PAGE}Pegue isto. {W:50}         | Não sabemos o que nos<br>espera.{W:60}{PAGE}Pegue isto.{W:50} |
-| `st2/r212.dat:s12[12]` |   | Ainda não consigo<br>acreditar. {W:60}         | Ainda não consigo<br>acreditar...{W:60} |
-| `st2/r212.dat:s12[13]` |   | Barry. {W:40} | Barry...{W:40} |
-| `st2/r212.dat:s12[14]` |   | Ainda não consigo<br>acreditar. {W:60}         | Ainda não consigo<br>acreditar...{W:60} |
+| `st2/r212.dat:s12[0]` | Jill, don't scare me!{W:60} | Jill, não me assuste<br>assim… {W:60}        | Jill, não me assuste<br>assim...{W:60} |
+| `st2/r212.dat:s12[1]` | Speak for yourself Barry!{W:60} | Fale por você, Barry… {W:60}   | Fale por você, Barry...{W:60} |
+| `st2/r212.dat:s12[2]` | What are you doing here?{W:60} | O que faz aqui? {W:60} | O que está fazendo aqui?{W:60} |
+| `st2/r212.dat:s12[3]` | Yeah.{W:60} | É... bem... {W:60} | É... bem...{W:60} |
+| `st2/r212.dat:s12[4]` | Well, uh, I think you should take<br>a look at this. {W:80}{PAGE}I warn you though,<br>it's not pretty.{W:70} | Você deveria dar uma olhada<br>nisso.{W:80}{PAGE}Já aviso: não é nada<br>bonito de se ver. {W:70}         | É melhor dar uma olhada<br>nisto.{W:80}{PAGE}Mas já aviso: não é nada<br>bonito de se ver.{W:70} |
+| `st2/r212.dat:s12[5]` | It's Forest.{W:60} | É Forest. {W:60} | É o Forest...{W:60} |
+| `st2/r212.dat:s12[6]` | What could have done this to him?{W:90} | O que pode ter deixado ele<br>assim? {W:90}            | O que poderia ter feito<br>isso com ele?{W:90} |
+| `st2/r212.dat:s12[7]` | God only knows but, I'm going to find<br>out what did this to him.{W:110} | Só Deus sabe, mas estou<br>decidido a descobrir. {W:110}             | Só Deus sabe, mas estou<br>decidido a descobrir.{W:110} |
+| `st2/r212.dat:s12[8]` | Jill, could you investigate other areas?{W:60} | Jill, pode explorar as<br>outras áreas? {W:60}      | Jill, pode explorar as<br>outras áreas?{W:60} |
+| `st2/r212.dat:s12[9]` | Yeah, sure.{W:30} | Sim, claro. {W:30} | Sim, claro.{W:30} |
+| `st2/r212.dat:s12[10]` | Jill, this is no longer useful to<br>Forest.{W:80} | Jill, Forest não vai mais<br>usar. {W:80} | Jill, o Forest não vai mais<br>usar isto.{W:80} |
+| `st2/r212.dat:s12[11]` | We don't know what's going to happen.{W:60}{PAGE}Take it with you.{W:50} | Não sabemos o que nos<br>espera.{W:60}{PAGE}Pegue isto. {W:50}         | Não sabemos o que nos<br>espera.{W:60}{PAGE}Pegue isto.{W:50} |
+| `st2/r212.dat:s12[12]` | I still can't believe it.{W:60} | Ainda não consigo<br>acreditar. {W:60}         | Ainda não consigo<br>acreditar...{W:60} |
+| `st2/r212.dat:s12[13]` | Barry.{W:40} | Barry. {W:40} | Barry...{W:40} |
+| `st2/r212.dat:s12[14]` | I still can't believe it.{W:40} | Ainda não consigo<br>acreditar. {W:60}         | Ainda não consigo<br>acreditar...{W:60} |
 | `st2/r212.dat:s12[15]` | It's Forest from the Bravo<br>Team.{W:80}{PAGE}There are deep wounds all<br>over his body.{W:90}{PAGE}What could have torn him up<br>like this? {W:85} | É Forest da equipe Bravo.{W:60}{PAGE}O corpo está coberto de<br>ferimentos profundos.{W:60}{PAGE}O que poderia ter feito<br>isso com ele? {W:40}        | É o Forest, da Equipe Bravo.{W:80}{PAGE}Há ferimentos profundos por<br>todo o corpo dele.{W:90}{PAGE}O que poderia tê-lo<br>dilacerado assim?{W:85} |
 | `st2/r213.dat:s11[0]` | A damaged statue of a<br>goddess.  | Uma estátua de deusa em<br>mau estado.  | Uma estátua danificada<br>de uma deusa. |
 | `st2/r213.dat:s11[1]` | There's an Asian-style<br>hanging scroll on the wall. But{BTN}{PAGE}the picture on it is Western-<br>style.  | Um pergaminho de estilo<br>asiático está na parede.{BTN}{PAGE}Mas a imagem tem estilo<br>ocidental.                                  | Há um pergaminho de estilo<br>asiático pendurado na parede.{BTN}{PAGE}Mas a pintura nele tem<br>estilo ocidental. |
@@ -1184,21 +1184,21 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st3/r300.dat:s11[0]` | Get on the elevator?<br>{YESNO} | Pegar o elevador?<br>{YESNO}     | Pegar o elevador?<br>{YESNO} |
 | `st3/r300.dat:s11[1]` | There's no response.{BTN}{PAGE}The power seem to be turned<br>off... | Nada acontece.{BTN}{PAGE}Parece que a energia está<br>desligada...      | Não há resposta.{BTN}{PAGE}A energia parece estar<br>desligada... |
 | `st3/r300.dat:s11[2]` | It look like a fountain, but<br>there's no water coming out. | Parece uma fonte, mas<br>não sai água.                    | Parece uma fonte, mas não<br>está saindo água. |
-| `st3/r300.dat:s12[0]` |   | Aqui é Brad. {W:40} | Aqui é Brad.{W:40} |
-| `st3/r300.dat:s12[1]` |   | Responda S.T.A.R.S. Equipe<br>Alpha. Respondam! {W:60} | S.T.A.R.S., Equipe Alpha,<br>respondam!{W:60} |
-| `st3/r300.dat:s12[2]` |   | Está me ouvindo !? {W:60} | Estão me ouvindo?!{W:60} |
-| `st3/r300.dat:s12[3]` |   | Aqui é Chris… {W:40} | Aqui é Chris...{W:40} |
-| `st3/r300.dat:s12[4]` |   | Aqui é Brad. {W:40} | Aqui é Brad.{W:40} |
-| `st3/r300.dat:s12[5]` |   | Equipe STARS Alpha ou Bravo.<br>Respondam! {W:80} | S.T.A.R.S., Equipe Alpha<br>ou Bravo, respondam!{W:80} |
-| `st3/r300.dat:s12[6]` |   | Repito, aqui e B... {W:40} | Repito, aqui é B...{W:40} |
-| `st3/r300.dat:s12[7]` |   | Brad… Aqui é Chris… {W:60} | Brad... Aqui é Chris...{W:60} |
-| `st3/r300.dat:s12[8]` |   | Brad!! {W:40} | Brad!!{W:40} |
-| `st3/r300.dat:s12[9]` |   | Droga… Está quebrado. {W:70} | Droga... Está quebrado.{W:70} |
-| `st3/r300.dat:s12[10]` |   | Aqui é Brad. {W:60} | Aqui é Brad.{W:60} |
-| `st3/r300.dat:s12[11]` |   | Se estiver me ouvindo,<br>de um sinal… {W:60} | Se alguém estiver ouvindo,<br>dê um sinal...{W:60} |
-| `st3/r300.dat:s12[12]` |   | Seja o que for. {W:40}  | Qualquer coisa.{W:40} |
-| `st3/r300.dat:s12[13]` |   | Jill para Brad… Me ouve…? {W:60}     | Jill para Brad... Me ouve...?{W:60} |
-| `st3/r300.dat:s12[14]` |   | Droga… Está quebrado. {W:60}    | Droga... Está quebrado.{W:60} |
+| `st3/r300.dat:s12[0]` | This is Brad.{W:40} | Aqui é Brad. {W:40} | Aqui é Brad.{W:40} |
+| `st3/r300.dat:s12[1]` | Come in S.T.A.R.S. Alpha team.<br>Come in!{W:60} | Responda S.T.A.R.S. Equipe<br>Alpha. Respondam! {W:60} | S.T.A.R.S., Equipe Alpha,<br>respondam!{W:60} |
+| `st3/r300.dat:s12[2]` | Does anybody hear me!?{W:60} | Está me ouvindo !? {W:60} | Estão me ouvindo?!{W:60} |
+| `st3/r300.dat:s12[3]` | This is Chris!{W:40} | Aqui é Chris… {W:40} | Aqui é Chris...{W:40} |
+| `st3/r300.dat:s12[4]` | This is Brad.{W:40} | Aqui é Brad. {W:40} | Aqui é Brad.{W:40} |
+| `st3/r300.dat:s12[5]` | S.T.A.R.S. Alpha team, Bravo team, it doesn't<br>matter.{W:80} | Equipe STARS Alpha ou Bravo.<br>Respondam! {W:80} | S.T.A.R.S., Equipe Alpha<br>ou Bravo, respondam!{W:80} |
+| `st3/r300.dat:s12[6]` | Respond! I repeat, this is Brad—{W:40} | Repito, aqui e B... {W:40} | Repito, aqui é B...{W:40} |
+| `st3/r300.dat:s12[7]` | Brad! This is Chris!{W:60} | Brad… Aqui é Chris… {W:60} | Brad... Aqui é Chris...{W:60} |
+| `st3/r300.dat:s12[8]` | Brad!{W:40} | Brad!! {W:40} | Brad!!{W:40} |
+| `st3/r300.dat:s12[9]` | Damn! The thing's broken.{W:70} | Droga… Está quebrado. {W:70} | Droga... Está quebrado.{W:70} |
+| `st3/r300.dat:s12[10]` | This is Brad.{W:60} | Aqui é Brad. {W:60} | Aqui é Brad.{W:60} |
+| `st3/r300.dat:s12[11]` | If you can hear me, just give me a sign!{W:60} | Se estiver me ouvindo,<br>de um sinal… {W:60} | Se alguém estiver ouvindo,<br>dê um sinal...{W:60} |
+| `st3/r300.dat:s12[12]` | Anything.{W:40} | Seja o que for. {W:40}  | Qualquer coisa.{W:40} |
+| `st3/r300.dat:s12[13]` | Jill to Brad! Can you hear me!?{W:60} | Jill para Brad… Me ouve…? {W:60}     | Jill para Brad... Me ouve...?{W:60} |
+| `st3/r300.dat:s12[14]` | Shit! It's broken.{W:60} | Droga… Está quebrado. {W:60}    | Droga... Está quebrado.{W:60} |
 | `st3/r301.dat:s11[0]` | There's a square-shaped hole<br>here. | Buraco quadrado<br>aqui.      | Há um buraco quadrado aqui. |
 | `st3/r301.dat:s11[1]` | You can hear the sound of a<br>waterfall in the distance... | Você ouve o som de uma<br>cachoeira ao longe...      | Dá para ouvir o som de uma<br>cachoeira ao longe... |
 | `st3/r301.dat:s11[2]` | The sound of the waterfall<br>seems to have stopped... | A cachoeira parece ter<br>parado...     | O som da cachoeira parece<br>ter parado... |
@@ -1211,45 +1211,45 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st3/r303.dat:s11[0]` | Jill lies unconscious.<br>Better tend to her quick. | Jill está inconsciente.{BTN}{PAGE}Melhor cuidar dela<br>rápido.                  | Jill está inconsciente.<br>Melhor socorrê-la rápido. |
 | `st3/r303.dat:s11[1]` | Chris lies unconscious.<br>Better tend to him quick. | Chris está inconsciente.{BTN}{PAGE}Melhor cuidar dele<br>rápido.                  | Chris está inconsciente.<br>Melhor socorrê-lo rápido. |
 | `st3/r303.dat:s11[2]` | You don't need to go back. | Não adianta voltar.  | Você não precisa voltar. |
-| `st3/r303.dat:s12[0]` |   | Chris! Use isto! {W:50} | Chris! Use isto!{W:50} |
-| `st3/r303.dat:s12[1]` |   | Mate essa coisa… Seja lá<br>o que for… {W:60}  | Mate essa coisa... Seja lá<br>o que for!{W:60} |
-| `st3/r303.dat:s12[4]` |   | Chris! {W:30} | Chris!{W:30} |
-| `st3/r303.dat:s12[5]` |   | Tá bem? {W:60} | Você está bem?{W:60} |
-| `st3/r303.dat:s12[6]` |   | Sim. {W:40} | Sim.{W:40} |
-| `st3/r303.dat:s12[11]` |   | Chris! {W:60} | Chris!{W:60} |
-| `st3/r303.dat:s12[12]` |   | Ça va ? {W:60} | Você está bem?{W:60} |
-| `st3/r303.dat:s12[13]` |   | E... {W:60} | Sim...{W:60} |
-| `st3/r303.dat:s12[16]` |   | Jill! {W:60} | Jill!{W:60} |
-| `st3/r303.dat:s12[17]` |   | {IF:4,14c}{BR2:13,ffff}Ah, você chegou… {W:50} | {IF:4,14c}{BR2:13,ffff}Ah, você chegou...{W:50} |
-| `st3/r303.dat:s12[18]` |   | Jill! {W:60} | Jill!{W:60} |
-| `st3/r303.dat:s12[19]` |   | Ah, aí está! {W:50} | Ah, aí está!{W:50} |
-| `st3/r303.dat:s12[20]` |   | Jill! {W:60} | Jill!{W:60} |
-| `st3/r303.dat:s12[21]` |   | Barry! {W:60} | Barry!{W:60} |
-| `st3/r303.dat:s12[22]` |   | Jill! {W:60} | Jill!{W:60} |
-| `st3/r303.dat:s12[23]` |   | Ah, aí está! {W:50} | Ah, aí está!{W:50} |
-| `st3/r303.dat:s12[24]` |   | Jill, use isto! {W:50} | Jill, use isto!{W:50} |
-| `st3/r303.dat:s12[25]` |   | Mate essa coisa… Seja lá<br>o que for… {W:60}  | Mate essa coisa... Seja lá<br>o que for!{W:60} |
-| `st3/r304.dat:s12[0]` | {W:25}{PAGE}{W:12}{W:69} | Aqui é Brad…{W:25}{PAGE}{W:12}Se não puderem responder,<br>façam algum sinal… {W:69}        | Aqui é Brad...{W:25}{PAGE}{W:12}Se não puderem responder,<br>façam algum sinal...{W:69} |
-| `st3/r304.dat:s12[1]` | {W:23}{PAGE}{W:15}{W:20} | Chris para Brad…{W:23}{PAGE}{W:15}Me ouve…? {W:20}     | Chris para Brad...{W:23}{PAGE}{W:15}Me ouve...?{W:20} |
+| `st3/r303.dat:s12[0]` | Chris! Use it!{W:50} | Chris! Use isto! {W:50} | Chris! Use isto!{W:50} |
+| `st3/r303.dat:s12[1]` | Kill it! Whatever it is!{W:60} | Mate essa coisa… Seja lá<br>o que for… {W:60}  | Mate essa coisa... Seja lá<br>o que for!{W:60} |
+| `st3/r303.dat:s12[4]` | Chris!{W:30} | Chris! {W:30} | Chris!{W:30} |
+| `st3/r303.dat:s12[5]` | You OK?{W:60} | Tá bem? {W:60} | Você está bem?{W:60} |
+| `st3/r303.dat:s12[6]` | Yeah{W:40} | Sim. {W:40} | Sim.{W:40} |
+| `st3/r303.dat:s12[11]` | Chris!{W:60} | Chris! {W:60} | Chris!{W:60} |
+| `st3/r303.dat:s12[12]` | You OK?{W:60} | Ça va ? {W:60} | Você está bem?{W:60} |
+| `st3/r303.dat:s12[13]` | Yeah.{W:60} | E... {W:60} | Sim...{W:60} |
+| `st3/r303.dat:s12[16]` | Jill!{W:60} | Jill! {W:60} | Jill!{W:60} |
+| `st3/r303.dat:s12[17]` | You made it!{W:60} | {IF:4,14c}{BR2:13,ffff}Ah, você chegou… {W:50} | {IF:4,14c}{BR2:13,ffff}Ah, você chegou...{W:50} |
+| `st3/r303.dat:s12[18]` | Jill!{W:60} | Jill! {W:60} | Jill!{W:60} |
+| `st3/r303.dat:s12[19]` | You made it!{W:50} | Ah, aí está! {W:50} | Ah, aí está!{W:50} |
+| `st3/r303.dat:s12[20]` | Jill!{W:60} | Jill! {W:60} | Jill!{W:60} |
+| `st3/r303.dat:s12[21]` | Barry!{W:60} | Barry! {W:60} | Barry!{W:60} |
+| `st3/r303.dat:s12[22]` | Jill!{W:60} | Jill! {W:60} | Jill!{W:60} |
+| `st3/r303.dat:s12[23]` | You made it!{W:50} | Ah, aí está! {W:50} | Ah, aí está!{W:50} |
+| `st3/r303.dat:s12[24]` | Jill, use it!{W:50} | Jill, use isto! {W:50} | Jill, use isto!{W:50} |
+| `st3/r303.dat:s12[25]` | Kill it! Whatever it is!{W:60} | Mate essa coisa… Seja lá<br>o que for… {W:60}  | Mate essa coisa... Seja lá<br>o que for!{W:60} |
+| `st3/r304.dat:s12[0]` | This is Brad!{W:25}{PAGE}{W:12}If you can't answer me,<br>somehow give me a sign!{W:69} | Aqui é Brad…{W:25}{PAGE}{W:12}Se não puderem responder,<br>façam algum sinal… {W:69}        | Aqui é Brad...{W:25}{PAGE}{W:12}Se não puderem responder,<br>façam algum sinal...{W:69} |
+| `st3/r304.dat:s12[1]` | Chris to Brad!{W:23}{PAGE}{W:15}Can you hear me!?{W:20} | Chris para Brad…{W:23}{PAGE}{W:15}Me ouve…? {W:20}     | Chris para Brad...{W:23}{PAGE}{W:15}Me ouve...?{W:20} |
 | `st3/r304.dat:s12[2]` | {W:60} | ... {W:60} | ...{W:60} |
-| `st3/r304.dat:s12[3]` | {W:16} | Brad! {W:16} | Brad!{W:16} |
-| `st3/r304.dat:s12[4]` | {W:18} | Droga… {W:18}     | Droga...{W:18} |
-| `st3/r304.dat:s12[5]` | {W:17}{PAGE}{W:5}{W:69} | Aqui é Brad.{W:17}{PAGE}{W:5}S.T.A.R.S. Equipe Alpha,<br>responda… {W:69}      | Aqui é Brad.{W:17}{PAGE}{W:5}S.T.A.R.S., Equipe Alpha,<br>respondam...{W:69} |
-| `st3/r304.dat:s12[6]` | {W:23} | Aqui é Jill… {W:23} | Aqui é Jill...{W:23} |
-| `st3/r304.dat:s12[7]` | {W:33} | Está me ouvindo !? {W:33} | Estão me ouvindo?!{W:33} |
-| `st3/r304.dat:s12[8]` | {W:55} | Ouvi, Brad !<br>Fale. {W:55}         | Na escuta, Brad!<br>Pode falar.{W:55} |
+| `st3/r304.dat:s12[3]` | Brad!{W:16} | Brad! {W:16} | Brad!{W:16} |
+| `st3/r304.dat:s12[4]` | Damn!{W:18} | Droga… {W:18}     | Droga...{W:18} |
+| `st3/r304.dat:s12[5]` | This is Brad.{W:17}{PAGE}{W:5}Come in S.T.A.R.S. Alpha<br>team. Come in!{W:69} | Aqui é Brad.{W:17}{PAGE}{W:5}S.T.A.R.S. Equipe Alpha,<br>responda… {W:69}      | Aqui é Brad.{W:17}{PAGE}{W:5}S.T.A.R.S., Equipe Alpha,<br>respondam...{W:69} |
+| `st3/r304.dat:s12[6]` | This is Jill!{W:23} | Aqui é Jill… {W:23} | Aqui é Jill...{W:23} |
+| `st3/r304.dat:s12[7]` | Does anybody hear me!?{W:33} | Está me ouvindo !? {W:33} | Estão me ouvindo?!{W:33} |
+| `st3/r304.dat:s12[8]` | I hear you Brad! Over.{W:100} | Ouvi, Brad !<br>Fale. {W:55}         | Na escuta, Brad!<br>Pode falar.{W:55} |
 | `st3/r304.dat:s12[9]` | {W:60} | Brad! {W:60} | Brad!{W:60} |
-| `st3/r304.dat:s12[10]` | {W:96} | Equipe S.T.A.R.S. Alpha<br>ou Bravo. {W:96} | S.T.A.R.S., Equipe Alpha<br>ou Bravo.{W:96} |
-| `st3/r304.dat:s12[11]` | {W:57} | Respondam! {W:57} | Respondam!{W:57} |
-| `st3/r304.dat:s12[12]` | {W:65497} | Repito, aqui é Brad. {W:65497} | Repito, aqui é Brad.{W:65497} |
-| `st3/r304.dat:s12[13]` | {W:20} | Brad? {W:20} | Brad?{W:20} |
-| `st3/r304.dat:s12[14]` | {W:21} | Brad! {W:21} | Brad!{W:21} |
-| `st3/r304.dat:s12[15]` | {W:15}{PAGE}{W:2}{W:74} | Aqui é Brad.{W:15}{PAGE}{W:2}Se não puderem responder,<br>façam algum sinal… {W:74}    | Aqui é Brad.{W:15}{PAGE}{W:2}Se não puderem responder,<br>façam algum sinal...{W:74} |
-| `st3/r304.dat:s12[16]` | {W:65} | Jill para Brad… Me ouve…? {W:65}     | Jill para Brad... Me ouve...?{W:65} |
-| `st3/r304.dat:s12[17]` | {W:22} | Brad! {W:22} | Brad!{W:22} |
+| `st3/r304.dat:s12[10]` | S.T.A.R.S. Alpha team, Bravo team,{W:96} | Equipe S.T.A.R.S. Alpha<br>ou Bravo. {W:96} | S.T.A.R.S., Equipe Alpha<br>ou Bravo.{W:96} |
+| `st3/r304.dat:s12[11]` | it doesn't matter.<br>Respond!{W:57} | Respondam! {W:57} | Respondam!{W:57} |
+| `st3/r304.dat:s12[12]` | I repeat, this is Brad—{W:65497} | Repito, aqui é Brad. {W:65497} | Repito, aqui é Brad.{W:65497} |
+| `st3/r304.dat:s12[13]` | Brad?{W:20} | Brad? {W:20} | Brad?{W:20} |
+| `st3/r304.dat:s12[14]` | Brad!{W:21} | Brad! {W:21} | Brad!{W:21} |
+| `st3/r304.dat:s12[15]` | This is Brad.{W:15}{PAGE}{W:2}If you can't answer me,<br>somehow give me a sign!{W:74} | Aqui é Brad.{W:15}{PAGE}{W:2}Se não puderem responder,<br>façam algum sinal… {W:74}    | Aqui é Brad.{W:15}{PAGE}{W:2}Se não puderem responder,<br>façam algum sinal...{W:74} |
+| `st3/r304.dat:s12[16]` | Jill to Brad! Can you hear me!?{W:65} | Jill para Brad… Me ouve…? {W:65}     | Jill para Brad... Me ouve...?{W:65} |
+| `st3/r304.dat:s12[17]` | Brad!{W:22} | Brad! {W:22} | Brad!{W:22} |
 | `st3/r304.dat:s12[18]` | {W:60} | ... {W:60} | ...{W:60} |
-| `st3/r304.dat:s12[19]` | {W:23} | Brad! {W:23} | Brad!{W:23} |
-| `st3/r304.dat:s12[20]` | {W:15}{W:60} | {W:15}Droga… Está quebrado. {W:60}    | {W:15}Droga... Está quebrado.{W:60} |
+| `st3/r304.dat:s12[19]` | Brad!{W:23} | Brad! {W:23} | Brad!{W:23} |
+| `st3/r304.dat:s12[20]` | {W:15}Shit! It's broken.{W:100} | {W:15}Droga… Está quebrado. {W:60}    | {W:15}Droga... Está quebrado.{W:60} |
 | `st3/r305.dat:s11[0]` | {OPD:4,f7,1}There's a large iron door —<br>and it won't budge.  | {OPD:4,af,1}Uma enorme porta férrea.<br>Não dá para abrir.       | {OPD:4,f7,1}Há uma grande porta de ferro<br>— e ela não cede. |
 | `st3/r305.dat:s11[1]` | A circular depression.<br>There's a wolf-shaped emblem{BTN}{PAGE}carved inside.  | Um rebaixo circular.{BTN}{PAGE}Há um emblema de lobo<br>gravado dentro.                  | Uma cavidade circular.<br>Há um emblema em forma de{BTN}{PAGE}lobo entalhado dentro. |
 | `st3/r305.dat:s11[2]` | A circular depression.<br>There's an eagle-shaped{BTN}{PAGE}emblem carved inside.  | Um rebaixo circular.{BTN}{PAGE}Há um emblema de águia<br>gravado dentro.                  | Uma cavidade circular.<br>Há um emblema em forma de{BTN}{PAGE}águia entalhado dentro. |
@@ -1271,35 +1271,35 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st3/r309.dat:s11[9]` | The cylinder shaft has been<br>inserted. | O eixo cilíndrico foi<br>inserido.    | O eixo cilíndrico foi<br>inserido. |
 | `st3/r309.dat:s11[10]` | The control panel's busted. | O painel de controle<br>está quebrado.         | O painel de controle está<br>quebrado. |
 | `st3/r309.dat:s11[11]` | There's no need to fiddle<br>with this anymore. | Não e mais necessário<br>mexer nisso.     | Não há mais necessidade de<br>mexer nisto. |
-| `st3/r309.dat:s12[0]` |   | Jill! {W:60} | Jill!{W:60} |
-| `st3/r309.dat:s12[1]` |   | Barry…? Que bom, você<br>está bem. {W:60}   | Barry...? Que bom que você<br>está bem.{W:60} |
-| `st3/r309.dat:s12[2]` |   | Eu ia dizer a mesma coisa,<br>Jill. {W:50}       | Eu ia dizer o mesmo, Jill.{W:50} |
-| `st3/r309.dat:s12[3]` |   | Ouvi um barulho e<br>desci até aqui. {W:70}          | Ouvi um barulho e desci<br>até aqui.{W:70} |
-| `st3/r309.dat:s12[4]` |   | Não esperava me encontrar<br>num lugar assim. {W:70}              | Não esperava vir parar<br>num lugar assim.{W:70} |
-| `st3/r309.dat:s12[5]` |   | Tem ideia do que pode<br>haver lá embaixo? {W:70}            | Faz ideia do que pode<br>haver lá embaixo?{W:70} |
-| `st3/r309.dat:s12[6]` |   | Só há um jeito de<br>saber. {W:60} | Só há um jeito de descobrir.{W:60} |
+| `st3/r309.dat:s12[0]` | Jill!{W:60} | Jill! {W:60} | Jill!{W:60} |
+| `st3/r309.dat:s12[1]` | Barry!? Thank god you're safe.{W:60} | Barry…? Que bom, você<br>está bem. {W:60}   | Barry...? Que bom que você<br>está bem.{W:60} |
+| `st3/r309.dat:s12[2]` | You too, Jill.{W:50} | Eu ia dizer a mesma coisa,<br>Jill. {W:50}       | Eu ia dizer o mesmo, Jill.{W:50} |
+| `st3/r309.dat:s12[3]` | A noise I heard brought me<br>down here, but...{W:70} | Ouvi um barulho e<br>desci até aqui. {W:70}          | Ouvi um barulho e desci<br>até aqui.{W:70} |
+| `st3/r309.dat:s12[4]` | I didn't expect to find a place<br>like this.{W:70} | Não esperava me encontrar<br>num lugar assim. {W:70}              | Não esperava vir parar<br>num lugar assim.{W:70} |
+| `st3/r309.dat:s12[5]` | Have any idea as to what might be<br>at the bottom?{W:70} | Tem ideia do que pode<br>haver lá embaixo? {W:70}            | Faz ideia do que pode<br>haver lá embaixo?{W:70} |
+| `st3/r309.dat:s12[6]` | There's only one way to find out.{W:60} | Só há um jeito de<br>saber. {W:60} | Só há um jeito de descobrir.{W:60} |
 | `st3/r30a.dat:s11[0]` | Enrico is dead.<br>What could he have known? | Enrico morreu.{BTN}{PAGE}Como ele poderia<br>duvidar?  | Enrico está morto.<br>O que será que ele sabia? |
-| `st3/r30a.dat:s12[0]` | `(vazio)` | Enrico?! {W:60} | Enrico?!{W:60} |
-| `st3/r30a.dat:s12[1]` | `(vazio)` | Não se aproxime, Chris. {W:90}   | Não se aproxime, Chris.{W:90} |
-| `st3/r30a.dat:s12[2]` | `(vazio)` | O que aconteceu? {W:50}     | O que aconteceu?{W:50} |
-| `st3/r30a.dat:s12[3]` | `(vazio)` | Traidor! {W:50} | Traidor!{W:50} |
-| `st3/r30a.dat:s12[4]` | `(vazio)` | Enrico, espere! {W:40} | Enrico, espere!{W:40} |
+| `st3/r30a.dat:s12[0]` | Enrico!?{W:60} | Enrico?! {W:60} | Enrico?!{W:60} |
+| `st3/r30a.dat:s12[1]` | Don't come any closer, Chris.{W:90} | Não se aproxime, Chris. {W:90}   | Não se aproxime, Chris.{W:90} |
+| `st3/r30a.dat:s12[2]` | What happened?{W:50} | O que aconteceu? {W:50}     | O que aconteceu?{W:50} |
+| `st3/r30a.dat:s12[3]` | Double-crosser!{W:50} | Traidor! {W:50} | Traidor!{W:50} |
+| `st3/r30a.dat:s12[4]` | Enrico, wait!{W:40} | Enrico, espere! {W:40} | Enrico, espere!{W:40} |
 | `st3/r30a.dat:s12[5]` | Wait, he's holding something. {W:60} | Espere, ele segura algo na<br>mão. {W:60}  | Espere, ele está segurando<br>algo.{W:60} |
-| `st3/r30a.dat:s12[6]` | `(vazio)` | Enrico? {W:20} | Enrico?{W:20} |
-| `st3/r30a.dat:s12[7]` | `(vazio)` | Argh... Umbrella... {W:80}{PAGE}Enrico! {W:40} | Argh... Umbrella...{W:80}{PAGE}Enrico!{W:40} |
-| `st3/r30a.dat:s12[8]` | `(vazio)` | Enrico ? {W:1} | Enrico?{W:35} |
-| `st3/r30a.dat:s12[9]` | `(vazio)` | Traidor...? {W:80} | Traidor...?{W:80} |
+| `st3/r30a.dat:s12[6]` | Enrico!{W:20} | Enrico? {W:20} | Enrico?{W:20} |
+| `st3/r30a.dat:s12[7]` | Umbrella...{W:80} | Argh... Umbrella... {W:80}{PAGE}Enrico! {W:40} | Argh... Umbrella...{W:80}{PAGE}Enrico!{W:40} |
+| `st3/r30a.dat:s12[8]` | Enrico!{W:1} | Enrico ? {W:1} | Enrico?{W:35} |
+| `st3/r30a.dat:s12[9]` | A double-crosser?{W:80} | Traidor...? {W:80} | Traidor...?{W:80} |
 | `st3/r30a.dat:s12[10]` | Killed him with just one shot...{W:80}{PAGE}Who could it be...?{W:85} | Morto com um único tiro...{W:80}{PAGE}Quem poderia ser...?{W:85}         | Morto com um único tiro...{W:80}{PAGE}Quem pode ter sido...?{W:85} |
-| `st3/r30a.dat:s12[11]` | `(vazio)` | E você, Jill? {W:60} | É você, Jill?{W:60} |
-| `st3/r30a.dat:s12[12]` | `(vazio)` | E a voz de Enrico? {W:60}       | É a voz do Enrico?{W:60} |
-| `st3/r30a.dat:s12[13]` | `(vazio)` | Sim. {W:60} | Sim.{W:60} |
-| `st3/r30a.dat:s12[14]` | `(vazio)` | Está vivo… {W:60}     | Você está vivo...{W:60} |
-| `st3/r30a.dat:s12[15]` | `(vazio)` | Pare. {W:60} | Pare.{W:60} |
-| `st3/r30a.dat:s12[16]` | `(vazio)` | Não... por quê...? {W:60}     | Não... por quê...?{W:60} |
-| `st3/r30a.dat:s12[17]` | `(vazio)` | E o fim dos S.T.A.R.S.{W:80}{PAGE}Há um traidor entre nós.{W:75}{PAGE}A Umbrella nos enganou. {W:85}           | É o fim dos S.T.A.R.S.{W:80}{PAGE}Há um traidor entre nós.{W:75}{PAGE}Tudo foi planejado pela<br>Umbrella.{W:85} |
+| `st3/r30a.dat:s12[11]` | Is that you, Jill?{W:60} | E você, Jill? {W:60} | É você, Jill?{W:60} |
+| `st3/r30a.dat:s12[12]` | Is that voice Enrico's?{W:60} | E a voz de Enrico? {W:60}       | É a voz do Enrico?{W:60} |
+| `st3/r30a.dat:s12[13]` | Yeah.{W:60} | Sim. {W:60} | Sim.{W:60} |
+| `st3/r30a.dat:s12[14]` | You're alive!{W:60} | Está vivo… {W:60}     | Você está vivo...{W:60} |
+| `st3/r30a.dat:s12[15]` | Stop.{W:60} | Pare. {W:60} | Pare.{W:60} |
+| `st3/r30a.dat:s12[16]` | No. But why?{W:60} | Não... por quê...? {W:60}     | Não... por quê...?{W:60} |
+| `st3/r30a.dat:s12[17]` | The S.T.A.R.S. are finished.{W:80}{PAGE}Someone is a traitor.{W:75}{PAGE}Umbrella set us up.{W:85} | E o fim dos S.T.A.R.S.{W:80}{PAGE}Há um traidor entre nós.{W:75}{PAGE}A Umbrella nos enganou. {W:85}           | É o fim dos S.T.A.R.S.{W:80}{PAGE}Há um traidor entre nós.{W:75}{PAGE}Tudo foi planejado pela<br>Umbrella.{W:85} |
 | `st3/r30a.dat:s12[19]` | `(vazio)` | ! {W:60} | !{W:60} |
-| `st3/r30a.dat:s12[20]` | `(vazio)` | Enrico! {W:60} | Enrico!{W:60} |
-| `st3/r30a.dat:s12[21]` | `(vazio)` | Um traidor... quem? {W:80} | Um traidor... quem?{W:80} |
+| `st3/r30a.dat:s12[20]` | Enrico!{W:60} | Enrico! {W:60} | Enrico!{W:60} |
+| `st3/r30a.dat:s12[21]` | Traitor? Who?{W:80} | Um traidor... quem? {W:80} | Um traidor... quem?{W:80} |
 | `st3/r30a.dat:s12[22]` | Whoever did this is definitely<br>a professional.{W:85}{PAGE}{W:80} | Quem fez isso é<br>decerto{W:85}{PAGE}um profissional. {W:80} | Quem fez isto certamente é<br>um profissional.{W:85}{PAGE}{W:80} |
 | `st3/r30a.dat:s12[23]` | Wait, he's holding something. {W:60} | Espere, ele segura algo na<br>mão. {W:60}  | Espere, ele está segurando<br>algo.{W:60} |
 | `st3/r30b.dat:s11[0]` | {SE:1,25}The door is locked and won't<br>open.  | {SE:1,25}A porta está trancada.<br>Não é possível abrir.  | {SE:1,25}A porta está trancada e não<br>abre. |
@@ -1318,18 +1318,18 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st3/r311.dat:s11[4]` | “The gate will open when the<br>{X:70}guard dog's desires are{BTN}{PAGE}fulfilled”  | “O portão abrirá quando os<br>{X:70}desejos do cão forem{BTN}{PAGE}atendidos.“           | “O portão abrirá quando os<br>{X:70}desejos do cão de guarda{BTN}{PAGE}forem atendidos” |
 | `st3/r311.dat:s11[5]` | A statue with blue eyes. The<br>inscription reads:{BTN}{PAGE}“The Last Gasps of<br>{X:70}Destruction”  | Estátua com olhos azuis.<br>A inscrição diz:{BTN}{PAGE}“Os últimos espasmos<br>{X:70}destrutivos”          | Uma estátua de olhos azuis.<br>A inscrição diz:{BTN}{PAGE}“Os Últimos Suspiros da<br>{X:70}Destruição” |
 | `st3/r311.dat:s11[6]` | A statue with red eyes. The<br>inscription reads:{BTN}{PAGE}“The War Cry of Revenge”  | Estátua com olhos rubros.<br>A inscrição diz:{BTN}{PAGE}“O grito de guerra da<br>{X:70}vingança”  | Uma estátua de olhos<br>vermelhos. A inscrição diz:{BTN}{PAGE}“O Grito de Guerra da Vingança” |
-| `st3/r311.dat:s12[0]` | {W:47} | Responda. {W:47} | ...alguém responda...{W:47} |
+| `st3/r311.dat:s12[0]` | Someone respond.{W:47} | Responda. {W:47} | ...alguém responda...{W:47} |
 | `st3/r311.dat:s12[1]` | {W:60} | ! {W:60} | !{W:60} |
-| `st3/r311.dat:s12[2]` | {W:19} | Wesker!? {W:19} | Wesker?!{W:19} |
-| `st3/r311.dat:s12[3]` | {W:42} | O monstro algemado... {W:42} | ...monstro acorrentado...{W:42} |
-| `st3/r311.dat:s12[4]` | {W:75} | vá embora... não tente<br>resistir... {W:75}  | ...afaste-se... não tente<br>enfrentá-lo...{W:75} |
-| `st3/r311.dat:s12[5]` | {W:75} | Não entre na floresta fora<br>da mansão. {W:75}              | ...na floresta fora da<br>mansão...{W:75} |
-| `st3/r311.dat:s12[6]` | {W:59} | Responda… Câmbio… {W:59}   | Alguém responda... Câmbio!{W:59} |
-| `st3/r311.dat:s12[7]` | {W:16} | Barry? {W:16} | Barry?{W:16} |
-| `st3/r311.dat:s12[8]` | {W:65} | Um monstro... preso... {W:65} | ...monstro... acorrentado...{W:65} |
-| `st3/r311.dat:s12[9]` | {W:75} | As armas de fogo... são<br>ineficazes… {W:75}   | ...armas... ineficazes...{W:75} |
-| `st3/r311.dat:s12[10]` | {W:115} | Não entre na floresta fora<br>da mansão. {W:115}              | ...fique longe... da floresta<br>fora da mansão...{W:115} |
-| `st3/r311.dat:s12[11]` | {W:60} | Repito, não entre. {W:60}        | ...fique... longe...{W:60} |
+| `st3/r311.dat:s12[2]` | Wesker!?{W:19} | Wesker!? {W:19} | Wesker?!{W:19} |
+| `st3/r311.dat:s12[3]` | The monster in chains...{W:42} | O monstro algemado... {W:42} | ...monstro acorrentado...{W:42} |
+| `st3/r311.dat:s12[4]` | Retreat...do not resist...{W:75} | vá embora... não tente<br>resistir... {W:75}  | ...afaste-se... não tente<br>enfrentá-lo...{W:75} |
+| `st3/r311.dat:s12[5]` | Stay away...the woods outside...<br>The mansion...{W:75} | Não entre na floresta fora<br>da mansão. {W:75}              | ...na floresta fora da<br>mansão...{W:75} |
+| `st3/r311.dat:s12[6]` | Somebody respond! Over!{W:59} | Responda… Câmbio… {W:59}   | Alguém responda... Câmbio!{W:59} |
+| `st3/r311.dat:s12[7]` | Barry?{W:16} | Barry? {W:16} | Barry?{W:16} |
+| `st3/r311.dat:s12[8]` | Monster...in chains...{W:65} | Um monstro... preso... {W:65} | ...monstro... acorrentado...{W:65} |
+| `st3/r311.dat:s12[9]` | Guns...ineffective against it!{W:75} | As armas de fogo... são<br>ineficazes… {W:75}   | ...armas... ineficazes...{W:75} |
+| `st3/r311.dat:s12[10]` | Stay away...the forest outside the<br>mansion.{W:115} | Não entre na floresta fora<br>da mansão. {W:115}              | ...fique longe... da floresta<br>fora da mansão...{W:115} |
+| `st3/r311.dat:s12[11]` | Stay away...{W:60} | Repito, não entre. {W:60}        | ...fique... longe...{W:60} |
 | `st3/r311.dat:s12[12]` | {W:60} | ... {W:60} | ...{W:60} |
 | `st3/r312.dat:s11[0]` | There's something written in<br>this indentation:{BTN}{PAGE}“When the wind sweeps across<br>{X:70}the earth, stars will shine in{BTN}{PAGE}the heavens” | Há algo escrito<br>nesta cavidade:{BTN}{PAGE}“Quando o vento varrer a<br>{X:70}Terra, as estrelas brilharão{BTN}{PAGE}no firmamento.”  | Há algo escrito nesta<br>cavidade:{BTN}{PAGE}“Quando o vento varrer a<br>{X:70}terra, estrelas brilharão{BTN}{PAGE}nos céus” |
 | `st3/r312.dat:s11[1]` | Crest(s) are fitted. | Símbolo(s) está-estão no<br>lugar.  | Brasão/Brasões encaixado(s). |
@@ -1353,26 +1353,26 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st3/r315.dat:s11[4]` | Inside the coffin is a skeleton.{BTN}{PAGE}Wait, there's something else... | Há um esqueleto no caixão.{BTN}{PAGE}Espere, tem mais alguma coisa...        | Há um esqueleto dentro do<br>caixão.{BTN}{PAGE}Espere, há mais alguma<br>coisa... |
 | `st3/r315.dat:s11[5]` | Inside the coffin is a skeleton. | Há um esqueleto no<br>caixão.  | Há um esqueleto dentro do<br>caixão. |
 | `st3/r315.dat:s11[6]` | {CENTER}...mo...ther... {W:90} | {CENTER}...ma...man... {W:90} | {CENTER}...ma...mãe...{W:90} |
-| `st3/r315.dat:s12[0]` | `(vazio)` | Você está muito mal… {W:40}  | Você é um belo desastre...{W:40} |
-| `st3/r315.dat:s12[1]` | `(vazio)` | Chris! Entre na ação! {W:45} | Chris! Entre na luta!{W:45} |
-| `st3/r315.dat:s12[2]` | `(vazio)` | Vou explorar esta área<br>um pouco mais. {W:110}      | Vou investigar esta área<br>um pouco mais.{W:110} |
-| `st3/r315.dat:s12[3]` | `(vazio)` | Você está viva……? {W:30} | Você está viva...?{W:30} |
-| `st3/r315.dat:s12[4]` | `(vazio)` | Fiquei preocupado, achei<br>que você estava... {W:70} | Fiquei preocupado, achei<br>que você estivesse...{W:70} |
-| `st3/r315.dat:s12[5]` | `(vazio)` | Jill! {W:20} | Jill!{W:20} |
-| `st3/r315.dat:s12[6]` | `(vazio)` | Jill, dê meu revólver!<br>{W:32} | Jill, me dê minha arma!{W:32} |
-| `st3/r315.dat:s12[7]` | `(vazio)` | Fale… {W:50}   | Fale...{W:50} |
-| `st3/r315.dat:s12[8]` | `(vazio)` | Calma! {W:20} | Calma!{W:20} |
-| `st3/r315.dat:s12[9]` | `(vazio)` | Eu não queria. {W:30}{PAGE}Acredite, posso<br>explicar tudo… {W:30}          | Eu não queria.{W:30}{PAGE}Acredite, eu posso<br>explicar tudo...{W:30} |
-| `st3/r315.dat:s12[10]` | `(vazio)` | Pare de mentir! {W:40} | Pare de mentir!{W:40} |
-| `st3/r315.dat:s12[11]` | `(vazio)` | Não é hora de conversar…<br>{W:40}        | Não há tempo para conversar!{W:40} |
-| `st3/r315.dat:s12[12]` | `(vazio)` | Valeu, Jill. {W:21} | Obrigado, Jill.{W:21} |
-| `st3/r315.dat:s12[13]` | `(vazio)` | Não posso fazer isso. {W:40}    | Não posso fazer isso.{W:40} |
-| `st3/r315.dat:s12[14]` | `(vazio)` | Jill! {W:20} | Jill!{W:20} |
-| `st3/r315.dat:s12[15]` | `(vazio)` | Deixe este lugar comigo e<br>continue em frente. {W:75}              | Deixe este lugar comigo e<br>siga em frente.{W:75} |
+| `st3/r315.dat:s12[0]` | You're a bit of a mess up!{W:40} | Você está muito mal… {W:40}  | Você é um belo desastre...{W:40} |
+| `st3/r315.dat:s12[1]` | Chris! Take a piece of the action!{W:45} | Chris! Entre na ação! {W:45} | Chris! Entre na luta!{W:45} |
+| `st3/r315.dat:s12[2]` | I'll investigate this area<br>a little further.{W:110} | Vou explorar esta área<br>um pouco mais. {W:110}      | Vou investigar esta área<br>um pouco mais.{W:110} |
+| `st3/r315.dat:s12[3]` | You're alive!{W:30} | Você está viva……? {W:30} | Você está viva...?{W:30} |
+| `st3/r315.dat:s12[4]` | I was worried because I thought<br>you were...{W:70} | Fiquei preocupado, achei<br>que você estava... {W:70} | Fiquei preocupado, achei<br>que você estivesse...{W:70} |
+| `st3/r315.dat:s12[5]` | Jill!{W:20} | Jill! {W:20} | Jill!{W:20} |
+| `st3/r315.dat:s12[6]` | Jill, hand me my gun!{W:32} | Jill, dê meu revólver!<br>{W:32} | Jill, me dê minha arma!{W:32} |
+| `st3/r315.dat:s12[7]` | Start talking!{W:50} | Fale… {W:50}   | Fale...{W:50} |
+| `st3/r315.dat:s12[8]` | Calm down!{W:20} | Calma! {W:20} | Calma!{W:20} |
+| `st3/r315.dat:s12[9]` | I didn't want to do it.<br>Believe me, I can explain!{W:60} | Eu não queria. {W:30}{PAGE}Acredite, posso<br>explicar tudo… {W:30}          | Eu não queria.{W:30}{PAGE}Acredite, eu posso<br>explicar tudo...{W:30} |
+| `st3/r315.dat:s12[10]` | Don't lie to me!{W:40} | Pare de mentir! {W:40} | Pare de mentir!{W:40} |
+| `st3/r315.dat:s12[11]` | No time to talk!{W:40} | Não é hora de conversar…<br>{W:40}        | Não há tempo para conversar!{W:40} |
+| `st3/r315.dat:s12[12]` | Thanks, Jill.{W:21} | Valeu, Jill. {W:21} | Obrigado, Jill.{W:21} |
+| `st3/r315.dat:s12[13]` | I can't do that.{W:40} | Não posso fazer isso. {W:40}    | Não posso fazer isso.{W:40} |
+| `st3/r315.dat:s12[14]` | Jill!{W:20} | Jill! {W:20} | Jill!{W:20} |
+| `st3/r315.dat:s12[15]` | Leave this place up to me and go<br>on ahead.{W:75} | Deixe este lugar comigo e<br>continue em frente. {W:75}              | Deixe este lugar comigo e<br>siga em frente.{W:75} |
 | `st3/r315.dat:s12[16]` | `(vazio)` | Arrrggghhh! {W:60} | Arrrggghhh!{W:60} |
-| `st3/r315.dat:s12[17]` | `(vazio)` | Barry!!! {W:25} | Barry!!!{W:25} |
-| `st3/r315.dat:s12[18]` | `(vazio)` | Não acho que essa<br>coisa esteja morta. {W:60}       | Não acho que essa coisa<br>esteja morta.{W:60} |
-| `st3/r315.dat:s12[19]` | `(vazio)` | OK {W:23} | Certo.{W:23} |
+| `st3/r315.dat:s12[17]` | Barry!{W:25} | Barry!!! {W:25} | Barry!!!{W:25} |
+| `st3/r315.dat:s12[18]` | I don't believe that thing's really<br>dead.{W:60} | Não acho que essa<br>coisa esteja morta. {W:60}       | Não acho que essa coisa<br>esteja morta.{W:60} |
+| `st3/r315.dat:s12[19]` | OK.{W:23} | OK {W:23} | Certo.{W:23} |
 | `st3/r315.dat:s12[24]` | {OP2:0}Give the gun back to Barry?<br>{YESNO} | {OP2:0}Devolver arma a Barry?<br>{YESNO}  | {OP2:0}Devolver a arma ao Barry?<br>{YESNO} |
 | `st3/r316.dat:s11[0]` | A garbage compactor.<br>There's a switch.{BTN}{PAGE}Press it?{YESNO} | Um compactador de lixo.{BTN}{PAGE}Há um interruptor.<br>Apertar?{YESNO}                 | Um compactador de lixo.<br>Há um interruptor.{BTN}{PAGE}Apertar?{YESNO} |
 | `st3/r316.dat:s11[1]` | There's an elevator switch.<br>Press it?{YESNO} | Há um interruptor do elevador.<br>Apertar?{YESNO}                     | Há um botão do elevador.<br>Apertar?{YESNO} |
@@ -1383,14 +1383,14 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st3/r316.dat:s11[6]` | There's no way back.{BTN}{PAGE}Barry...why... | Não dá para voltar.{BTN}{PAGE}Barry... por quê...                 | Não há como voltar.{BTN}{PAGE}Barry... por quê... |
 | `st3/r316.dat:s11[7]` | Better have a look around... | Melhor verificar os<br>arredores...         | Melhor dar uma olhada por<br>aqui... |
 | `st3/r316.dat:s11[8]` | There's no need to play with<br>this anymore. | Não precisa mais mexer<br>nisso.                 | Não há mais necessidade de<br>mexer nisto. |
-| `st3/r316.dat:s12[0]` |   | Que diabos é esse<br>barulho…? {W:60}                   | Que diabos é esse barulho...?{W:60} |
-| `st3/r316.dat:s12[1]` |   | Talvez seja alguém. {W:60}        | Pode ser alguém.{W:60} |
-| `st3/r316.dat:s12[2]` |   | Jill, vá ver. {W:60} | Jill, vá verificar.{W:60} |
-| `st3/r316.dat:s12[3]` |   | Já tivemos surpresas<br>demais por hoje. {W:60}              | Já tivemos surpresas<br>demais por hoje.{W:60} |
-| `st3/r316.dat:s12[4]` |   | Vou ficar aqui e garantir<br>o caminho da saída{W:60}{PAGE}por precaução. {W:30}       | Vou ficar aqui e garantir<br>nossa rota de fuga,{W:60}{PAGE}por precaução.{W:30} |
-| `st3/r316.dat:s12[5]` |   | Tá. {W:40} | Certo.{W:40} |
-| `st3/r316.dat:s12[6]` |   | Vou ficar aqui e garantir<br>o caminho da saída. {W:80}           | Vou ficar aqui e garantir<br>nossa rota de fuga.{W:80} |
-| `st3/r316.dat:s12[7]` |   | Barry ! {W:40} | Barry!{W:40} |
+| `st3/r316.dat:s12[0]` | What the hell is that sound?{W:60} | Que diabos é esse<br>barulho…? {W:60}                   | Que diabos é esse barulho...?{W:60} |
+| `st3/r316.dat:s12[1]` | It could be a person.{W:60} | Talvez seja alguém. {W:60}        | Pode ser alguém.{W:60} |
+| `st3/r316.dat:s12[2]` | Jill, go check it out.{W:60} | Jill, vá ver. {W:60} | Jill, vá verificar.{W:60} |
+| `st3/r316.dat:s12[3]` | We had enough surprises for one day.{W:60} | Já tivemos surpresas<br>demais por hoje. {W:60}              | Já tivemos surpresas<br>demais por hoje.{W:60} |
+| `st3/r316.dat:s12[4]` | I'll stay here and secure our escape<br>route in case something happens.{W:90} | Vou ficar aqui e garantir<br>o caminho da saída{W:60}{PAGE}por precaução. {W:30}       | Vou ficar aqui e garantir<br>nossa rota de fuga,{W:60}{PAGE}por precaução.{W:30} |
+| `st3/r316.dat:s12[5]` | OK.{W:40} | Tá. {W:40} | Certo.{W:40} |
+| `st3/r316.dat:s12[6]` | I'll stay and secure our escape route.{W:80} | Vou ficar aqui e garantir<br>o caminho da saída. {W:80}           | Vou ficar aqui e garantir<br>nossa rota de fuga.{W:80} |
+| `st3/r316.dat:s12[7]` | Barry!{W:40} | Barry ! {W:40} | Barry!{W:40} |
 | `st3/r317.dat:s11[0]` | {SE:1,25}The door is locked. | {SE:1,25}A porta esta trancada.     | {SE:1,25}A porta está trancada. |
 | `st3/r317.dat:s11[1]` | The barrels are full of<br>gunpowder.{BTN}{PAGE}But it's so damp here that<br>they're probably of no use. | Os barris estão cheios de<br>pólvora.{BTN}{PAGE}Mas está tão úmido aqui que<br>provavelmente não servem.                         | Os barris estão cheios de<br>pólvora.{BTN}{PAGE}Mas está tão úmido aqui que<br>ela provavelmente não serve. |
 | `st3/r317.dat:s11[2]` | Some kind of mechanical hook.{BTN}{PAGE}It looks like the door will<br>unlock if you put something{BTN}{PAGE}special on it. | Uma espécie de gancho<br>mecânico.{BTN}{PAGE}A porta deve destrancar se<br>você colocar algo especial{BTN}{PAGE}nele.                   | Algum tipo de gancho<br>mecânico.{BTN}{PAGE}A porta deve destrancar se<br>você colocar algo especial{BTN}{PAGE}nele. |
@@ -1455,52 +1455,52 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st4/r405.dat:s11[2]` | Newspapers lie scattered<br>about.{BTN}{PAGE}They all seem to contain<br>articles about S.T.A.R.S. | Jornais espalhados.{BTN}{PAGE}Todos falam dos<br>S.T.A.R.S.                     | Há jornais espalhados pelo<br>chão.{BTN}{PAGE}Todos parecem trazer artigos<br>sobre os S.T.A.R.S. |
 | `st4/r405.dat:s11[3]` | There's a hole in the wall<br>here. | Há um buraco na parede.      | Há um buraco na parede aqui. |
 | `st4/r405.dat:s11[4]` | A map of the Residence.<br>Take it?{YESNO} | Há um mapa da residência.<br>Pegar?{YESNO}  | Um mapa da Residência.<br>Pegar?{YESNO} |
-| `st4/r405.dat:s12[0]` |   | Wesker...? {W:40} | Wesker...?{W:40} |
-| `st4/r405.dat:s12[1]` |   | Chris… Está vivo. {W:60}     | Chris... Você está vivo.{W:60} |
-| `st4/r405.dat:s12[2]` |   | Eu ia dizer a mesma coisa. {W:60}      | Eu ia dizer a mesma coisa.{W:60} |
-| `st4/r405.dat:s12[3]` |   | Onde está Jill? Pensei que<br>estivesse com ela. {W:60}    | Onde está a Jill? Pensei que<br>estivesse com ela.{W:60} |
-| `st4/r405.dat:s12[4]` |   | Sim... Eu sei...{W:40}{PAGE}Nós nos separamos. {W:80}       | É... Pois é...{W:40}{PAGE}Nós nos separamos.{W:80} |
-| `st4/r405.dat:s12[5]` |   | Entendo... {W:40} | Entendo...{W:40} |
-| `st4/r405.dat:s12[6]` |   | Temos que sair daqui antes de<br>virar comida de zumbi. {W:80}                | Temos que sair daqui antes<br>de virar comida de zumbi.{W:80} |
-| `st4/r405.dat:s12[7]` |   | Alguma sugestão, Wesker? {W:60}  | Alguma sugestão, Wesker?{W:60} |
-| `st4/r405.dat:s12[8]` |   | Precisamos retomar o<br>controle da situação. {W:100}  | Precisamos retomar o<br>controle da situação.{W:100} |
-| `st4/r405.dat:s12[9]` |   | Ainda deve haver áreas para<br>explorar na outra mansão. {W:80}    | Ainda deve haver áreas para<br>explorar na outra mansão.{W:80} |
-| `st4/r405.dat:s12[10]` |   | Chris, quero que você<br>investigue de novo. {W:60}      | Chris, quero que investigue<br>lá mais uma vez.{W:60} |
-| `st4/r405.dat:s12[11]` |   | Vou continuar examinando<br>esta área. {W:40}      | Vou continuar investigando<br>esta área.{W:40} |
-| `st4/r405.dat:s12[12]` |   | Tá. {W:60} | Pode deixar.{W:60} |
-| `st4/r405.dat:s12[13]` |   | Não… Isso não fazia parte<br>do acordo… {W:60}             | Não... Isso não fazia parte<br>do nosso acordo...{W:60} |
-| `st4/r405.dat:s12[15]` |   | Mas você não precisava<br>eliminar os S.T.A.R.S… {W:60}      | Mas não precisava destruir<br>os S.T.A.R.S...{W:60} |
-| `st4/r405.dat:s12[17]` |   | E a minha Família?{W:60} | E a minha família?{W:60} |
-| `st4/r405.dat:s12[19]` |   | Se eu jogar minhas cartas direito.{W:60} | Se eu jogar minhas<br>cartas direito...{W:60} |
-| `st4/r405.dat:s12[20]` |   | Wesker! {W:40} | Wesker!{W:40} |
-| `st4/r405.dat:s12[21]` |   | Jill… Você está bem… {W:60}  | Jill... Você está bem...{W:60} |
-| `st4/r405.dat:s12[22]` |   | Eu ia dizer a mesma<br>coisa… {W:60}       | Eu ia dizer a mesma coisa...{W:60} |
+| `st4/r405.dat:s12[0]` | Wesker?{W:40} | Wesker...? {W:40} | Wesker...?{W:40} |
+| `st4/r405.dat:s12[1]` | Chris! You're alive.{W:60} | Chris… Está vivo. {W:60}     | Chris... Você está vivo.{W:60} |
+| `st4/r405.dat:s12[2]` | My words exactly.{W:60} | Eu ia dizer a mesma coisa. {W:60}      | Eu ia dizer a mesma coisa.{W:60} |
+| `st4/r405.dat:s12[3]` | Where's Jill?<br>Thought you were with her?{W:60} | Onde está Jill? Pensei que<br>estivesse com ela. {W:60}    | Onde está a Jill? Pensei que<br>estivesse com ela.{W:60} |
+| `st4/r405.dat:s12[4]` | Yeah, I know.{W:40}{PAGE}We got separated.{W:80} | Sim... Eu sei...{W:40}{PAGE}Nós nos separamos. {W:80}       | É... Pois é...{W:40}{PAGE}Nós nos separamos.{W:80} |
+| `st4/r405.dat:s12[5]` | I see.{W:40} | Entendo... {W:40} | Entendo...{W:40} |
+| `st4/r405.dat:s12[6]` | Anyway we better find a way out of here<br>before we turn into zombie food.{W:80} | Temos que sair daqui antes de<br>virar comida de zumbi. {W:80}                | Temos que sair daqui antes<br>de virar comida de zumbi.{W:80} |
+| `st4/r405.dat:s12[7]` | Got any suggestions, Wesker?{W:60} | Alguma sugestão, Wesker? {W:60}  | Alguma sugestão, Wesker?{W:60} |
+| `st4/r405.dat:s12[8]` | We should get a better grip on<br>the situation.{W:100} | Precisamos retomar o<br>controle da situação. {W:100}  | Precisamos retomar o<br>controle da situação.{W:100} |
+| `st4/r405.dat:s12[9]` | There must be areas still to be explored<br>in that other mansion.{W:80} | Ainda deve haver áreas para<br>explorar na outra mansão. {W:80}    | Ainda deve haver áreas para<br>explorar na outra mansão.{W:80} |
+| `st4/r405.dat:s12[10]` | Chris, I want you to check them out<br>one more time.{W:60} | Chris, quero que você<br>investigue de novo. {W:60}      | Chris, quero que investigue<br>lá mais uma vez.{W:60} |
+| `st4/r405.dat:s12[11]` | I'll continue my investigation here.{W:40} | Vou continuar examinando<br>esta área. {W:40}      | Vou continuar investigando<br>esta área.{W:40} |
+| `st4/r405.dat:s12[12]` | Sure thing.{W:60} | Tá. {W:60} | Pode deixar.{W:60} |
+| `st4/r405.dat:s12[13]` | No! That wasn't part of our deal!{W:60} | Não… Isso não fazia parte<br>do acordo… {W:60}             | Não... Isso não fazia parte<br>do nosso acordo...{W:60} |
+| `st4/r405.dat:s12[15]` | But, it's not necessary to destroy<br>S.T.A.R.S.!{W:60} | Mas você não precisava<br>eliminar os S.T.A.R.S… {W:60}      | Mas não precisava destruir<br>os S.T.A.R.S...{W:60} |
+| `st4/r405.dat:s12[17]` | What about my family!?{W:60} | E a minha Família?{W:60} | E a minha família?{W:60} |
+| `st4/r405.dat:s12[19]` | If I play my cards right.{W:60} | Se eu jogar minhas cartas direito.{W:60} | Se eu jogar minhas<br>cartas direito...{W:60} |
+| `st4/r405.dat:s12[20]` | Wesker!{W:40} | Wesker! {W:40} | Wesker!{W:40} |
+| `st4/r405.dat:s12[21]` | Jill! So you're safe!{W:60} | Jill… Você está bem… {W:60}  | Jill... Você está bem...{W:60} |
+| `st4/r405.dat:s12[22]` | That's what I was going to say!{W:60} | Eu ia dizer a mesma<br>coisa… {W:60}       | Eu ia dizer a mesma coisa...{W:60} |
 | `st4/r405.dat:s12[23]` |   | Onde você estava…?{W:30}{PAGE}Você sumiu sem avisar. {W:60}           | Onde você estava...?{W:30}{PAGE}Você sumiu de repente.{W:60} |
-| `st4/r405.dat:s12[24]` |   | Desculpe. Tive que me<br>proteger das criaturas. {W:80}   | Desculpe. Tive que me<br>proteger daquelas criaturas.{W:80} |
-| `st4/r405.dat:s12[25]` |   | Entendo.{W:40}{PAGE}Que bom te<br>ver são e salvo. {W:60} | Entendo.{W:40}{PAGE}Que bom ver você<br>são e salvo.{W:60} |
-| `st4/r405.dat:s12[26]` |   | Você percebeu? {W:40}   | Você percebeu?{W:40} |
-| `st4/r405.dat:s12[27]` |   | Barry anda um pouco<br>estranho. {W:60} | Barry anda um pouco<br>estranho.{W:60} |
-| `st4/r405.dat:s12[28]` |   | Agora que você falou... {W:60}     | Agora que você falou...{W:60} |
-| `st4/r405.dat:s12[29]` |   | Vou ficar de olho nele. {W:20}        | Vou ficar de olho nele.{W:20} |
-| `st4/r405.dat:s12[30]` |   | E normal, considerando<br>as circunstâncias.{W:60}{PAGE}Esta não é uma operação<br>de rotina. {W:60}         | É normal, considerando<br>as circunstâncias.{W:60}{PAGE}Esta não é uma operação<br>de rotina.{W:60} |
-| `st4/r405.dat:s12[31]` |   | Jill, nosso principal objetivo<br>é sair daqui… {W:60}              | Jill, nossa prioridade é<br>sair daqui...{W:60} |
-| `st4/r405.dat:s12[32]` |   | Eu concordo. {W:40}      | Eu concordo.{W:40} |
-| `st4/r405.dat:s12[33]` |   | Ainda há salas da mansão<br>trancadas que não pudemos{W:60}{PAGE}explorar.{W:40}{PAGE}Tentei encontrar um<br>jeito de... {W:60}                       | Ainda há salas trancadas na<br>mansão em que não pudemos{W:60}{PAGE}entrar.{W:40}{PAGE}Estive procurando um<br>jeito de...{W:60} |
-| `st4/r405.dat:s12[34]` |   | Ok, se houver algo, eu<br>volto para a outra mansão. {W:60}            | Certo. Se eu achar algo,<br>volto para a outra mansão.{W:60} |
-| `st4/r405.dat:s12[35]` |   | Conto com você. {W:60}    | Conto com você.{W:60} |
+| `st4/r405.dat:s12[24]` | I apologize. {W:35}{PAGE}It was all I could do to protect myself against those<br>strange creatures.{W:80} | Desculpe. Tive que me<br>proteger das criaturas. {W:80}   | Desculpe. Tive que me<br>proteger daquelas criaturas.{W:80} |
+| `st4/r405.dat:s12[25]` | I understand. Anyway,{W:40}{PAGE}it's good that you're safe.{W:60} | Entendo.{W:40}{PAGE}Que bom te<br>ver são e salvo. {W:60} | Entendo.{W:40}{PAGE}Que bom ver você<br>são e salvo.{W:60} |
+| `st4/r405.dat:s12[26]` | Did you notice?{W:40} | Você percebeu? {W:40}   | Você percebeu?{W:40} |
+| `st4/r405.dat:s12[27]` | Barry, he sounded a little flaky.{W:60} | Barry anda um pouco<br>estranho. {W:60} | Barry anda um pouco<br>estranho.{W:60} |
+| `st4/r405.dat:s12[28]` | Now that you mention it, yeah.{W:60} | Agora que você falou... {W:60}     | Agora que você falou...{W:60} |
+| `st4/r405.dat:s12[29]` | I'll keep a close eye.{W:20} | Vou ficar de olho nele. {W:20}        | Vou ficar de olho nele.{W:20} |
+| `st4/r405.dat:s12[30]` | Maybe it's quite natural under<br>these circumstances.{W:60}{PAGE}It's not really our standard operation.{W:60} | E normal, considerando<br>as circunstâncias.{W:60}{PAGE}Esta não é uma operação<br>de rotina. {W:60}         | É normal, considerando<br>as circunstâncias.{W:60}{PAGE}Esta não é uma operação<br>de rotina.{W:60} |
+| `st4/r405.dat:s12[31]` | Jill our first priority is to get out of here!{W:60} | Jill, nosso principal objetivo<br>é sair daqui… {W:60}              | Jill, nossa prioridade é<br>sair daqui...{W:60} |
+| `st4/r405.dat:s12[32]` | I agree.{W:40} | Eu concordo. {W:40}      | Eu concordo.{W:40} |
+| `st4/r405.dat:s12[33]` | There are still rooms in that mansion we<br>can't get into because they're locked up.{W:100}{PAGE}I have been looking for ways to—{W:60} | Ainda há salas da mansão<br>trancadas que não pudemos{W:60}{PAGE}explorar.{W:40}{PAGE}Tentei encontrar um<br>jeito de... {W:60}                       | Ainda há salas trancadas na<br>mansão em que não pudemos{W:60}{PAGE}entrar.{W:40}{PAGE}Estive procurando um<br>jeito de...{W:60} |
+| `st4/r405.dat:s12[34]` | OK, if there's anything I'll go back to<br>the other mansion.{W:70} | Ok, se houver algo, eu<br>volto para a outra mansão. {W:60}            | Certo. Se eu achar algo,<br>volto para a outra mansão.{W:60} |
+| `st4/r405.dat:s12[35]` | I'm counting on you.{W:60} | Conto com você. {W:60}    | Conto com você.{W:60} |
 | `st4/r406.dat:s11[0]` | There's a ladder here.<br>Climb down?{YESNO} | Há uma escada.<br>Descer?{YESNO}           | Há uma escada aqui.<br>Descer?{YESNO} |
 | `st4/r406.dat:s11[1]` | This shirt is soaked in blood. | Camisa coberta de<br>sangue.           | Esta camisa está ensopada<br>de sangue. |
 | `st4/r406.dat:s11[2]` | There's nothing special. | Não há nada especial.      | Não há nada de especial. |
 | `st4/r406.dat:s11[3]` | Old newspapers and magazines<br>lie on top of the bed.{BTN}{PAGE}Someone appears to have<br>vomited blood on some of{BTN}{PAGE}the newspapers. | Jornais e revistas velhos<br>estão sobre a cama.{BTN}{PAGE}Parece que alguém vomitou<br>sangue sobre alguns jornais.              | Há jornais e revistas velhos<br>em cima da cama.{BTN}{PAGE}Parece que alguém vomitou<br>sangue em alguns jornais. |
-| `st4/r406.dat:s12[0]` |   | Jill! {W:40} | Jill!{W:40} |
-| `st4/r406.dat:s12[1]` |   | Barry, ouvi alguém<br>falar... {W:60} | Barry, ouvi alguém<br>falando...{W:60} |
-| `st4/r406.dat:s12[2]` |   | Ah, você ouviu. {W:60} | Ah, você ouviu.{W:60} |
-| `st4/r406.dat:s12[3]` |   | Acho que é a idade.{W:60}{PAGE}Peguei o mau hábito de<br>falar sozinho. {W:80}                     | Deve ser a idade.{W:60}{PAGE}Peguei o mau hábito de<br>falar sozinho.{W:80} |
-| `st4/r406.dat:s12[4]` |   | Fala sozinho? Está bem?{W:85}{PAGE}O que há com você? {W:60} | Falando sozinho? Tudo bem?{W:85}{PAGE}O que deu em você?{W:60} |
-| `st4/r406.dat:s12[5]` |   | Te preocupo? Não<br>se preocupe.{W:60}{PAGE}Estou bem… {W:40}       | Deixei você preocupada?<br>Não se preocupe.{W:60}{PAGE}Estou bem...{W:40} |
-| `st4/r406.dat:s12[6]` |   | Esta mansão me deixa<br>nervoso. {W:80}               | Esta mansão está acabando<br>com os meus nervos.{W:80} |
-| `st4/r406.dat:s12[7]` |   | Bem, vou dar uma volta...<br>e tomar um ar. {W:60}        | Bom, vou dar uma volta...<br>e tomar um ar.{W:60} |
-| `st4/r406.dat:s12[8]` |   | Não se preocupe!{W:30}{PAGE}Só vou tomar um ar...{W:80}{PAGE}Talvez eu até possa<br>matar alguns monstros. {W:60} | Não se preocupe!{W:30}{PAGE}Só vou tomar um ar...{W:80}{PAGE}Quem sabe eu não acabo<br>com alguns monstros.{W:60} |
+| `st4/r406.dat:s12[0]` | Jill!{W:40} | Jill! {W:40} | Jill!{W:40} |
+| `st4/r406.dat:s12[1]` | Barry, I heard someone talking...{W:60} | Barry, ouvi alguém<br>falar... {W:60} | Barry, ouvi alguém<br>falando...{W:60} |
+| `st4/r406.dat:s12[2]` | Oh, you heard.{W:60} | Ah, você ouviu. {W:60} | Ah, você ouviu.{W:60} |
+| `st4/r406.dat:s12[3]` | I think age is starting to take its toll.{W:60}{PAGE}Talking to my self is becoming a bad habit.{W:80} | Acho que é a idade.{W:60}{PAGE}Peguei o mau hábito de<br>falar sozinho. {W:80}                     | Deve ser a idade.{W:60}{PAGE}Peguei o mau hábito de<br>falar sozinho.{W:80} |
+| `st4/r406.dat:s12[4]` | Talking to yourself? You alright?{W:85}{PAGE}What's gotten into you?{W:60} | Fala sozinho? Está bem?{W:85}{PAGE}O que há com você? {W:60} | Falando sozinho? Tudo bem?{W:85}{PAGE}O que deu em você?{W:60} |
+| `st4/r406.dat:s12[5]` | I'm getting you worried aren't I?{W:60}{PAGE}But don't. I'm alright!{W:40} | Te preocupo? Não<br>se preocupe.{W:60}{PAGE}Estou bem… {W:40}       | Deixei você preocupada?<br>Não se preocupe.{W:60}{PAGE}Estou bem...{W:40} |
+| `st4/r406.dat:s12[6]` | I guess this creepy mansion has gotten<br>to my nerves.{W:80} | Esta mansão me deixa<br>nervoso. {W:80}               | Esta mansão está acabando<br>com os meus nervos.{W:80} |
+| `st4/r406.dat:s12[7]` | Anyway, I think I'll go outside and<br>get some fresh air for a change.{W:75} | Bem, vou dar uma volta...<br>e tomar um ar. {W:60}        | Bom, vou dar uma volta...<br>e tomar um ar.{W:60} |
+| `st4/r406.dat:s12[8]` | Don't worry!{W:30}{PAGE}I'm just going to get some fresh air.{W:65}{PAGE}If I'm lucky, I'll get to waste some<br>monsters along the way.{W:60} | Não se preocupe!{W:30}{PAGE}Só vou tomar um ar...{W:80}{PAGE}Talvez eu até possa<br>matar alguns monstros. {W:60} | Não se preocupe!{W:30}{PAGE}Só vou tomar um ar...{W:80}{PAGE}Quem sabe eu não acabo<br>com alguns monstros.{W:60} |
 | `st4/r407.dat:s11[0]` | Water is leaking from the<br>tank. | Tanque<br>vazando.        | Há água vazando do<br>reservatório. |
 | `st4/r407.dat:s11[1]` | There's nothing particularly<br>interesting here. | Não há nada de especial<br>aqui.                        | Não há nada de muito<br>interessante aqui. |
 | `st4/r407.dat:s11[2]` | Water drips from the sink.<br>Perhaps the valve is broken. | A pia pinga.<br>Talvez esteja quebrada.           | A pia está pingando. Talvez<br>o registro esteja quebrado. |
@@ -1512,22 +1512,22 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st4/r408.dat:s11[5]` | Old award certificates line<br>the shelf.{BTN}{PAGE}Most of them are from the<br>city or the army.  | Diplomas e condecorações<br>antigos cobrem a prateleira.{BTN}{PAGE}A maioria veio da cidade<br>ou do exército.                   | Certificados e prêmios antigos<br>ocupam a prateleira.{BTN}{PAGE}A maioria é da prefeitura<br>ou do exército. |
 | `st4/r408.dat:s11[6]` | An assortment of old test<br>tubes and flasks. | Recipientes velhos e tubos de<br>ensaio.  | Vários tubos de ensaio e<br>frascos antigos. |
 | `st4/r408.dat:s11[7]` | {SE:1,25}It's blocked from the other<br>side. | {SE:1,25}A porta está trancada pelo<br>outro lado.  | {SE:1,25}Está bloqueada pelo<br>outro lado. |
-| `st4/r408.dat:s12[0]` |   | Ah… Você me assustou… {W:60}    | Ah... Você me assustou...{W:60} |
-| `st4/r408.dat:s12[1]` |   | Sim, essa coisa morreu.{W:90}{PAGE}Mas...{W:70}{PAGE}Richard...{W:140}{PAGE}ele... morreu. {W:90}         | É, aquela coisa já era.{W:90}{PAGE}Mas...{W:70}{PAGE}O Richard...{W:140}{PAGE}ele... morreu.{W:90} |
+| `st4/r408.dat:s12[0]` | Oh! You scared me!{W:60} | Ah… Você me assustou… {W:60}    | Ah... Você me assustou...{W:60} |
+| `st4/r408.dat:s12[1]` | Yeah, it's dead.{W:90}{PAGE}But {W:70}{PAGE}Richard...{W:75}{PAGE}he's...gone.{W:100} | Sim, essa coisa morreu.{W:90}{PAGE}Mas...{W:70}{PAGE}Richard...{W:140}{PAGE}ele... morreu. {W:90}         | É, aquela coisa já era.{W:90}{PAGE}Mas...{W:70}{PAGE}O Richard...{W:140}{PAGE}ele... morreu.{W:90} |
 | `st4/r408.dat:s12[2]` |   | ! {W:60} | !{W:60} |
-| `st4/r408.dat:s12[3]` |   | Sinto muito... {W:60}     | Sinto muito...{W:60} |
-| `st4/r408.dat:s12[4]` |   | A culpa é minha.{W:60}{PAGE}Eu devia ter tomado mais<br>cuidado com ele... {W:80} | A culpa é minha.{W:60}{PAGE}Eu devia ter cuidado<br>melhor dele...{W:80} |
-| `st4/r408.dat:s12[5]` |   | Encontrei uma farmácia. Acho<br>que posso achar algo útil lá.{W:80}{PAGE}Alguma coisa útil.{W:40}{PAGE}Estarei lá. {W:60}       | Achei uma sala com remédios.<br>Talvez eu encontre{W:80}{PAGE}algo útil por lá.{W:40}{PAGE}Vou ficar lá dentro.{W:60} |
-| `st4/r408.dat:s12[6]` |   | Que bom que você está bem. {W:60}   | Que bom que você está bem.{W:60} |
-| `st4/r408.dat:s12[7]` |   | Chris… Você está bem? {W:40} | Chris... Você está bem?{W:40} |
-| `st4/r408.dat:s12[8]` |   | Isso é cortar o mal<br>pela raiz.{W:100}{PAGE}Eu te devo uma. {W:60}                                     | Isso é cortar o mal<br>pela raiz.{W:100}{PAGE}Eu te devo uma.{W:60} |
-| `st4/r408.dat:s12[9]` |   | Fico feliz por ter ajudado... {W:60}  | Fico feliz em poder ajudar...{W:60} |
-| `st4/r408.dat:s12[10]` |   | Rebecca... Valeu. {W:80} | Rebecca... Obrigado.{W:80} |
-| `st4/r408.dat:s12[11]` |   | Chris, é o rádio de<br>Richard.{W:60}{PAGE}Houve uma transmissão há<br>pouco tempo.{W:90}{PAGE}Brad ainda está no<br>helicóptero,{W:60}{PAGE}mas acho que ele não<br>me ouve. {W:60} | Chris, este é o rádio<br>do Richard.{W:60}{PAGE}Recebi uma transmissão<br>há pouco.{W:90}{PAGE}O Brad ainda está no<br>helicóptero,{W:60}{PAGE}mas parece que ele não<br>consegue me ouvir.{W:60} |
-| `st4/r408.dat:s12[12]` |   | Ok. Vou ficar com o rádio.{W:80}{PAGE}Precisamos informar Brad sobre<br>nossa situação. {W:80}  | Certo. Vou ficar com o rádio.{W:80}{PAGE}Precisamos avisar o Brad<br>da nossa situação.{W:80} |
-| `st4/r408.dat:s12[13]` |   | Encontrei uma farmácia.{W:90}{PAGE}Acho que posso encontrar<br>algo útil. Estarei{W:70}{PAGE}lá se precisar de qualquer<br>coisa. {W:60}                                  | Achei uma sala com remédios.{W:90}{PAGE}Acho que posso encontrar<br>algo útil lá.{W:70}{PAGE}Estarei lá se precisar<br>de alguma coisa.{W:60} |
-| `st4/r408.dat:s12[14]` |   | De todo modo, fico feliz<br>que você esteja bem. {W:80}     | De todo modo, que bom<br>que você está bem.{W:80} |
-| `st4/r408.dat:s12[15]` |   | Tá bem? {W:40} | Tudo bem?{W:40} |
+| `st4/r408.dat:s12[3]` | I'm sorry.{W:60} | Sinto muito... {W:60}     | Sinto muito...{W:60} |
+| `st4/r408.dat:s12[4]` | It's my fault. {W:60}{PAGE}I should have watched<br>out for him.{W:80} | A culpa é minha.{W:60}{PAGE}Eu devia ter tomado mais<br>cuidado com ele... {W:80} | A culpa é minha.{W:60}{PAGE}Eu devia ter cuidado<br>melhor dele...{W:80} |
+| `st4/r408.dat:s12[5]` | I found a pharmaceutical room.{W:80}{PAGE}I think I can come up with<br>something useful.{W:50}{PAGE} I'll be there.{W:50} | Encontrei uma farmácia. Acho<br>que posso achar algo útil lá.{W:80}{PAGE}Alguma coisa útil.{W:40}{PAGE}Estarei lá. {W:60}       | Achei uma sala com remédios.<br>Talvez eu encontre{W:80}{PAGE}algo útil por lá.{W:40}{PAGE}Vou ficar lá dentro.{W:60} |
+| `st4/r408.dat:s12[6]` | I'm glad you're still OK.{W:60} | Que bom que você está bem. {W:60}   | Que bom que você está bem.{W:60} |
+| `st4/r408.dat:s12[7]` | Chris! You're OK!{W:40} | Chris… Você está bem? {W:40} | Chris... Você está bem?{W:40} |
+| `st4/r408.dat:s12[8]` | Yeah, I think we got to the root of<br>that problem. {W:100}{PAGE}I owe you kid.{W:60} | Isso é cortar o mal<br>pela raiz.{W:100}{PAGE}Eu te devo uma. {W:60}                                     | Isso é cortar o mal<br>pela raiz.{W:100}{PAGE}Eu te devo uma.{W:60} |
+| `st4/r408.dat:s12[9]` | I'm glad I could help.{W:60} | Fico feliz por ter ajudado... {W:60}  | Fico feliz em poder ajudar...{W:60} |
+| `st4/r408.dat:s12[10]` | Rebecca...thanks.{W:80} | Rebecca... Valeu. {W:80} | Rebecca... Obrigado.{W:80} |
+| `st4/r408.dat:s12[11]` | Chris this is Richard's radio.{W:60}{PAGE} A moment<br>ago, there was a transmission. {W:90}{PAGE}Brad's<br>still flying around, {W:60}{PAGE}but I don't think<br>he heard me.{W:60} | Chris, é o rádio de<br>Richard.{W:60}{PAGE}Houve uma transmissão há<br>pouco tempo.{W:90}{PAGE}Brad ainda está no<br>helicóptero,{W:60}{PAGE}mas acho que ele não<br>me ouve. {W:60} | Chris, este é o rádio<br>do Richard.{W:60}{PAGE}Recebi uma transmissão<br>há pouco.{W:90}{PAGE}O Brad ainda está no<br>helicóptero,{W:60}{PAGE}mas parece que ele não<br>consegue me ouvir.{W:60} |
+| `st4/r408.dat:s12[12]` | Ok. I'll keep the radio. {W:80}{PAGE}We have to<br>somehow let Brad know about us.{W:80} | Ok. Vou ficar com o rádio.{W:80}{PAGE}Precisamos informar Brad sobre<br>nossa situação. {W:80}  | Certo. Vou ficar com o rádio.{W:80}{PAGE}Precisamos avisar o Brad<br>da nossa situação.{W:80} |
+| `st4/r408.dat:s12[13]` | I found a pharmaceutical room.{W:60}{PAGE}I think I can come up with<br>something useful.{W:60}{PAGE} I'll be there if you<br>need anything.{W:50} | Encontrei uma farmácia.{W:90}{PAGE}Acho que posso encontrar<br>algo útil. Estarei{W:70}{PAGE}lá se precisar de qualquer<br>coisa. {W:60}                                  | Achei uma sala com remédios.{W:90}{PAGE}Acho que posso encontrar<br>algo útil lá.{W:70}{PAGE}Estarei lá se precisar<br>de alguma coisa.{W:60} |
+| `st4/r408.dat:s12[14]` | Anyway, I'm glad you were alright.{W:80} | De todo modo, fico feliz<br>que você esteja bem. {W:80}     | De todo modo, que bom<br>que você está bem.{W:80} |
+| `st4/r408.dat:s12[15]` | You OK?{W:40} | Tá bem? {W:40} | Tudo bem?{W:40} |
 | `st4/r409.dat:s11[0]` | There's something written on<br>the wall:{BTN}{PAGE}Water = 1     Red = 3<br>Purple = 4   Yellow = 6 | Há algo escrito<br>no muro:{BTN}{PAGE}Ag. 1   Rubro 3<br>Roxo 4   Amarelo 6  | Há algo escrito na<br>parede:{BTN}{PAGE}Água = 1     Vermelho = 3<br>Roxo = 4     Amarelo = 6 |
 | `st4/r409.dat:s11[1]` | There's something written on<br>the wall:{BTN}{PAGE}1+3=4, 4+6=10, 1+6=7<br>10+7=17, 17+3=20 | Há algo escrito na<br>parede:{BTN}{PAGE}1+3=4, 4+6=10, 1+6=7<br>10+7=17, 17+3=20                   | Há algo escrito na<br>parede:{BTN}{PAGE}1+3=4, 4+6=10, 1+6=7<br>10+7=17, 17+3=20 |
 | `st4/r409.dat:s11[2]` | You don't know much about<br>medicine, so there's no point in{BTN}{PAGE}taking the empty bottle. | Você não entende muito de<br>medicina, então não vale a pena{BTN}{PAGE}pegar a garrafa vazia.           | Você não entende muito de<br>medicina, então não adianta{BTN}{PAGE}pegar o frasco vazio. |
@@ -1540,40 +1540,40 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st4/r409.dat:s11[9]` | It's probably a good idea to<br>leave the room now. | Melhor sair desta<br>sala agora.                      | É melhor sair desta sala<br>agora. |
 | `st4/r409.dat:s11[10]` | {OP2:0}Rebecca has cured you. | {OP2:0}Rebecca curou você.    | {OP2:0}Rebecca curou você. |
 | `st4/r409.dat:s11[11]` | Rebecca is resting.<br>Just leave her alone for now. | Rebecca descansa.{BTN}{PAGE}E melhor deixá-la<br>em paz por enquanto.  | Rebecca está descansando.{BTN}{PAGE}É melhor deixá-la em paz<br>por enquanto. |
-| `st4/r409.dat:s12[0]` | `(vazio)` | Esta sala tem vários tipos<br>de equipamentos e{W:60}{PAGE}produtos médicos. {W:35}            | Esta sala tem vários tipos<br>de equipamentos e{W:60}{PAGE}produtos médicos.{W:35} |
+| `st4/r409.dat:s12[0]` | This room is equipped with all sorts of<br>medical supplies.{W:80} | Esta sala tem vários tipos<br>de equipamentos e{W:60}{PAGE}produtos médicos. {W:35}            | Esta sala tem vários tipos<br>de equipamentos e{W:60}{PAGE}produtos médicos.{W:35} |
 | `st4/r409.dat:s12[1]` | {W:90}Let Rebecca treat your<br>wounds? {YESNO}  | Tenho como tratar quase<br>qualquer ferimento.{W:60}{PAGE}Precisa de cuidados?<br>{W:35}{YESNO}                  | Posso tratar quase qualquer<br>ferimento.{W:60}{PAGE}Quer que eu trate seus<br>ferimentos? {W:35}{YESNO} |
-| `st4/r409.dat:s12[2]` | `(vazio)` | Sim, por favor. {W:50}     | Sim, por favor.{W:50} |
-| `st4/r409.dat:s12[3]` | `(vazio)` | Devem comprar por atacado.<br>Quase todos estes equipamentos{W:60}{PAGE}e medicamentos vieram da<br>Umbrella. {W:95}                     | Alguém fez um bom negócio.{W:60}{PAGE}Quase todo o material médico<br>daqui vem da Umbrella.{W:95} |
-| `st4/r409.dat:s12[4]` | `(vazio)` | Umbrella? {W:25} | Umbrella?{W:25} |
-| `st4/r409.dat:s12[5]` | `(vazio)` | Nunca ouviu falar? E apenas<br>a maior empresa da região.{W:40}{PAGE}Eles fabricam a maior parte dos<br>medicamentos aqui,{W:20}{PAGE}uma especialidade de<br>Raccoon City. {W:40}{PAGE}Isso mesmo. {W:20}         | Nunca ouviu falar? São só os<br>maiores contribuintes daqui.{W:42}{PAGE}Fabricam boa parte destes<br>remédios aqui,{W:38}{PAGE}produção local de<br>Raccoon City.{W:25}{PAGE}Prontinho.{W:15} |
-| `st4/r409.dat:s12[6]` | `(vazio)` | A especialidade, é. {W:35} | Produção local, é?{W:35} |
-| `st4/r409.dat:s12[7]` | `(vazio)` | Não, tô bem {W:45} | Não, estou bem.{W:45} |
-| `st4/r409.dat:s12[8]` | `(vazio)` | Mas se algo acontecer<br>comigo, eu{W:40}{PAGE}conto com você. {W:35}             | Mas, se algo acontecer<br>comigo,{W:40}{PAGE}conto com você.{W:35} |
-| `st4/r409.dat:s12[9]` | `(vazio)` | Devem comprar por atacado.<br>Quase todos estes equipamentos{W:60}{PAGE}e medicamentos vieram da<br>Umbrella. {W:95}                     | Alguém fez um bom negócio.{W:60}{PAGE}Quase todo o material médico<br>daqui vem da Umbrella.{W:95} |
-| `st4/r409.dat:s12[10]` | `(vazio)` | Umbrella? {W:25} | Umbrella?{W:25} |
-| `st4/r409.dat:s12[11]` | `(vazio)` | Nunca ouviu falar? {W:32} | Nunca ouviu falar?{W:32} |
-| `st4/r409.dat:s12[12]` | `(vazio)` | E só a maior<br>empresa da região. {W:75} | São só os maiores<br>contribuintes daqui.{W:75} |
-| `st4/r409.dat:s12[13]` | `(vazio)` | Eles fabricam a maioria dos<br>medicamentos aqui.{W:70}{PAGE}Especialidade de Raccoon City. {W:72}      | Fabricam a maioria destes<br>remédios aqui mesmo,{W:70}{PAGE}produção local de<br>Raccoon City.{W:72} |
-| `st4/r409.dat:s12[14]` | `(vazio)` | A especialidade, é. {W:60} | Produção local, é?{W:60} |
-| `st4/r409.dat:s12[15]` | `(vazio)` | A especialidade, é. {W:60} | Produção local, é?{W:60} |
-| `st4/r409.dat:s12[16]` | `(vazio)` | Cuide-se, Chris. {W:40} | Cuide-se, Chris.{W:40} |
-| `st4/r409.dat:s12[17]` | `(vazio)` | Sim, por favor. {W:50}     | Sim, por favor.{W:50} |
-| `st4/r409.dat:s12[19]` | `(vazio)` | Seja forte, Rebecca. {W:60} | Seja forte, Rebecca.{W:60} |
-| `st4/r409.dat:s12[20]` | `(vazio)` | Não, tô bem {W:45} | Não, estou bem.{W:45} |
-| `st4/r409.dat:s12[21]` | `(vazio)` | Mas se algo acontecer<br>comigo, eu{W:50}{PAGE}conto com você. {W:25}             | Mas, se algo acontecer<br>comigo,{W:50}{PAGE}conto com você.{W:25} |
-| `st4/r409.dat:s12[22]` | `(vazio)` | Seja forte, Rebecca. {W:39} | Seja forte, Rebecca.{W:39} |
+| `st4/r409.dat:s12[2]` | Yeah, would you?{W:50} | Sim, por favor. {W:50}     | Sim, por favor.{W:50} |
+| `st4/r409.dat:s12[3]` | Somebody sure knows how to get a deal.{W:60}{PAGE}Most of the medical supplies here are<br>from Umbrella.{W:95} | Devem comprar por atacado.<br>Quase todos estes equipamentos{W:60}{PAGE}e medicamentos vieram da<br>Umbrella. {W:95}                     | Alguém fez um bom negócio.{W:60}{PAGE}Quase todo o material médico<br>daqui vem da Umbrella.{W:95} |
+| `st4/r409.dat:s12[4]` | Umbrella?{W:25} | Umbrella? {W:25} | Umbrella?{W:25} |
+| `st4/r409.dat:s12[5]` | Don't you know? They're only the biggest<br>tax payers around here. They make most{W:60}{PAGE}of these medicines right here, home{W:40}{PAGE}grown in Raccoon City.{W:20} | Nunca ouviu falar? E apenas<br>a maior empresa da região.{W:40}{PAGE}Eles fabricam a maior parte dos<br>medicamentos aqui,{W:20}{PAGE}uma especialidade de<br>Raccoon City. {W:40}{PAGE}Isso mesmo. {W:20}         | Nunca ouviu falar? São só os<br>maiores contribuintes daqui.{W:42}{PAGE}Fabricam boa parte destes<br>remédios aqui,{W:38}{PAGE}produção local de<br>Raccoon City.{W:25}{PAGE}Prontinho.{W:15} |
+| `st4/r409.dat:s12[6]` | Homemade, huh?{W:35} | A especialidade, é. {W:35} | Produção local, é?{W:35} |
+| `st4/r409.dat:s12[7]` | No, I'm OK.{W:45} | Não, tô bem {W:45} | Não, estou bem.{W:45} |
+| `st4/r409.dat:s12[8]` | But if something should happen to me,{W:40}{PAGE}I'm counting on you.{W:35} | Mas se algo acontecer<br>comigo, eu{W:40}{PAGE}conto com você. {W:35}             | Mas, se algo acontecer<br>comigo,{W:40}{PAGE}conto com você.{W:35} |
+| `st4/r409.dat:s12[9]` | Somebody sure knows how to get a deal.{W:60}{PAGE}Most of the medical supplies here are<br>from Umbrella.{W:95} | Devem comprar por atacado.<br>Quase todos estes equipamentos{W:60}{PAGE}e medicamentos vieram da<br>Umbrella. {W:95}                     | Alguém fez um bom negócio.{W:60}{PAGE}Quase todo o material médico<br>daqui vem da Umbrella.{W:95} |
+| `st4/r409.dat:s12[10]` | Umbrella?{W:25} | Umbrella? {W:25} | Umbrella?{W:25} |
+| `st4/r409.dat:s12[11]` | Don't you know?{W:32} | Nunca ouviu falar? {W:32} | Nunca ouviu falar?{W:32} |
+| `st4/r409.dat:s12[12]` | They're only the biggest tax payers<br>around here.{W:75} | E só a maior<br>empresa da região. {W:75} | São só os maiores<br>contribuintes daqui.{W:75} |
+| `st4/r409.dat:s12[13]` | They make most of these medicines right<br>here, home grown in Raccoon City.{W:142} | Eles fabricam a maioria dos<br>medicamentos aqui.{W:70}{PAGE}Especialidade de Raccoon City. {W:72}      | Fabricam a maioria destes<br>remédios aqui mesmo,{W:70}{PAGE}produção local de<br>Raccoon City.{W:72} |
+| `st4/r409.dat:s12[14]` | Homemade, huh?{W:60} | A especialidade, é. {W:60} | Produção local, é?{W:60} |
+| `st4/r409.dat:s12[15]` | Homemade, huh?{W:60} | A especialidade, é. {W:60} | Produção local, é?{W:60} |
+| `st4/r409.dat:s12[16]` | Take care, Chris.{W:40} | Cuide-se, Chris. {W:40} | Cuide-se, Chris.{W:40} |
+| `st4/r409.dat:s12[17]` | Yeah, would you?{W:30} | Sim, por favor. {W:50}     | Sim, por favor.{W:50} |
+| `st4/r409.dat:s12[19]` | Be strong, Rebecca.{W:60} | Seja forte, Rebecca. {W:60} | Seja forte, Rebecca.{W:60} |
+| `st4/r409.dat:s12[20]` | No, I'm OK.{W:45} | Não, tô bem {W:45} | Não, estou bem.{W:45} |
+| `st4/r409.dat:s12[21]` | But if something should happen to me,<br>I'm counting on you.{W:75} | Mas se algo acontecer<br>comigo, eu{W:50}{PAGE}conto com você. {W:25}             | Mas, se algo acontecer<br>comigo,{W:50}{PAGE}conto com você.{W:25} |
+| `st4/r409.dat:s12[22]` | Be strong, Rebecca.{W:39} | Seja forte, Rebecca. {W:39} | Seja forte, Rebecca.{W:39} |
 | `st4/r409.dat:s12[23]` | {W:60}Let Rebecca treat your<br>wounds? {YESNO}  | Tudo bem?{W:40}{PAGE}Precisa de cuidados?<br>{W:20}{YESNO}  | Tudo bem?{W:40}{PAGE}Quer que eu trate seus<br>ferimentos? {W:20}{YESNO} |
-| `st4/r409.dat:s12[24]` | `(vazio)` | Sim, por favor. {W:50}     | Sim, por favor.{W:50} |
-| `st4/r409.dat:s12[25]` | `(vazio)` | Cuide-se, Chris. {W:40} | Cuide-se, Chris.{W:40} |
-| `st4/r409.dat:s12[26]` | `(vazio)` | Precisa de cuidados? {W:60}   | Precisa de tratamento?{W:60} |
-| `st4/r409.dat:s12[27]` | `(vazio)` | Não, tô bem {W:45} | Não, estou bem.{W:45} |
-| `st4/r409.dat:s12[28]` | `(vazio)` | Cuidado, Chris. {W:42} | Tome cuidado, Chris.{W:42} |
-| `st4/r409.dat:s12[29]` | `(vazio)` | Esta sala tem vários tipos<br>de equipamentos e{W:70}{PAGE}produtos médicos. {W:40}            | Esta sala tem vários tipos<br>de equipamentos e{W:70}{PAGE}produtos médicos.{W:40} |
+| `st4/r409.dat:s12[24]` | Yeah, would you?{W:30} | Sim, por favor. {W:50}     | Sim, por favor.{W:50} |
+| `st4/r409.dat:s12[25]` | Take care, Chris.{W:40} | Cuide-se, Chris. {W:40} | Cuide-se, Chris.{W:40} |
+| `st4/r409.dat:s12[26]` | Want me to treat your wounds?{W:60} | Precisa de cuidados? {W:60}   | Precisa de tratamento?{W:60} |
+| `st4/r409.dat:s12[27]` | No, I'm OK.{W:45} | Não, tô bem {W:45} | Não, estou bem.{W:45} |
+| `st4/r409.dat:s12[28]` | Take care, Chris.{W:42} | Cuidado, Chris. {W:42} | Tome cuidado, Chris.{W:42} |
+| `st4/r409.dat:s12[29]` | This room is equipped with all sorts of<br>medical supplies.{W:85} | Esta sala tem vários tipos<br>de equipamentos e{W:70}{PAGE}produtos médicos. {W:40}            | Esta sala tem vários tipos<br>de equipamentos e{W:70}{PAGE}produtos médicos.{W:40} |
 | `st4/r409.dat:s12[30]` | {W:70}Let Rebecca treat your<br>wounds? {YESNO}  | Posso tratar quase qualquer<br>ferimento.{W:40}{PAGE}Precisa de cuidados?<br>{W:30}{YESNO}                       | Posso tratar quase qualquer<br>ferimento.{W:40}{PAGE}Quer que eu trate seus<br>ferimentos? {W:30}{YESNO} |
 | `st4/r409.dat:s12[31]` | {OP2:0}Let Rebecca treat your<br>wounds? {YESNO}  | Posso tratar quase qualquer<br>ferimento.{W:40}{PAGE}Precisa de cuidados?<br>{W:30}{YESNO}                       | {OP2:0}Deixar Rebecca tratar seus<br>ferimentos? {YESNO} |
 | `st4/r409.dat:s12[32]` | {OP2:0}Let Rebecca treat your<br>wounds? {YESNO}  | Tudo bem?{W:40}{PAGE}Precisa de cuidados?<br>{YESNO}  | {OP2:0}Deixar Rebecca tratar seus<br>ferimentos? {YESNO} |
 | `st4/r409.dat:s12[33]` | {OP2:0}Rebecca has treated your<br>wounds.{W:90} | Rebecca cuidou das<br>feridas. {W:90} | {OP2:0}Rebecca tratou seus<br>ferimentos.{W:90} |
-| `st4/r409.dat:s12[34]` | `(vazio)` | Valeu. {W:25} | Obrigado.{W:25} |
+| `st4/r409.dat:s12[34]` | Thanks.{W:25} | Valeu. {W:25} | Obrigado.{W:25} |
 | `st4/r409.dat:s12[35]` | {W:70}Let Rebecca treat your<br>wounds? {YESNO}  | Precisa de cuidados?<br>{W:70}{YESNO} | Quer que eu trate seus<br>ferimentos? {W:70}{YESNO} |
 | `st4/r40a.dat:s11[0]` | Some rolls of wallpaper.  | Rolos de papel de parede.  | Rolos de papel de parede. |
 | `st4/r40a.dat:s11[1]` | A picture of a mansion<br>towering over a forest.  | Mansão sobre uma<br>floresta.               | Um quadro de uma mansão se<br>erguendo sobre uma floresta. |
@@ -1598,41 +1598,41 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st4/r40c.dat:s11[2]` | Barry is examining the floor. | Barry examina o chão.  | Barry está examinando o chão. |
 | `st4/r40c.dat:s12[0]` | `(vazio)` | Ahh!!! {W:60} | Ahh!!!{W:60} |
 | `st4/r40c.dat:s12[1]` | `(vazio)` | Urrrrggghh!!! {W:60} | Urrrrggghh!!!{W:60} |
-| `st4/r40c.dat:s12[2]` | `(vazio)` | Que diabos é essa<br>coisa………… {W:60}          | Que diabos é essa<br>coisa...?{W:60} |
+| `st4/r40c.dat:s12[2]` | What the hell is this thing!{W:60} | Que diabos é essa<br>coisa………… {W:60}          | Que diabos é essa<br>coisa...?{W:60} |
 | `st4/r40c.dat:s12[3]` | `(vazio)` | ! {W:60} | !{W:60} |
-| `st4/r40c.dat:s12[4]` | `(vazio)` | Chris! {W:25} | Chris!{W:25} |
-| `st4/r40c.dat:s12[5]` | `(vazio)` | Rebecca! {W:25} | Rebecca!{W:25} |
-| `st4/r40c.dat:s12[6]` | `(vazio)` | Não adianta! {W:33} | Não adianta!{W:33} |
-| `st4/r40c.dat:s12[7]` | `(vazio)` | Pegue este dossiê. {W:37} | Pegue este relatório.{W:37} |
-| `st4/r40c.dat:s12[8]` | `(vazio)` | Ele explica como preparar<br>a mistura para matar essa{W:80}{PAGE}coisa. {W:53}      | Ele explica como preparar a<br>mistura para matar essa{W:80}{PAGE}coisa.{W:53} |
-| `st4/r40c.dat:s12[9]` | `(vazio)` | Chris! {W:25} | Chris!{W:25} |
-| `st4/r40c.dat:s12[10]` | `(vazio)` | Mas que diabos foi<br>aquilo? {W:55}          | Mas que diabos foi<br>aquilo?{W:55} |
-| `st4/r40c.dat:s12[11]` | `(vazio)` | Droga, o que está<br>acontecendo aqui…? {W:57}      | Droga, o que está<br>acontecendo aqui...?{W:57} |
-| `st4/r40c.dat:s12[12]` | `(vazio)` | Que coisa é<br>essa…? {W:55}                     | Que coisa é essa...?{W:55} |
-| `st4/r40c.dat:s12[13]` | `(vazio)` | Barry! {W:23} | Barry!{W:23} |
-| `st4/r40c.dat:s12[14]` | `(vazio)` | Jill! {W:20} | Jill!{W:20} |
-| `st4/r40c.dat:s12[15]` | `(vazio)` | Valeu. {W:60} | Obrigada.{W:60} |
-| `st4/r40c.dat:s12[16]` | `(vazio)` | Achei que seria o<br>meu fim. {W:52}             | Achei que era o meu fim.{W:52} |
-| `st4/r40c.dat:s12[17]` | `(vazio)` | Sim. {W:25} | Pois é.{W:25} |
-| `st4/r40c.dat:s12[18]` | `(vazio)` | Foi por pouco. {W:47}     | Foi por pouco.{W:47} |
-| `st4/r40c.dat:s12[19]` | `(vazio)` | Não foi nada. {W:35}  | Não foi nada.{W:35} |
-| `st4/r40c.dat:s12[20]` | `(vazio)` | Barry. {W:25} | Barry.{W:25} |
-| `st4/r40c.dat:s12[21]` | `(vazio)` | Há algo nesta mansão<br>que está me incomodando. {W:80}       | Há algo neste lugar que<br>ainda me incomoda.{W:80} |
-| `st4/r40c.dat:s12[22]` | `(vazio)` | Vamos nos separar de novo e<br>continuar a busca. {W:50}        | Vamos nos separar de novo<br>e continuar investigando.{W:50} |
-| `st4/r40c.dat:s12[23]` | `(vazio)` | Mas acho que vou ficar<br>aqui por algum tempo. {W:45}        | Mas acho que vou ficar<br>aqui mais um pouco.{W:45} |
-| `st4/r40c.dat:s12[24]` | `(vazio)` | Muito bem. {W:27} | Tudo bem.{W:27} |
-| `st4/r40c.dat:s12[25]` | `(vazio)` | Barry. {W:23} | Barry.{W:23} |
-| `st4/r40c.dat:s12[26]` | `(vazio)` | Vou ficar mais um pouco. {W:42}      | Vou ficar aqui mais<br>um pouco.{W:42} |
-| `st4/r40c.dat:s12[27]` | `(vazio)` | As raízes estão no subsolo. {W:85}   | As raízes estão no subsolo.{W:85} |
-| `st4/r40c.dat:s12[28]` | `(vazio)` | Use a mistura nas<br>raízes. Rápido… {W:65}         | Use a mistura nas raízes.<br>Rápido...{W:65} |
+| `st4/r40c.dat:s12[4]` | Chris!{W:25} | Chris! {W:25} | Chris!{W:25} |
+| `st4/r40c.dat:s12[5]` | Rebecca!{W:25} | Rebecca! {W:25} | Rebecca!{W:25} |
+| `st4/r40c.dat:s12[6]` | It's no use!{W:33} | Não adianta! {W:33} | Não adianta!{W:33} |
+| `st4/r40c.dat:s12[7]` | Take that file.{W:37} | Pegue este dossiê. {W:37} | Pegue este relatório.{W:37} |
+| `st4/r40c.dat:s12[8]` | It'll tell you how to make the potion to<br>kill this thing.{W:133} | Ele explica como preparar<br>a mistura para matar essa{W:80}{PAGE}coisa. {W:53}      | Ele explica como preparar a<br>mistura para matar essa{W:80}{PAGE}coisa.{W:53} |
+| `st4/r40c.dat:s12[9]` | Chris!{W:25} | Chris! {W:25} | Chris!{W:25} |
+| `st4/r40c.dat:s12[10]` | But what was that?{W:55} | Mas que diabos foi<br>aquilo? {W:55}          | Mas que diabos foi<br>aquilo?{W:55} |
+| `st4/r40c.dat:s12[11]` | What the hell is going on in this<br>place!?{W:57} | Droga, o que está<br>acontecendo aqui…? {W:57}      | Droga, o que está<br>acontecendo aqui...?{W:57} |
+| `st4/r40c.dat:s12[12]` | What the hell is this thing!{W:55} | Que coisa é<br>essa…? {W:55}                     | Que coisa é essa...?{W:55} |
+| `st4/r40c.dat:s12[13]` | Barry!{W:23} | Barry! {W:23} | Barry!{W:23} |
+| `st4/r40c.dat:s12[14]` | Jill!{W:20} | Jill! {W:20} | Jill!{W:20} |
+| `st4/r40c.dat:s12[15]` | Thanks.{W:60} | Valeu. {W:60} | Obrigada.{W:60} |
+| `st4/r40c.dat:s12[16]` | I thought I was finished.{W:52} | Achei que seria o<br>meu fim. {W:52}             | Achei que era o meu fim.{W:52} |
+| `st4/r40c.dat:s12[17]` | Yeah.{W:25} | Sim. {W:25} | Pois é.{W:25} |
+| `st4/r40c.dat:s12[18]` | That was close.{W:47} | Foi por pouco. {W:47}     | Foi por pouco.{W:47} |
+| `st4/r40c.dat:s12[19]` | Don't mention it.{W:35} | Não foi nada. {W:35}  | Não foi nada.{W:35} |
+| `st4/r40c.dat:s12[20]` | Barry.{W:25} | Barry. {W:25} | Barry.{W:25} |
+| `st4/r40c.dat:s12[21]` | Something about that mansion still<br>bothers me.{W:80} | Há algo nesta mansão<br>que está me incomodando. {W:80}       | Há algo neste lugar que<br>ainda me incomoda.{W:80} |
+| `st4/r40c.dat:s12[22]` | We should split up again and<br>investigate.{W:50} | Vamos nos separar de novo e<br>continuar a busca. {W:50}        | Vamos nos separar de novo<br>e continuar investigando.{W:50} |
+| `st4/r40c.dat:s12[23]` | But I think I'll stay here a little<br>longer.{W:45} | Mas acho que vou ficar<br>aqui por algum tempo. {W:45}        | Mas acho que vou ficar<br>aqui mais um pouco.{W:45} |
+| `st4/r40c.dat:s12[24]` | Alright!{W:27} | Muito bem. {W:27} | Tudo bem.{W:27} |
+| `st4/r40c.dat:s12[25]` | Barry.{W:23} | Barry. {W:23} | Barry.{W:23} |
+| `st4/r40c.dat:s12[26]` | I think I'll stay here a little longer.{W:42} | Vou ficar mais um pouco. {W:42}      | Vou ficar aqui mais<br>um pouco.{W:42} |
+| `st4/r40c.dat:s12[27]` | Its roots are in the basement.{W:55}{PAGE}You can—{W:30} | As raízes estão no subsolo. {W:85}   | As raízes estão no subsolo.{W:85} |
+| `st4/r40c.dat:s12[28]` | Use it on its roots. Hurry!{W:65} | Use a mistura nas<br>raízes. Rápido… {W:65}         | Use a mistura nas raízes.<br>Rápido...{W:65} |
 | `st4/r40d.dat:s11[0]` | The materials are packed up<br>tightly. This place looks just{BTN}{PAGE}like a garbage dump.  | Os objetos formam um bolo<br>compacto {BTN}{PAGE}Este lugar parece uma<br>lixeira.  | Os materiais estão todos<br>amontoados.{BTN}{PAGE}Este lugar parece um<br>depósito de lixo. |
 | `st4/r40d.dat:s11[1]` | The materials have been piled<br>on top of each other by the{BTN}{PAGE}overflowing water.  | A água transbordando empilhou<br>os objetos uns sobre os outros.  | Os materiais foram empilhados<br>uns sobre os outros pela{BTN}{PAGE}água que transbordou. |
 | `st4/r40d.dat:s11[2]` | There's a ladder here.<br>Climb up? {YESNO} | Há uma escada.<br>Subir?{YESNO}         | Há uma escada aqui.<br>Subir? {YESNO} |
 | `st4/r40d.dat:s11[3]` | The water is all gone.<br>There's no way to get through{BTN}{PAGE}anymore.  | A água acabou.{BTN}{PAGE}Não dá mais para passar.                      | Toda a água escoou.{BTN}{PAGE}Não há mais como atravessar. |
-| `st4/r40e.dat:s12[0]` | {W:25} | Richard. {W:35} | Richard.{W:35} |
-| `st4/r40e.dat:s12[1]` | {W:30} | Chris! {W:36} | Chris!{W:36} |
-| `st4/r40e.dat:s12[2]` | {W:25} | Chris, pare! Não! {W:45} | Chris, pare! Não!{W:45} |
-| `st4/r40e.dat:s12[3]` | {W:40} | Richard... {W:40} | Richard...{W:40} |
+| `st4/r40e.dat:s12[0]` | Richard!{W:25} | Richard. {W:35} | Richard.{W:35} |
+| `st4/r40e.dat:s12[1]` | Chris!{W:30} | Chris! {W:36} | Chris!{W:36} |
+| `st4/r40e.dat:s12[2]` | Chris, stop! No!{W:25} | Chris, pare! Não! {W:45} | Chris, pare! Não!{W:45} |
+| `st4/r40e.dat:s12[3]` | Richard...{W:40} | Richard... {W:40} | Richard...{W:40} |
 | `st4/r40f.dat:s11[0]` | It has no effect. | Sem efeito.  | Não surtiu efeito. |
 | `st4/r40f.dat:s11[1]` | The locker is completely<br>soaked.{BTN}{PAGE}There's nothing special inside. | O armário está completamente<br>encharcado.{BTN}{PAGE}Não há nada especial<br>dentro.        | O armário está completamente<br>encharcado.{BTN}{PAGE}Não há nada de especial<br>lá dentro. |
 | `st4/r40f.dat:s11[2]` | It looks like the control<br>system for the water tank,{BTN}{PAGE}but it's broken and can't be<br>used. | Parece ser o<br>sistema de controle do{BTN}{PAGE}aquário, mas não<br>funciona.                           | Parece ser o sistema de<br>controle do tanque de água,{BTN}{PAGE}mas está quebrado e não<br>pode ser usado. |
@@ -1717,53 +1717,53 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st5/r500.dat:s11[0]` | A huge elevator shaft.{BTN}{PAGE}There's also what appears<br>to be some kind of water{BTN}{PAGE}storage tank. | Um enorme poço de elevador.{BTN}{PAGE}Também parece haver algum<br>tipo de reservatório de água.    | Um enorme poço de elevador.{BTN}{PAGE}Também parece haver algum<br>tipo de reservatório de água. |
 | `st5/r500.dat:s11[1]` | There's no need to go back. | Não é preciso voltar.                         | Não é preciso voltar. |
 | `st5/r500.dat:s11[2]` | You need to set the fuel<br>supply capsule first… | Primeiro coloque a cápsula<br>de combustível.          | Você precisa colocar a cápsula<br>de combustível primeiro… |
-| `st5/r500.dat:s12[0]` |   | Vamos. Vamos!{W:30}{PAGE}Rápido! {W:20} | Vamos, vamos!{W:30}{PAGE}Rápido!{W:20} |
-| `st5/r500.dat:s12[1]` |   | Rápido! {W:60} | Rápido!{W:60} |
+| `st5/r500.dat:s12[0]` | C'mon. C'mon!{W:50} | Vamos. Vamos!{W:30}{PAGE}Rápido! {W:20} | Vamos, vamos!{W:30}{PAGE}Rápido!{W:20} |
+| `st5/r500.dat:s12[1]` | Hurry!{W:60} | Rápido! {W:60} | Rápido!{W:60} |
 | `st5/r501.dat:s11[0]` | The elevator isn't working.<br>Better get the power back...  | O elevador não funciona.{BTN}{PAGE}Melhor restaurar a energia...         | O elevador não funciona.<br>Melhor restaurar a energia... |
 | `st5/r501.dat:s11[1]` | The elevator isn't receiving<br>power.{BTN}{PAGE}The fuse unit is missing.  | O elevador está sem<br>energia.{BTN}{PAGE}A unidade de fusível está<br>faltando.                     | O elevador não está recebendo<br>energia.{BTN}{PAGE}A unidade de fusíveis está<br>faltando. |
 | `st5/r501.dat:s11[2]` | The power has been restored.  | A energia foi restaurada.       | A energia foi restaurada. |
 | `st5/r501.dat:s11[3]` | Press the switch? {YESNO} | Apertar o interruptor?<br>{YESNO}       | Apertar o interruptor?<br>{YESNO} |
-| `st5/r501.dat:s12[0]` | `(vazio)` | Aqui Brad… O combustível<br>está acabando. Esta é a{W:80}{PAGE}última chance… {W:40}  | Aqui é o Brad… Estou ficando<br>sem combustível.{W:80}{PAGE}Esta é a última chance…{W:40} |
-| `st5/r501.dat:s12[1]` | `(vazio)` | Se alguém estiver vivo, faça<br>algum sinal…{W:95}{PAGE}Repito. Esta é sua última<br>chance… {W:70}              | Se alguém estiver vivo, dê<br>algum sinal…{W:95}{PAGE}Repito: esta é a sua última<br>chance…{W:70} |
-| `st5/r501.dat:s12[2]` | `(vazio)` | Três minutos até<br>a explosão. {W:57}     | Três minutos até<br>a explosão.{W:57} |
-| `st5/r501.dat:s12[3]` | `(vazio)` | O sistema de autodestruição<br>foi ativado. {W:60} | O sistema de autodestruição<br>foi ativado.{W:60} |
-| `st5/r501.dat:s12[4]` | `(vazio)` | Muito bem. Brad está no<br>helicóptero… {W:57}     | Bom trabalho. O Brad está no<br>helicóptero…{W:57} |
-| `st5/r501.dat:s12[5]` | `(vazio)` | Monstros chegando. {W:50}     | Monstros vindo aí.{W:50} |
-| `st5/r501.dat:s12[6]` | `(vazio)` | Eles vão se dar mal.  {W:60} | Eu cuido deles.{W:60} |
-| `st5/r501.dat:s12[7]` | `(vazio)` | Mas... {W:60}  | Mas…{W:60} |
-| `st5/r501.dat:s12[8]` | `(vazio)` | Chris. Tente entrar em<br>contato com Brad. {W:60}   | Chris, tente entrar em<br>contato com o Brad.{W:60} |
-| `st5/r501.dat:s12[9]` | `(vazio)` | OK ! {W:50} | OK!{W:50} |
-| `st5/r501.dat:s12[10]` | `(vazio)` | Três minutos até<br>a explosão. {W:60}     | Três minutos até<br>a explosão.{W:60} |
-| `st5/r501.dat:s12[11]` | `(vazio)` | O sistema de autodestruição<br>foi ativado. {W:50} | O sistema de autodestruição<br>foi ativado.{W:50} |
-| `st5/r501.dat:s12[12]` | `(vazio)` | Muito bem. Brad está no<br>helicóptero… {W:70}     | Bom trabalho. O Brad está no<br>helicóptero…{W:70} |
-| `st5/r501.dat:s12[13]` | `(vazio)` | Droga… Os zumbis<br>voltaram. {W:59}           | Droga… São aqueles monstros<br>de novo!{W:59} |
-| `st5/r501.dat:s12[14]` | `(vazio)` | Chris,{W:24}{PAGE}se Brad ainda estiver lá em cima,<br>tente falar com ele{W:70}{PAGE}pelo rádio. {W:30} | Chris,{W:24}{PAGE}se o Brad ainda estiver lá em<br>cima, tente falar com ele{W:70}{PAGE}pelo rádio.{W:30} |
-| `st5/r501.dat:s12[15]` | `(vazio)` | Mas...… {W:60}   | Mas…{W:60} |
-| `st5/r501.dat:s12[16]` | `(vazio)` | Deixa comigo. {W:60}   | Deixa comigo.{W:60} |
-| `st5/r501.dat:s12[17]` | `(vazio)` | Ok!{W:30}{PAGE}Acabe com eles! {W:60} | Certo!{W:30}{PAGE}Acabe com eles!{W:60} |
-| `st5/r501.dat:s12[18]` | `(vazio)` | Sem problema! {W:60} | Sem problema!{W:60} |
-| `st5/r501.dat:s12[19]` | `(vazio)` | ÇEles vão se dar mal. {W:60} | Eu cuido deles.{W:60} |
-| `st5/r501.dat:s12[20]` | `(vazio)` | Mas... {W:60}  | Mas…{W:60} |
-| `st5/r501.dat:s12[21]` | `(vazio)` | Chris. Tente entrar em<br>contato com Brad. {W:100}   | Chris, tente entrar em<br>contato com o Brad.{W:100} |
-| `st5/r501.dat:s12[22]` | `(vazio)` | OK ! {W:38} | OK!{W:38} |
-| `st5/r501.dat:s12[23]` | `(vazio)` | Aqui é Brad… Estou ficando sem<br>combustível…{W:65}{PAGE}Se alguém ainda estiver vivo,<br>entre em contato ou{W:90}{PAGE}faça algum sinal…{W:55}{PAGE}Repito. Esta é sua última<br>chance… {W:50}        | Aqui é o Brad… Estou ficando<br>sem combustível…{W:65}{PAGE}Se alguém ainda estiver vivo,<br>entre em contato ou{W:90}{PAGE}dê algum sinal…{W:55}{PAGE}Repito: esta é a sua última<br>chance…{W:50} |
-| `st5/r501.dat:s12[24]` | `(vazio)` | Três minutos até<br>a explosão. {W:60}     | Três minutos até<br>a explosão.{W:60} |
-| `st5/r501.dat:s12[25]` | `(vazio)` | Droga… Estamos quase lá… {W:60}      | Droga… Estamos quase lá…{W:60} |
-| `st5/r501.dat:s12[26]` | `(vazio)` | Jill! Tente falar com<br>Brad. {W:86}{PAGE}Não! {W:14} | Jill! Tente falar com o<br>Brad!{W:86}{PAGE}Não!{W:14} |
-| `st5/r501.dat:s12[27]` | `(vazio)` | Não! {W:14} | Não!{W:14} |
-| `st5/r501.dat:s12[28]` | `(vazio)` | Vamos conseguir… Jill,{W:61}{PAGE}primeiro as mulheres… {W:60}   | Vamos conseguir… Jill,{W:61}{PAGE}primeiro as damas…{W:60} |
-| `st5/r501.dat:s12[29]` | `(vazio)` | Chris ! {W:60} | Chris!{W:60} |
-| `st5/r501.dat:s12[30]` | `(vazio)` | Agora é minha vez de<br>brilhar. {W:60}            | Agora é a minha vez de<br>brilhar.{W:60} |
-| `st5/r501.dat:s12[31]` | `(vazio)` | Muito bem.{W:33}{PAGE}Encontro no heliporto… {W:60}     | Tudo bem.{W:33}{PAGE}Nos vemos no heliponto…{W:60} |
-| `st5/r501.dat:s12[32]` | `(vazio)` | Droga… Estamos quase lá… {W:60}      | Droga… Estamos quase lá…{W:60} |
-| `st5/r501.dat:s12[33]` | `(vazio)` | Deixa comigo.{W:35}{PAGE}Tente falar com Brad a<br>qualquer custo. {W:100}   | Deixa comigo.{W:35}{PAGE}Entre em contato com o Brad<br>custe o que custar.{W:100} |
-| `st5/r501.dat:s12[34]` | `(vazio)` | Ok ! {W:60} | OK!{W:60} |
-| `st5/r501.dat:s12[35]` | `(vazio)` | Não... já superamos tantas<br>coisas. {W:60} | Não… já passamos por tanta<br>coisa.{W:60} |
-| `st5/r501.dat:s12[36]` | `(vazio)` | Vamos conseguir…{W:60}{PAGE}Jill, primeiro as mulheres… {W:60}   | Vamos conseguir…{W:60}{PAGE}Jill, primeiro as damas…{W:60} |
-| `st5/r501.dat:s12[37]` | `(vazio)` | Chris ! {W:60} | Chris!{W:60} |
-| `st5/r501.dat:s12[38]` | `(vazio)` | Agora é minha vez de<br>brilhar. {W:60}            | Agora é a minha vez de<br>brilhar.{W:60} |
-| `st5/r501.dat:s12[39]` | `(vazio)` | Muito bem. Encontro no<br>heliporto… {W:60}     | Tudo bem. Nos vemos no<br>heliponto…{W:60} |
-| `st5/r501.dat:s12[40]` | `(vazio)` | Ok ! {W:19} | OK!{W:19} |
+| `st5/r501.dat:s12[0]` | This is Brad! Running out of fuel.<br>This is your last chance!{W:120} | Aqui Brad… O combustível<br>está acabando. Esta é a{W:80}{PAGE}última chance… {W:40}  | Aqui é o Brad… Estou ficando<br>sem combustível.{W:80}{PAGE}Esta é a última chance…{W:40} |
+| `st5/r501.dat:s12[1]` | If there's anyone alive, give me a sign!<br>I repeat. This is your last chance!{W:120} | Se alguém estiver vivo, faça<br>algum sinal…{W:95}{PAGE}Repito. Esta é sua última<br>chance… {W:70}              | Se alguém estiver vivo, dê<br>algum sinal…{W:95}{PAGE}Repito: esta é a sua última<br>chance…{W:70} |
+| `st5/r501.dat:s12[2]` | Three minutes to detonation.{W:120} | Três minutos até<br>a explosão. {W:57}     | Três minutos até<br>a explosão.{W:57} |
+| `st5/r501.dat:s12[3]` | The self-destruct system's activated.{W:120} | O sistema de autodestruição<br>foi ativado. {W:60} | O sistema de autodestruição<br>foi ativado.{W:60} |
+| `st5/r501.dat:s12[4]` | Good work. Brad's up in the helicopter!{W:120} | Muito bem. Brad está no<br>helicóptero… {W:57}     | Bom trabalho. O Brad está no<br>helicóptero…{W:57} |
+| `st5/r501.dat:s12[5]` | Those things are coming.{W:120} | Monstros chegando. {W:50}     | Monstros vindo aí.{W:50} |
+| `st5/r501.dat:s12[6]` | I'll take care of them.{W:120} | Eles vão se dar mal.  {W:60} | Eu cuido deles.{W:60} |
+| `st5/r501.dat:s12[7]` | But—{W:120} | Mas... {W:60}  | Mas…{W:60} |
+| `st5/r501.dat:s12[8]` | Chris. You just get in contact with<br>Brad, somehow.{W:120} | Chris. Tente entrar em<br>contato com Brad. {W:60}   | Chris, tente entrar em<br>contato com o Brad.{W:60} |
+| `st5/r501.dat:s12[9]` | OK!{W:120} | OK ! {W:50} | OK!{W:50} |
+| `st5/r501.dat:s12[10]` | Three minutes to detonation.{W:120} | Três minutos até<br>a explosão. {W:60}     | Três minutos até<br>a explosão.{W:60} |
+| `st5/r501.dat:s12[11]` | The self-destruct system's activated.{W:120} | O sistema de autodestruição<br>foi ativado. {W:50} | O sistema de autodestruição<br>foi ativado.{W:50} |
+| `st5/r501.dat:s12[12]` | Good work. Brad's up in the helicopter!{W:120} | Muito bem. Brad está no<br>helicóptero… {W:70}     | Bom trabalho. O Brad está no<br>helicóptero…{W:70} |
+| `st5/r501.dat:s12[13]` | Shit! It's those nasties again.{W:120} | Droga… Os zumbis<br>voltaram. {W:59}           | Droga… São aqueles monstros<br>de novo!{W:59} |
+| `st5/r501.dat:s12[14]` | Chris, if Brad's still up there, please<br>try to get in contact with him.{W:120} | Chris,{W:24}{PAGE}se Brad ainda estiver lá em cima,<br>tente falar com ele{W:70}{PAGE}pelo rádio. {W:30} | Chris,{W:24}{PAGE}se o Brad ainda estiver lá em<br>cima, tente falar com ele{W:70}{PAGE}pelo rádio.{W:30} |
+| `st5/r501.dat:s12[15]` | But—{W:120} | Mas...… {W:60}   | Mas…{W:60} |
+| `st5/r501.dat:s12[16]` | Leave them up to me.{W:120} | Deixa comigo. {W:60}   | Deixa comigo.{W:60} |
+| `st5/r501.dat:s12[17]` | Alright! Clean 'em up!{W:120} | Ok!{W:30}{PAGE}Acabe com eles! {W:60} | Certo!{W:30}{PAGE}Acabe com eles!{W:60} |
+| `st5/r501.dat:s12[18]` | No problem!{W:120} | Sem problema! {W:60} | Sem problema!{W:60} |
+| `st5/r501.dat:s12[19]` | I'll take care of them.{W:120} | ÇEles vão se dar mal. {W:60} | Eu cuido deles.{W:60} |
+| `st5/r501.dat:s12[20]` | But—{W:120} | Mas... {W:60}  | Mas…{W:60} |
+| `st5/r501.dat:s12[21]` | Chris. You just get in contact with<br>Brad, somehow.{W:120} | Chris. Tente entrar em<br>contato com Brad. {W:100}   | Chris, tente entrar em<br>contato com o Brad.{W:100} |
+| `st5/r501.dat:s12[22]` | OK!{W:120} | OK ! {W:38} | OK!{W:38} |
+| `st5/r501.dat:s12[23]` | This is Brad! I'm running out of fuel!{W:65}{PAGE}If there's anyone alive, contact me now<br>or just give me a sign!{W:120}{PAGE}I repeat. This is your last chance!{W:65} | Aqui é Brad… Estou ficando sem<br>combustível…{W:65}{PAGE}Se alguém ainda estiver vivo,<br>entre em contato ou{W:90}{PAGE}faça algum sinal…{W:55}{PAGE}Repito. Esta é sua última<br>chance… {W:50}        | Aqui é o Brad… Estou ficando<br>sem combustível…{W:65}{PAGE}Se alguém ainda estiver vivo,<br>entre em contato ou{W:90}{PAGE}dê algum sinal…{W:55}{PAGE}Repito: esta é a sua última<br>chance…{W:50} |
+| `st5/r501.dat:s12[24]` | Three minutes to detonation.{W:120} | Três minutos até<br>a explosão. {W:60}     | Três minutos até<br>a explosão.{W:60} |
+| `st5/r501.dat:s12[25]` | Damn it! We're almost there!{W:120} | Droga… Estamos quase lá… {W:60}      | Droga… Estamos quase lá…{W:60} |
+| `st5/r501.dat:s12[26]` | Jill! You just get in contact with Brad.{W:120} | Jill! Tente falar com<br>Brad. {W:86}{PAGE}Não! {W:14} | Jill! Tente falar com o<br>Brad!{W:86}{PAGE}Não!{W:14} |
+| `st5/r501.dat:s12[27]` | No!{W:120} | Não! {W:14} | Não!{W:14} |
+| `st5/r501.dat:s12[28]` | We can make it! Jill, ladies first!{W:120} | Vamos conseguir… Jill,{W:61}{PAGE}primeiro as mulheres… {W:60}   | Vamos conseguir… Jill,{W:61}{PAGE}primeiro as damas…{W:60} |
+| `st5/r501.dat:s12[29]` | Chris!{W:120} | Chris ! {W:60} | Chris!{W:60} |
+| `st5/r501.dat:s12[30]` | Would ya let me have my moments, too?{W:120} | Agora é minha vez de<br>brilhar. {W:60}            | Agora é a minha vez de<br>brilhar.{W:60} |
+| `st5/r501.dat:s12[31]` | Alright! We'll rendezvous at the<br>heli-port!{W:120} | Muito bem.{W:33}{PAGE}Encontro no heliporto… {W:60}     | Tudo bem.{W:33}{PAGE}Nos vemos no heliponto…{W:60} |
+| `st5/r501.dat:s12[32]` | Damn it! We're almost there!{W:120} | Droga… Estamos quase lá… {W:60}      | Droga… Estamos quase lá…{W:60} |
+| `st5/r501.dat:s12[33]` | I'll go get them. You just get in<br>contact with Brad. Whatever it takes.{W:120} | Deixa comigo.{W:35}{PAGE}Tente falar com Brad a<br>qualquer custo. {W:100}   | Deixa comigo.{W:35}{PAGE}Entre em contato com o Brad<br>custe o que custar.{W:100} |
+| `st5/r501.dat:s12[34]` | OK!{W:120} | Ok ! {W:60} | OK!{W:60} |
+| `st5/r501.dat:s12[35]` | No. We've come so far.{W:120} | Não... já superamos tantas<br>coisas. {W:60} | Não… já passamos por tanta<br>coisa.{W:60} |
+| `st5/r501.dat:s12[36]` | We can make it! Jill, ladies first!{W:120} | Vamos conseguir…{W:60}{PAGE}Jill, primeiro as mulheres… {W:60}   | Vamos conseguir…{W:60}{PAGE}Jill, primeiro as damas…{W:60} |
+| `st5/r501.dat:s12[37]` | Chris!{W:120} | Chris ! {W:60} | Chris!{W:60} |
+| `st5/r501.dat:s12[38]` | Would ya let me have my moments, too?{W:120} | Agora é minha vez de<br>brilhar. {W:60}            | Agora é a minha vez de<br>brilhar.{W:60} |
+| `st5/r501.dat:s12[39]` | Alright! We'll rendezvous at the<br>heli-port!{W:120} | Muito bem. Encontro no<br>heliporto… {W:60}     | Tudo bem. Nos vemos no<br>heliponto…{W:60} |
+| `st5/r501.dat:s12[40]` | OK!{W:120} | Ok ! {W:19} | OK!{W:19} |
 | `st5/r503.dat:s11[0]` | It's locked electronically.  | Está trancada<br>eletronicamente.      | Está trancada<br>eletronicamente. |
 | `st5/r503.dat:s11[1]` | Part of the desk is covered in<br>what appears to be some kind{BTN}{PAGE}of acid.  | Parte da mesa está coberta<br>por algum tipo de ácido.       | Parte da mesa está coberta<br>por algo que parece ser ácido. |
 | `st5/r503.dat:s11[2]` | An operating table is set up<br>against the wall. There's{BTN}{PAGE}nothing particularly special<br>about it. | Uma mesa de operação está<br>junto à parede.{BTN}{PAGE}Não há nada de especial<br>nela.                          | Uma mesa de operação está<br>encostada na parede.{BTN}{PAGE}Não há nada de especial<br>nela. |
@@ -1784,9 +1784,9 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st5/r505.dat:s11[0]` | The shelves are lined with<br>large and small containers.{BTN}{PAGE}Tiny eggs cling to the sides of<br>the containers.  | Há recipientes grandes e<br>pequenos nas prateleiras.{BTN}{PAGE}Pequenos ovos estão presos<br>nas laterais.                           | As prateleiras estão cheias de<br>recipientes grandes e pequenos.{BTN}{PAGE}Ovos minúsculos grudam nas<br>laterais dos recipientes. |
 | `st5/r505.dat:s11[1]` | An operating table stands<br>neglected.  | Uma mesa de operação<br>abandonada.            | Uma mesa de operação<br>abandonada. |
 | `st5/r505.dat:s11[2]` | A huge, spinning fan. Could it<br>be drawing air in from{BTN}{PAGE}somewhere outside?  | Um grande ventilador.{BTN}{PAGE}Ele puxa ar de algum<br>lugar externo?    | Um enorme ventilador girando.{BTN}{PAGE}Será que está puxando ar<br>de algum lugar lá fora? |
-| `st5/r505.dat:s12[0]` | {W:70} | O sistema de autodestruição<br>foi ativado. {W:70}   | O sistema de autodestruição<br>foi ativado.{W:70} |
-| `st5/r505.dat:s12[1]` | {W:90} | Todo o pessoal deve evacuar<br>imediatamente. {W:90}         | Todo o pessoal deve evacuar<br>imediatamente.{W:90} |
-| `st5/r505.dat:s12[2]` | {W:90} | Desativando e liberando as<br>fechaduras. {W:90}   | Desativando e liberando<br>todas as travas.{W:90} |
+| `st5/r505.dat:s12[0]` | The self-destruct system has<br>been activated.{W:70} | O sistema de autodestruição<br>foi ativado. {W:70}   | O sistema de autodestruição<br>foi ativado.{W:70} |
+| `st5/r505.dat:s12[1]` | All personnel must evacuate immediately.{W:90} | Todo o pessoal deve evacuar<br>imediatamente. {W:90}         | Todo o pessoal deve evacuar<br>imediatamente.{W:90} |
+| `st5/r505.dat:s12[2]` | Deactivating and releasing all locks.{W:90} | Desativando e liberando as<br>fechaduras. {W:90}   | Desativando e liberando<br>todas as travas.{W:90} |
 | `st5/r506.dat:s11[0]` | A “biohazard” mark.{BTN}{PAGE}It indicates the presence of<br>biologically hazardous{BTN}{PAGE}materials.  | Um símbolo de risco biológico.{BTN}{PAGE}Indica a presença de<br>material biológico perigoso.  | Um símbolo de “risco biológico”.{BTN}{PAGE}Indica a presença de materiais<br>biologicamente perigosos. |
 | `st5/r506.dat:s11[1]` | A monitor used to display<br>images from an electron{BTN}{PAGE}microscope.  | Um monitor usado para exibir<br>imagens de um microscópio{BTN}{PAGE}eletrônico.     | Um monitor usado para exibir<br>imagens de um microscópio{BTN}{PAGE}eletrônico. |
 | `st5/r506.dat:s11[2]` | An information management<br>server. It appears to be broken. | Servidor de gerenciamento<br>de informações.{BTN}{PAGE}Parece estar quebrado.              | Um servidor de gerenciamento<br>de informações.{BTN}{PAGE}Parece estar quebrado. |
@@ -1807,8 +1807,8 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st5/r508.dat:s11[3]` | {SE:1,25}It's locked.{BTN}{PAGE}If you can just get those<br>levers on the side to work, it{BTN}{PAGE}should open... | {SE:1,25}Esta trancada.{BTN}{PAGE}Acione as alavancas laterais<br>para abrir.                                         | {SE:1,25}Está trancada.{BTN}{PAGE}Se você conseguir fazer aquelas<br>alavancas ao lado funcionarem,{BTN}{PAGE}ela deve abrir... |
 | `st5/r508.dat:s11[4]` | The locks have been released. | As fechaduras foram<br>liberadas.    | As travas foram liberadas. |
 | `st5/r508.dat:s11[5]` | {SE:1,25}It's locked. | {SE:1,25}Esta trancada.     | {SE:1,25}Está trancada. |
-| `st5/r508.dat:s12[0]` | `(vazio)` | Vamos. {W:30} | Vamos.{W:30} |
-| `st5/r508.dat:s12[1]` | `(vazio)` | Vamos. Vamos! {W:45} | Vamos, vamos!{W:45} |
+| `st5/r508.dat:s12[0]` | Let's get going!{W:30} | Vamos. {W:30} | Vamos.{W:30} |
+| `st5/r508.dat:s12[1]` | C'mon. Let's go.{W:35} | Vamos. Vamos! {W:45} | Vamos, vamos!{W:45} |
 | `st5/r509.dat:s11[0]` | There's something scrawled on<br>the notepad: “To use the{BTN}{PAGE}electronic door, place the<br>initials in alphabetical order.” | Há algo rabiscado no bloco:{BTN}{PAGE}“Para usar a porta<br>{X:70}eletrônica, coloque as{BTN}{PAGE}iniciais em ordem<br>alfabética.“                                      | Há algo rabiscado no bloco:{BTN}{PAGE}“Para abrir a porta<br>{X:70}eletrônica, coloque as{BTN}{PAGE}iniciais em ordem<br>alfabética.” |
 | `st5/r509.dat:s11[1]` | An X-ray photograph is<br>posted on the wall...{BTN}{PAGE}There's a name written at the<br>top: ALEX BECHET  | Uma radiografia está<br>presa na parede...{BTN}{PAGE}Há um nome escrito no topo:<br>ALEX BECHET             | Uma radiografia está presa<br>na parede...{BTN}{PAGE}Há um nome escrito no topo:<br>“ALEX BECHET” |
 | `st5/r509.dat:s11[2]` | An X-ray photograph.{BTN}{PAGE}There's a name written at the<br>top: CLARK DAVID  | Uma radiografia.{BTN}{PAGE}Há um nome escrito no alto<br>da imagem: “CLARK DAVID“.    | Uma radiografia.{BTN}{PAGE}Há um nome escrito no topo:<br>“CLARK DAVID” |
@@ -1836,46 +1836,46 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st5/r50a.dat:s11[11]` | It looks like a refueling device. | Parece um aparelho de<br>reabastecimento.{BTN}{OP10}                     | Parece ser um dispositivo de<br>reabastecimento. |
 | `st5/r50a.dat:s11[13]` | It doesn't seem to need<br>refueling.  | Parece não ser necessário<br>mais combustível.               | Não parece precisar de<br>reabastecimento. |
 | `st5/r50b.dat:s11[0]` | The door is locked. There's no<br>way to open it.  | A porta está trancada.<br>Não dá para abrir.         | A porta está trancada.<br>Não há como abri-la. |
-| `st5/r50b.dat:s12[0]` | {W:30} | Chris. {W:30} | Chris.{W:30} |
-| `st5/r50b.dat:s12[1]` | {W:30} | Jill ! {W:30} | Jill!{W:30} |
-| `st5/r50b.dat:s12[2]` | {W:60} | Chris, Wesker é o... {W:60} | Chris, o Wesker é o…{W:60} |
-| `st5/r50b.dat:s12[3]` | {W:30} | Eu sei. {W:30}  | Eu sei.{W:30} |
-| `st5/r50b.dat:s12[4]` | {W:60} | Não consigo abrir. {W:60}          | Não consigo abrir.{W:60} |
-| `st5/r50b.dat:s12[5]` | {W:60} | Espere, eu volto. {W:60}    | Espere, eu já volto.{W:60} |
-| `st5/r50b.dat:s12[6]` | {W:30} | Ok. {W:30} | OK.{W:30} |
-| `st5/r50b.dat:s12[7]` | {W:30} | Jill ? {W:30} | Jill?{W:30} |
-| `st5/r50b.dat:s12[8]` | {W:60} | Chris… Você está vivo… {W:60} | Chris… Você está vivo!{W:60} |
-| `st5/r50b.dat:s12[9]` | {W:30} | Claro que estou vivo. {W:45}        | É claro que estou vivo.{W:45} |
-| `st5/r50b.dat:s12[10]` | {W:60} | Jill, algo grande está<br>para acontecer. {W:60}    | Jill, tem algo grande<br>acontecendo,{W:60} |
-| `st5/r50b.dat:s12[11]` | {W:60} | E somos demais para<br>essas pragas. {W:60}   | e acho que não fazemos parte<br>da equação.{W:60} |
-| `st5/r50b.dat:s12[12]` | {W:60} | Preciso tirar você daqui. {W:60}      | Preciso tirar você daqui.{W:60} |
-| `st5/r50b.dat:s12[13]` | {W:40} | Urgh… A porta não quer<br>abrir. {W:50}         | Urgh… Não quer abrir!{W:50} |
-| `st5/r50b.dat:s12[14]` | {W:60} | Espere. Vou encontrar uma<br>solução. {W:60}     | Espere. Eu volto para tirar<br>você daqui.{W:60} |
-| `st5/r50b.dat:s12[15]` | {W:60} | Ok. Não demore. {W:60}             | OK! Mas sem passear pelo<br>caminho.{W:60} |
+| `st5/r50b.dat:s12[0]` | Chris.{W:30} | Chris. {W:30} | Chris.{W:30} |
+| `st5/r50b.dat:s12[1]` | Jill!{W:30} | Jill ! {W:30} | Jill!{W:30} |
+| `st5/r50b.dat:s12[2]` | Chris, Wesker's the—{W:60} | Chris, Wesker é o... {W:60} | Chris, o Wesker é o…{W:60} |
+| `st5/r50b.dat:s12[3]` | I know.{W:30} | Eu sei. {W:30}  | Eu sei.{W:30} |
+| `st5/r50b.dat:s12[4]` | I can't open it.{W:60} | Não consigo abrir. {W:60}          | Não consigo abrir.{W:60} |
+| `st5/r50b.dat:s12[5]` | Just wait, I'll be back.{W:60} | Espere, eu volto. {W:60}    | Espere, eu já volto.{W:60} |
+| `st5/r50b.dat:s12[6]` | OK.{W:30} | Ok. {W:30} | OK.{W:30} |
+| `st5/r50b.dat:s12[7]` | Jill?{W:30} | Jill ? {W:30} | Jill?{W:30} |
+| `st5/r50b.dat:s12[8]` | Chris! You're alive!{W:60} | Chris… Você está vivo… {W:60} | Chris… Você está vivo!{W:60} |
+| `st5/r50b.dat:s12[9]` | Course I'm alive.{W:30} | Claro que estou vivo. {W:45}        | É claro que estou vivo.{W:45} |
+| `st5/r50b.dat:s12[10]` | Jill, there's something big going down.{W:60} | Jill, algo grande está<br>para acontecer. {W:60}    | Jill, tem algo grande<br>acontecendo,{W:60} |
+| `st5/r50b.dat:s12[11]` | And I don't think we're part of<br>the equation.{W:60} | E somos demais para<br>essas pragas. {W:60}   | e acho que não fazemos parte<br>da equação.{W:60} |
+| `st5/r50b.dat:s12[12]` | I have to get you out of here.{W:60} | Preciso tirar você daqui. {W:60}      | Preciso tirar você daqui.{W:60} |
+| `st5/r50b.dat:s12[13]` | It won't open.{W:40} | Urgh… A porta não quer<br>abrir. {W:50}         | Urgh… Não quer abrir!{W:50} |
+| `st5/r50b.dat:s12[14]` | Wait. I'll be back to get you out.{W:60} | Espere. Vou encontrar uma<br>solução. {W:60}     | Espere. Eu volto para tirar<br>você daqui.{W:60} |
+| `st5/r50b.dat:s12[15]` | OK. No sight-seeing though.{W:60} | Ok. Não demore. {W:60}             | OK! Mas sem passear pelo<br>caminho.{W:60} |
 | `st5/r50c.dat:s11[0]` | The elevator isn't working.<br>It looks like you'll have to{BTN}{PAGE}operate the switch on the<br>right-hand side...  | O elevador não funciona.{BTN}{PAGE}Parece que você precisa usar<br>o interruptor da direita...         | O elevador não está funcionando.{BTN}{PAGE}Parece que você terá que usar<br>o interruptor à direita... |
 | `st5/r50c.dat:s11[1]` | {OPD:4,f5,1}{SE:1,25}It's rusted shut.  | {OPD:4,f5,1}{SE:1,25}Está enferrujada.<br>não dá para abrir a porta.   | {OPD:4,f5,1}{SE:1,25}Está emperrada de ferrugem. |
 | `st5/r50c.dat:s11[2]` | It appears to be the control<br>panel for the elevator.{BTN}{PAGE}Press the switch?<br>{OP15}{YESNO} | Parece ser o painel de<br>controle do elevador.{BTN}{PAGE}Apertar o interruptor?<br>{OP15}{YESNO}                         | Parece ser o painel de<br>controle do elevador.{BTN}{PAGE}Apertar o interruptor?<br>{OP15}{YESNO} |
 | `st5/r50c.dat:s11[3]` | You don't need to tinker with<br>this anymore.  | Não precisa mexer nisso.  | Você não precisa mais mexer<br>nisso. |
 | `st5/r50c.dat:s11[4]` | It doesn't seem to be getting<br>any power.  | Parece estar sem<br>energia.      | Não parece estar recebendo<br>energia. |
 | `st5/r50c.dat:s11[5]` | The elevator is working.  | Elevador funcionando.    | O elevador está funcionando. |
-| `st5/r50c.dat:s12[0]` | `(vazio)` | Chris ! {W:38} | Chris!{W:38} |
-| `st5/r50c.dat:s12[1]` | `(vazio)` | Rebecca ! {W:30} | Rebecca!{W:30} |
-| `st5/r50c.dat:s12[2]` | `(vazio)` | Eu te vi no jardim<br>interno...{W:100}{PAGE}Finalmente consegui te<br>alcançar. {W:70}           | Eu vi você lá no pátio…{W:100}{PAGE}Finalmente consegui alcançar<br>você.{W:70} |
-| `st5/r50c.dat:s12[3]` | `(vazio)` | Bem... Que bom que está<br>bem.{W:95}{PAGE}Chega de esconde-esconde, fique<br>comigo agora. {W:120}              | Bem… Que bom que você está<br>bem.{W:95}{PAGE}Chega de esconde-esconde,<br>fique comigo agora.{W:120} |
-| `st5/r50c.dat:s12[4]` | `(vazio)` | Era exatamente o que eu faria,<br>chefe. {W:60}   | Era exatamente o que eu tinha<br>em mente, senhor!{W:60} |
-| `st5/r50c.dat:s12[5]` | `(vazio)` | Chris. {W:60} | Chris.{W:60} |
-| `st5/r50c.dat:s12[6]` | `(vazio)` | O que foi? {W:20}            | O que foi?{W:20} |
-| `st5/r50c.dat:s12[7]` | `(vazio)` | Encontrei um arquivo no<br>laboratório. {W:100} | Encontrei um arquivo no<br>laboratório…{W:100} |
-| `st5/r50c.dat:s12[8]` | `(vazio)` | Ainda há muito Vírus<br>Tyrant aqui. {W:100}     | Pelo visto, ainda há muito<br>Vírus Tyrant aqui.{W:100} |
-| `st5/r50c.dat:s12[9]` | `(vazio)` | Deveríamos explodir<br>tudo. {W:100} | Devemos explodir este lugar<br>inteiro!{W:100} |
-| `st5/r50c.dat:s12[10]` | `(vazio)` | Tem razão… Que comece o show.{W:77}{PAGE}Sua vez, Rebecca. {W:60}                    | Certo! O show tem que<br>continuar.{W:77}{PAGE}Deixo isso com você, Rebecca.{W:60} |
-| `st5/r50c.dat:s12[11]` | `(vazio)` | Agora. Vou iniciar o sistema<br>de autodestruição que{W:80}{PAGE}encontrei. {W:47}               | Pode deixar. Vou ativar o<br>sistema de autodestruição{W:80}{PAGE}que encontrei há pouco.{W:47} |
-| `st5/r50c.dat:s12[12]` | `(vazio)` | Só mais um pouco.<br>Nos vemos lá fora. {W:100}     | Ainda não estamos salvos.<br>Vejo você lá fora.{W:100} |
-| `st5/r50c.dat:s12[13]` | `(vazio)` | Para fora! {W:39} | Lá fora!{W:39} |
-| `st5/r50c.dat:s12[14]` | `(vazio)` | Jill ! {W:25} | Jill!{W:25} |
-| `st5/r50c.dat:s12[15]` | `(vazio)` | Barry ! {W:60} | Barry!{W:60} |
-| `st5/r50c.dat:s12[16]` | `(vazio)` | Você podia ter me esperado. {W:100}       | Você bem que podia ter me<br>esperado…{W:100} |
-| `st5/r50c.dat:s12[17]` | `(vazio)` | Vamos. {W:30} | Vamos.{W:30} |
+| `st5/r50c.dat:s12[0]` | Chris!{W:38} | Chris ! {W:38} | Chris!{W:38} |
+| `st5/r50c.dat:s12[1]` | Rebecca!{W:30} | Rebecca ! {W:30} | Rebecca!{W:30} |
+| `st5/r50c.dat:s12[2]` | I saw you in the inner garden.{W:100}{PAGE}I finally caught up.{W:70} | Eu te vi no jardim<br>interno...{W:100}{PAGE}Finalmente consegui te<br>alcançar. {W:70}           | Eu vi você lá no pátio…{W:100}{PAGE}Finalmente consegui alcançar<br>você.{W:70} |
+| `st5/r50c.dat:s12[3]` | Well, I'm glad you're OK.{W:95}{PAGE}No morefollowing, just stay with me kid.{W:100} | Bem... Que bom que está<br>bem.{W:95}{PAGE}Chega de esconde-esconde, fique<br>comigo agora. {W:120}              | Bem… Que bom que você está<br>bem.{W:95}{PAGE}Chega de esconde-esconde,<br>fique comigo agora.{W:120} |
+| `st5/r50c.dat:s12[4]` | That's my plan, sir.{W:60} | Era exatamente o que eu faria,<br>chefe. {W:60}   | Era exatamente o que eu tinha<br>em mente, senhor!{W:60} |
+| `st5/r50c.dat:s12[5]` | Chris?{W:60} | Chris. {W:60} | Chris.{W:60} |
+| `st5/r50c.dat:s12[6]` | What is it?{W:20} | O que foi? {W:20}            | O que foi?{W:20} |
+| `st5/r50c.dat:s12[7]` | I found a file in the lab.{W:100} | Encontrei um arquivo no<br>laboratório. {W:100} | Encontrei um arquivo no<br>laboratório…{W:100} |
+| `st5/r50c.dat:s12[8]` | Apparently there's still a lot of Tyrant<br>Virus here.{W:100} | Ainda há muito Vírus<br>Tyrant aqui. {W:100}     | Pelo visto, ainda há muito<br>Vírus Tyrant aqui.{W:100} |
+| `st5/r50c.dat:s12[9]` | We should blow this whole place up.{W:100} | Deveríamos explodir<br>tudo. {W:100} | Devemos explodir este lugar<br>inteiro!{W:100} |
+| `st5/r50c.dat:s12[10]` | Right! The show must go on.{W:77}{PAGE}I'll leave that up to you Rebecca.{W:60} | Tem razão… Que comece o show.{W:77}{PAGE}Sua vez, Rebecca. {W:60}                    | Certo! O show tem que<br>continuar.{W:77}{PAGE}Deixo isso com você, Rebecca.{W:60} |
+| `st5/r50c.dat:s12[11]` | I'm on it. I'll start the Self-destruct{W:80}{PAGE}system I found a little while ago.{W:47} | Agora. Vou iniciar o sistema<br>de autodestruição que{W:80}{PAGE}encontrei. {W:47}               | Pode deixar. Vou ativar o<br>sistema de autodestruição{W:80}{PAGE}que encontrei há pouco.{W:47} |
+| `st5/r50c.dat:s12[12]` | It's not like we're out of this yet.<br>I'll see you on the outside.{W:100} | Só mais um pouco.<br>Nos vemos lá fora. {W:100}     | Ainda não estamos salvos.<br>Vejo você lá fora.{W:100} |
+| `st5/r50c.dat:s12[13]` | Outside.{W:39} | Para fora! {W:39} | Lá fora!{W:39} |
+| `st5/r50c.dat:s12[14]` | Jill!{W:25} | Jill ! {W:25} | Jill!{W:25} |
+| `st5/r50c.dat:s12[15]` | Barry!{W:60} | Barry ! {W:60} | Barry!{W:60} |
+| `st5/r50c.dat:s12[16]` | You could have at least waited up for<br>me, you know.{W:100} | Você podia ter me esperado. {W:100}       | Você bem que podia ter me<br>esperado…{W:100} |
+| `st5/r50c.dat:s12[17]` | Let's go.{W:30} | Vamos. {W:30} | Vamos.{W:30} |
 | `st5/r50e.dat:s11[0]` | Various types of chemicals.<br>The labels are too grimy to{BTN}{PAGE}read. You can't tell what's<br>inside. | Vários produtos químicos.<br>Os rótulos estão sujos demais{BTN}{PAGE}para ler. Não dá para saber<br>o que há dentro.                                              | Vários produtos químicos.<br>Os rótulos estão sujos demais{BTN}{PAGE}para ler. Não dá para saber<br>o que há dentro. |
 | `st5/r50e.dat:s11[1]` | The refrigerator isn't turned<br>on. | A geladeira está<br>desligada.          | A geladeira não está ligada. |
 | `st5/r50e.dat:s11[2]` | Chairs and supplies lie<br>scattered about.{BTN}{PAGE}The walls are covered with<br>dozens of claw marks. | Cadeiras e materiais estão<br>espalhados.{BTN}{PAGE}As paredes têm muitas<br>marcas de garras.  | Cadeiras e suprimentos estão<br>espalhados pelo chão.{BTN}{PAGE}As paredes estão cobertas por<br>dezenas de marcas de garras. |
@@ -1897,22 +1897,22 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st5/r512.dat:s11[0]` | The bed is covered in filth. | A cama está imunda.    | A cama está imunda. |
 | `st5/r512.dat:s11[1]` | A dried-up commode. | Vaso seco.             | Um vaso sanitário ressecado. |
 | `st5/r512.dat:s11[2]` | A surveillance camera.{BTN}{PAGE}You can't tell if it's working<br>or not. | Uma câmera de vigilância.{BTN}{PAGE}Não dá para saber se está<br>funcionando.      | Uma câmera de vigilância.{BTN}{PAGE}Não dá para saber se está<br>funcionando ou não. |
-| `st5/r512.dat:s12[0]` | `(vazio)` | Jill ?  {W:60} | Jill?{W:60} |
-| `st5/r512.dat:s12[1]` | `(vazio)` | Chris ! {W:32} | Chris!{W:32} |
-| `st5/r512.dat:s12[2]` | `(vazio)` | Você Está bem? {W:30} | Você está bem?{W:30} |
-| `st5/r512.dat:s12[3]` | `(vazio)` | Chris, é o Wesker... {W:60} | Chris, é o Wesker…{W:60} |
-| `st5/r512.dat:s12[4]` | `(vazio)` | Eu sei.{W:46}{PAGE}Vamos, não fique aqui. {W:50}       | Eu sei.{W:46}{PAGE}Vamos sair logo daqui.{W:50} |
-| `st5/r512.dat:s12[5]` | `(vazio)` | Jill,{W:30}{PAGE}desculpe fazê-la<br>esperar. {W:35} | Jill,{W:30}{PAGE}desculpe fazer você<br>esperar.{W:35} |
-| `st5/r512.dat:s12[6]` | `(vazio)` | Eu sabia que você viria. {W:60}    | Eu sabia que você viria.{W:60} |
-| `st5/r512.dat:s12[7]` | `(vazio)` | Vamos. {W:35} | Vamos.{W:35} |
-| `st5/r512.dat:s12[8]` | `(vazio)` | Jill ! {W:60} | Jill!{W:60} |
-| `st5/r512.dat:s12[9]` | `(vazio)` | Chris, você está bem… {W:60}       | Chris, você está bem…{W:60} |
-| `st5/r512.dat:s12[10]` | `(vazio)` | Que bom que você também está.{W:50}{PAGE}Notícias de Wesker…? {W:60}       | Que bom que você também está.{W:50}{PAGE}Algum sinal do Wesker…?{W:60} |
-| `st5/r512.dat:s12[11]` | `(vazio)` | Falamos depois.<br>Primeiro, vamos sair. {W:70}            | Conversamos depois.<br>Primeiro, vamos sair daqui.{W:70} |
-| `st5/r512.dat:s12[12]` | `(vazio)` | Jill ! {W:60} | Jill!{W:60} |
-| `st5/r512.dat:s12[13]` | `(vazio)` | Desculpe pelo atraso. {W:36}   | Desculpe a demora.{W:36} |
-| `st5/r512.dat:s12[14]` | `(vazio)` | Tudo resolvido...? {W:41}       | Tudo resolvido…?{W:41} |
-| `st5/r512.dat:s12[15]` | `(vazio)` | Quase...{W:40}{PAGE}Primeiro, vamos sair. {W:45}      | Quase…{W:40}{PAGE}Primeiro, vamos sair daqui.{W:45} |
+| `st5/r512.dat:s12[0]` | Jill?{W:60} | Jill ?  {W:60} | Jill?{W:60} |
+| `st5/r512.dat:s12[1]` | Chris!{W:60} | Chris ! {W:32} | Chris!{W:32} |
+| `st5/r512.dat:s12[2]` | You're OK?{W:60} | Você Está bem? {W:30} | Você está bem?{W:30} |
+| `st5/r512.dat:s12[3]` | Chris, it's Wesker. He—{W:60} | Chris, é o Wesker... {W:60} | Chris, é o Wesker…{W:60} |
+| `st5/r512.dat:s12[4]` | I know. But first, let's get out<br>of here.{W:60} | Eu sei.{W:46}{PAGE}Vamos, não fique aqui. {W:50}       | Eu sei.{W:46}{PAGE}Vamos sair logo daqui.{W:50} |
+| `st5/r512.dat:s12[5]` | Jill, sorry I made you wait.{W:60} | Jill,{W:30}{PAGE}desculpe fazê-la<br>esperar. {W:35} | Jill,{W:30}{PAGE}desculpe fazer você<br>esperar.{W:35} |
+| `st5/r512.dat:s12[6]` | I knew you'd come.{W:60} | Eu sabia que você viria. {W:60}    | Eu sabia que você viria.{W:60} |
+| `st5/r512.dat:s12[7]` | Let's get out of here.{W:60} | Vamos. {W:35} | Vamos.{W:35} |
+| `st5/r512.dat:s12[8]` | Jill!{W:60} | Jill ! {W:60} | Jill!{W:60} |
+| `st5/r512.dat:s12[9]` | Chris, you're OK!{W:60} | Chris, você está bem… {W:60}       | Chris, você está bem…{W:60} |
+| `st5/r512.dat:s12[10]` | Glad to see you are, too.<br>Anything on Wesker?{W:60} | Que bom que você também está.{W:50}{PAGE}Notícias de Wesker…? {W:60}       | Que bom que você também está.{W:50}{PAGE}Algum sinal do Wesker…?{W:60} |
+| `st5/r512.dat:s12[11]` | We'll talk later. First, let's get<br>going.{W:60} | Falamos depois.<br>Primeiro, vamos sair. {W:70}            | Conversamos depois.<br>Primeiro, vamos sair daqui.{W:70} |
+| `st5/r512.dat:s12[12]` | Jill.{W:60} | Jill ! {W:60} | Jill!{W:60} |
+| `st5/r512.dat:s12[13]` | Sorry about the wait.{W:60} | Desculpe pelo atraso. {W:36}   | Desculpe a demora.{W:36} |
+| `st5/r512.dat:s12[14]` | So everything's taken care of?{W:60} | Tudo resolvido...? {W:41}       | Tudo resolvido…?{W:41} |
+| `st5/r512.dat:s12[15]` | Well, almost. Now let's get the hell out<br>of here.{W:60} | Quase...{W:40}{PAGE}Primeiro, vamos sair. {W:45}      | Quase…{W:40}{PAGE}Primeiro, vamos sair daqui.{W:45} |
 | `st5/r513.dat:s11[0]` | A number of capsules, each<br>containing an unspeakably{BTN}{PAGE}ugly creature.  | Várias cápsulas, cada uma<br>com uma criatura de aparência{BTN}{PAGE}indescritível.            | Várias cápsulas, cada uma<br>contendo uma criatura{BTN}{PAGE}indescritivelmente horrenda. |
 | `st5/r513.dat:s11[1]` | The capsules contain a<br>number of creatures too{BTN}{PAGE}hideous to describe. Who could<br>possibly be capable of creating{BTN}{PAGE}such monstrosities?  | As cápsulas contêm criaturas<br>horrendas demais para descrever.{BTN}{PAGE}Quem seria capaz de criar<br>tais monstruosidades?          | As cápsulas contêm criaturas<br>horrendas demais para descrever.{BTN}{PAGE}Quem seria capaz de criar<br>tais monstruosidades? |
 | `st5/r513.dat:s11[2]` | A machine used to compile<br>experimental data.  | Uma máquina usada para compilar<br>dados experimentais.             | Uma máquina usada para<br>compilar dados experimentais. |
@@ -1929,147 +1929,147 @@ Ele lista **todas as entradas modificadas** em relação à tradução fã base 
 | `st5/r513.dat:s11[13]` | The door is electronically<br>locked. It looks like it does so{BTN}{PAGE}automatically in case of<br>emergency.  | A porta está trancada<br>eletronicamente.{BTN}{PAGE}Parece que trava sozinha<br>em caso de emergência.                         | A porta está trancada<br>eletronicamente.{BTN}{PAGE}Parece travar automaticamente<br>em caso de emergência. |
 | `st5/r513.dat:s11[14]` | The door is electronically<br>locked. It looks like it does so{BTN}{PAGE}automatically in case of<br>emergency.  | A porta está trancada<br>eletronicamente.{BTN}{PAGE}Parece que trava sozinha<br>em caso de emergência.                         | A porta está trancada<br>eletronicamente.{BTN}{PAGE}Parece travar automaticamente<br>em caso de emergência. |
 | `st5/r513.dat:s11[15]` | You can't just leave Barry<br>behind...  | Não pode deixar Barry<br>para trás...      | Você não pode deixar o Barry<br>para trás... |
-| `st5/r513.dat:s12[0]` | {W:30} | Wesker. {W:30} | Wesker.{W:30} |
-| `st5/r513.dat:s12[1]` | {W:40} | Então, você veio. {W:40} | Então você veio.{W:40} |
-| `st5/r513.dat:s12[2]` | {W:80} | Chris, estou orgulhoso de você. {W:80} | Chris, tenho orgulho de você.{W:80} |
-| `st5/r513.dat:s12[3]` | {W:70} | Nada surpreendente: você é um<br>dos meus homens, afinal. {W:70} | Claro, você é um dos meus<br>homens.{W:70} |
-| `st5/r513.dat:s12[4]` | {W:30} | Obrigado. {W:30} | Obrigado.{W:30} |
-| `st5/r513.dat:s12[5]` | {W:55} | Desde quando, Wesker? {W:55} | Desde quando, Wesker?{W:55} |
-| `st5/r513.dat:s12[6]` | {W:80} | Desculpe, não sei do que<br>está falando. {W:80} | Receio não saber do que você<br>está falando.{W:80} |
-| `st5/r513.dat:s12[7]` | {W:100} | Desde quando você faz<br>bico por fora?! {W:100} | Desde quando eles estão<br>pagando você por fora?!{W:100} |
-| `st5/r513.dat:s12[8]` | {W:80} | Acho que você não entendeu<br>tudo. {W:80} | Acho que você está um pouco<br>confuso…{W:80} |
-| `st5/r513.dat:s12[9]` | {W:80} | Sempre estive do lado<br>da Umbrella. {W:80} | Eu sempre estive com a<br>Umbrella.{W:80} |
-| `st5/r513.dat:s12[10]` | {W:80} | E a S.T.A.R.S. era da Umbrella... {W:80} | E os S.T.A.R.S. eram da<br>Umbrella…{W:80} |
-| `st5/r513.dat:s12[11]` | {W:100} | enfim, meus porquinhos. {W:100} | Quer dizer… minhas cobaias.{W:100} |
-| `st5/r513.dat:s12[12]` | {W:90} | Um vazamento do Vírus Tyrant<br>contaminou toda a área. {W:90} | O Vírus Tyrant vazou,<br>contaminando todo este lugar.{W:90} |
-| `st5/r513.dat:s12[13]` | {W:130} | E, infelizmente, tive que<br>abandonar meus queridos{W:90}{PAGE}membros dos S.T.A.R.S. {W:40} | E, infelizmente, tive que abrir<br>mão dos meus queridos{W:90}{PAGE}membros dos S.T.A.R.S.{W:40} |
-| `st5/r513.dat:s12[14]` | {W:100} | Foi você que os matou com suas<br>mãos sujas e corruptas! {W:100} | Então você os matou com suas<br>próprias mãos sujas!{W:100} |
-| `st5/r513.dat:s12[15]` | {W:50} | Seu filho da puta! {W:50} | Seu filho da puta!{W:50} |
-| `st5/r513.dat:s12[16]` | {W:30} | Não... {W:30} | Não…{W:30} |
-| `st5/r513.dat:s12[17]` | {W:90} | Ah, sim, meu caro. {W:90} | Ah, sim, mocinha…{W:90} |
-| `st5/r513.dat:s12[18]` | {W:30} | Exatamente assim: {W:30} | Bem assim.{W:30} |
-| `st5/r513.dat:s12[19]` | {W:30} | Rebecca ! {W:30} | Rebecca!{W:30} |
-| `st5/r513.dat:s12[20]` | {W:30} | Não se mexa! {W:30} | Não se mexa!{W:30} |
-| `st5/r513.dat:s12[21]` | {W:30} | Seu... {W:30} | Seu…!{W:30} |
-| `st5/r513.dat:s12[22]` | {W:80} | Não sei se você quer<br>morrer agora. {W:80} | Acho que você não quer<br>morrer ainda.{W:80} |
-| `st5/r513.dat:s12[23]` | {W:70} | Tenho algo que deve<br>interessar você. {W:70} | Tenho algo que deve<br>interessar a você.{W:70} |
-| `st5/r513.dat:s12[24]` | {W:30} | Wesker ! {W:30} | Wesker!{W:30} |
-| `st5/r513.dat:s12[25]` | {W:40} | Então, você veio. {W:40} | Então você veio.{W:40} |
-| `st5/r513.dat:s12[26]` | {W:80} | Chris, estou orgulhoso de você. {W:80} | Chris, tenho orgulho de você.{W:80} |
-| `st5/r513.dat:s12[27]` | {W:70} | Nada surpreendente: você é um<br>dos meus homens, afinal. {W:70} | Claro, você é um dos meus<br>homens.{W:70} |
-| `st5/r513.dat:s12[28]` | {W:30} | Obrigado. {W:30} | Obrigado.{W:30} |
-| `st5/r513.dat:s12[29]` | {W:55} | Desde quando, Wesker? {W:55} | Desde quando, Wesker?{W:55} |
-| `st5/r513.dat:s12[30]` | {W:80} | Desculpe, não sei do que<br>está falando. {W:80} | Receio não saber do que você<br>está falando.{W:80} |
-| `st5/r513.dat:s12[31]` | {W:100} | Desde quando você faz<br>bico por fora?! {W:100} | Desde quando eles estão<br>pagando você por fora?!{W:100} |
-| `st5/r513.dat:s12[32]` | {W:80} | Acho que você não entendeu<br>tudo. {W:80} | Acho que você está um pouco<br>confuso…{W:80} |
-| `st5/r513.dat:s12[33]` | {W:80} | Sempre estive do lado<br>da Umbrella. {W:80} | Eu sempre estive com a<br>Umbrella.{W:80} |
-| `st5/r513.dat:s12[34]` | {W:80} | E os S.T.A.R.S. sempre foram seus... {W:80} | E os S.T.A.R.S. sempre foram<br>deles…{W:80} |
-| `st5/r513.dat:s12[35]` | {W:60} | enfim, meus fantoches. {W:60} | Quer dizer… meus fantoches.{W:60} |
-| `st5/r513.dat:s12[37]` | {W:90} | Um vazamento do Vírus Tyrant<br>contaminou toda a área. {W:90} | O Vírus Tyrant vazou,<br>contaminando todo este lugar.{W:90} |
-| `st5/r513.dat:s12[38]` | {W:130} | E, infelizmente, tive que<br>abandonar meus queridos{W:90}{PAGE}membros dos S.T.A.R.S. {W:40} | E, infelizmente, tive que abrir<br>mão dos meus queridos{W:90}{PAGE}membros dos S.T.A.R.S.{W:40} |
-| `st5/r513.dat:s12[39]` | {W:130} | Foi você que matou Enrico com<br>suas mãos sujas e corruptas! {W:130} | Você matou o Enrico com suas<br>próprias mãos sujas!{W:130} |
-| `st5/r513.dat:s12[40]` | {W:80} | Desgraçado! {W:80} | Seu filho da puta!{W:80} |
-| `st5/r513.dat:s12[41]` | {W:80} | Enrico? Sim. Sou um<br>homem justo. {W:80} | Enrico? Sim. Eu sou um<br>homem justo.{W:80} |
-| `st5/r513.dat:s12[42]` | {W:250} | Vou destruir todos os<br>membros dos S.T.A.R.S. junto{W:90}{PAGE}com este lugar! {W:80} | Vou destruir todos vocês dos<br>S.T.A.R.S. junto com{W:90}{PAGE}este lugar inteiro!{W:80} |
-| `st5/r513.dat:s12[43]` | {W:30} | Seu... {W:30} | Seu…!{W:30} |
-| `st5/r513.dat:s12[44]` | {W:80} | E hora da aula de<br>biologia. {W:80} | É hora de uma pequena<br>demonstração.{W:80} |
-| `st5/r513.dat:s12[45]` | {W:60} | Levante. {W:60} | Erga-se.{W:60} |
-| `st5/r513.dat:s12[46]` | {W:60} | Levante. {W:60} | Erga-se.{W:60} |
-| `st5/r513.dat:s12[47]` | {W:90} | A forma de vida suprema. {W:90} | A forma de vida suprema…{W:90} |
-| `st5/r513.dat:s12[48]` | {W:90} | Tyrant! {W:90} | Tyrant!{W:90} |
-| `st5/r513.dat:s12[49]` | {W:90} | Wesker, você ficou<br>completamente louco. {W:90} | Wesker, você ficou senil!{W:90} |
-| `st5/r513.dat:s12[50]` | {W:90} | Chris, você nunca vai<br>entender. {W:90} | Chris, você nunca vai<br>entender.{W:90} |
-| `st5/r513.dat:s12[51]` | {W:60} | é magnífico! {W:60} | É magnífico!{W:60} |
-| `st5/r513.dat:s12[52]` | {W:40} | Wesker... {W:40} | Wesker…{W:40} |
-| `st5/r513.dat:s12[53]` | {W:60} | Venha, aberração de laboratório. {W:70} | Venha, sua aberração de<br>laboratório!{W:70} |
-| `st5/r513.dat:s12[54]` | {W:30} | Rebecca ! {W:30} | Rebecca!{W:30} |
-| `st5/r513.dat:s12[55]` | {W:60} | Chris. {W:60} | Chris.{W:60} |
-| `st5/r513.dat:s12[56]` | {W:90} | Ainda bem que você vestiu o<br>colete à prova de balas. {W:90} | Ainda bem que você estava de<br>colete à prova de balas.{W:90} |
-| `st5/r513.dat:s12[57]` | {W:120} | Não temos mais nada a fazer<br>aqui. Vamos. {W:120} | Não resta mais nada para<br>fazermos aqui. Vamos logo.{W:120} |
-| `st5/r513.dat:s12[58]` | {W:60} | Ok. {W:60} | OK.{W:60} |
-| `st5/r513.dat:s12[59]` | {W:60} | Chris ! {W:60} | Chris!{W:60} |
-| `st5/r513.dat:s12[60]` | {W:60} | Rebecca! Você está viva! {W:60} | Rebecca! Você está viva!{W:60} |
-| `st5/r513.dat:s12[61]` | {W:60} | Sim. {W:60} | Sim.{W:60} |
-| `st5/r513.dat:s12[62]` | {W:60} | Não temos mais nada a fazer<br>aqui. {W:60} | Não resta mais nada para<br>fazermos aqui.{W:60} |
-| `st5/r513.dat:s12[63]` | {W:30} | Vamos. {W:30} | Vamos.{W:30} |
-| `st5/r513.dat:s12[64]` | {W:30} | Wesker ! {W:30} | Wesker!{W:30} |
-| `st5/r513.dat:s12[65]` | {W:60} | Barry é mesmo decepcionante. {W:60} | O Barry é tão decepcionante.{W:60} |
-| `st5/r513.dat:s12[66]` | {W:90} | Pena que ele não era um<br>bom blefador. {W:90} | Pena que ele não sabia<br>blefar muito bem.{W:90} |
-| `st5/r513.dat:s12[68]` | {W:80} | Então era você por trás<br>de tudo isso. {W:80} | Então era você por trás<br>de tudo isso.{W:80} |
-| `st5/r513.dat:s12[69]` | {W:60} | Por que eliminar os<br>S.T.A.R.S.? {W:60} | Por que eliminar os<br>S.T.A.R.S.?{W:60} |
-| `st5/r513.dat:s12[70]` | {W:120} | Acredite ou não, esse é o plano<br>da Umbrella. {W:120} | Acredite ou não, essa é a<br>intenção da Umbrella.{W:120} |
-| `st5/r513.dat:s12[71]` | {W:120} | E os S.T.A.R.S. são bem<br>incômodos, não? {W:120} | E os S.T.A.R.S. são bem<br>inconvenientes, não acha?{W:120} |
-| `st5/r513.dat:s12[72]` | {W:90} | Você é como esses monstros,<br>um escravo{W:70}{PAGE}da Umbrella. {W:20} | Você é igual a esses monstros:<br>um escravo{W:70}{PAGE}da Umbrella!{W:20} |
-| `st5/r513.dat:s12[73]` | {W:120} | Você é bem esperta. {W:120} | Você é bem esperta.{W:120} |
-| `st5/r513.dat:s12[74]` | {W:60} | Acho que você me<br>entendeu mal. {W:60} | Acho que você me interpretou<br>mal.{W:60} |
-| `st5/r513.dat:s12[75]` | {W:60} | Esses monstros não são nada. {W:60} | Esses monstros não são nada.{W:60} |
-| `st5/r513.dat:s12[76]` | {W:90} | Vou destruí-los junto com<br>este laboratório. {W:90} | Vou destruí-los junto com<br>todo este laboratório.{W:90} |
-| `st5/r513.dat:s12[77]` | {W:120} | Isso encerrará minha relação<br>com a Umbrella. {W:120} | Isso encerrará meu vínculo<br>com a Umbrella.{W:120} |
-| `st5/r513.dat:s12[78]` | {W:90} | O quê? {W:90} | O quê?{W:90} |
-| `st5/r513.dat:s12[79]` | {W:90} | O que está tramando? {W:90} | O que você está tramando?{W:90} |
-| `st5/r513.dat:s12[80]` | {W:60} | Quero mostrar algo a<br>você. {W:60} | Há algo que eu gostaria de<br>mostrar a você.{W:60} |
-| `st5/r513.dat:s12[81]` | {W:30} | Wesker ! {W:30} | Wesker!{W:30} |
-| `st5/r513.dat:s12[82]` | {W:60} | Obrigado, Barry. {W:60} | Obrigado, Barry.{W:60} |
-| `st5/r513.dat:s12[83]` | {W:40} | Ora, ora... {W:40} | Ora, ora…{W:40} |
-| `st5/r513.dat:s12[84]` | {W:60} | Não culpe Barry por tudo. {W:60} | Não culpe o Barry por tudo.{W:60} |
-| `st5/r513.dat:s12[85]` | {W:180} | Ouvi dizer que sua mulher<br>e suas duas lindas filhas{W:80}{PAGE}estarão em perigo se ele<br>não me obedecer{W:70}{PAGE}à risca. {W:30} | Ouvi dizer que a esposa e as<br>duas lindas filhas dele{W:80}{PAGE}estarão em perigo se ele não<br>seguir minhas ordens{W:70}{PAGE}à risca.{W:30} |
-| `st5/r513.dat:s12[87]` | {W:80} | Ahh... Wesker, você é<br>patético. {W:80} | Argh… Wesker, você é<br>patético!{W:80} |
-| `st5/r513.dat:s12[88]` | {W:70} | No seu lugar, eu não me<br>preocuparia. {W:70} | Eu não me preocuparia se<br>fosse você.{W:70} |
-| `st5/r513.dat:s12[89]` | {W:70} | Logo você não terá mais<br>com que se preocupar. {W:70} | Logo você não terá mais com<br>o que se preocupar.{W:70} |
-| `st5/r513.dat:s12[90]` | {W:60} | Por que eliminar os<br>S.T.A.R.S.? {W:60} | Por que eliminar os<br>S.T.A.R.S.?{W:60} |
-| `st5/r513.dat:s12[91]` | {W:80} | Acredite ou não, esse é o plano<br>da Umbrella. {W:80} | Acredite ou não, essa é a<br>intenção da Umbrella.{W:80} |
-| `st5/r513.dat:s12[92]` | {W:80} | Você é apenas um escravo<br>da Umbrella. {W:80} | Você não passa de um escravo<br>da Umbrella!{W:80} |
-| `st5/r513.dat:s12[93]` | {W:110} | Você é bem esperta. {W:110} | Você é bem esperta.{W:110} |
-| `st5/r513.dat:s12[94]` | {W:60} | Mas acho que você me<br>entendeu mal. {W:60} | Mas acho que você me<br>interpretou mal.{W:60} |
-| `st5/r513.dat:s12[95]` | {W:60} | Esses monstros não são nada. {W:60} | Esses monstros não são nada.{W:60} |
-| `st5/r513.dat:s12[96]` | {W:90} | Vou destruí-los junto com<br>este laboratório. {W:90} | Vou destruí-los junto com<br>todo este laboratório.{W:90} |
-| `st5/r513.dat:s12[97]` | {W:60} | Barry, suba e espere por nós<br>lá em cima. {W:60} | Barry, suba e espere lá<br>em cima.{W:60} |
-| `st5/r513.dat:s12[98]` | {W:40} | Barry... {W:40} | Barry…{W:40} |
-| `st5/r513.dat:s12[99]` | {W:70} | Não culpe Barry. {W:70} | Tem que adorar o Barry…{W:70} |
-| `st5/r513.dat:s12[100]` | {W:70} | Ele deve estar com muito medo<br>da Umbrella. {W:70} | Ele deve ter muito medo da<br>Umbrella.{W:70} |
-| `st5/r513.dat:s12[101]` | {W:60} | Você fez a família dele de<br>refém! {W:60} | Você e a Umbrella fizeram a<br>família dele de refém!{W:60} |
-| `st5/r513.dat:s12[102]` | {W:40} | Desgraçado! {W:40} | Seu desgraçado!{W:40} |
-| `st5/r513.dat:s12[103]` | {W:110} | Umbrella ? {W:110} | Umbrella?{W:110} |
-| `st5/r513.dat:s12[104]` | {W:110} | Eu o controlei com<br>recompensas e ameaças. {W:110} | Bem, usei promessas e ameaças<br>para intimidá-lo,{W:110} |
-| `st5/r513.dat:s12[105]` | {W:60} | Mas ele não tinha nada a ver<br>com a Umbrella. {W:60} | mas não teve nada a ver com<br>a Umbrella.{W:60} |
-| `st5/r513.dat:s12[106]` | {W:90} | Só usei Barry para<br>meus próprios interesses. {W:90} | Só usei o Barry para meus<br>próprios interesses.{W:90} |
-| `st5/r513.dat:s12[107]` | {W:120} | Mesmo que você e Barry pensem<br>que eu seguia as{W:80}{PAGE}ordens da Umbrella. {W:40} | Embora você e o Barry achassem<br>que eu seguia ordens{W:80}{PAGE}da Umbrella.{W:40} |
-| `st5/r513.dat:s12[108]` | {W:90} | O quê!? O que você<br>está tramando!? {W:90} | O quê?! O que você está<br>tramando?!{W:90} |
-| `st5/r513.dat:s12[109]` | {W:70} | Bem, deve ser hora da<br>aula de biologia. {W:70} | Acho que é hora de uma<br>demonstração.{W:70} |
-| `st5/r513.dat:s12[110]` | {W:40} | é magnífico! {W:40} | É magnífico!{W:40} |
-| `st5/r513.dat:s12[111]` | {W:60} | Tudo isso por esse monstro. {W:60} | Tudo isso por esse monstro…{W:60} |
-| `st5/r513.dat:s12[112]` | {W:60} | Você sabe que odeio<br>despedidas. {W:60} | Sabe, eu odeio despedidas.{W:60} |
-| `st5/r513.dat:s12[113]` | {W:30} | Barry... {W:30} | Barry…{W:30} |
-| `st5/r513.dat:s12[114]` | {W:60} | Perdoe-me. {W:60} | Perdoe-me…{W:60} |
-| `st5/r513.dat:s12[115]` | {W:60} | Não, não é culpa sua. {W:60} | Não, a culpa não é sua!{W:60} |
-| `st5/r513.dat:s12[116]` | {W:60} | E culpa da Umbrella e de<br>Wesker. {W:60} | É culpa da Umbrella e do<br>Wesker!{W:60} |
-| `st5/r513.dat:s12[117]` | {W:50} | Mesmo colocando minha família em risco, {W:50} | Mesmo pondo minha família<br>em perigo,{W:50} |
-| `st5/r513.dat:s12[118]` | {W:100} | eu não poderia trair meus<br>amigos de novo. {W:100} | eu não suportaria trair meus<br>amigos outra vez…{W:100} |
-| `st5/r513.dat:s12[119]` | {W:15} | Droga! {W:15} | Droga!{W:15} |
-| `st5/r513.dat:s12[120]` | {W:15} | Droga! {W:15} | Droga!{W:15} |
-| `st5/r513.dat:s12[121]` | {W:120} | Jill e Barry... Juntos no<br>inferno! {W:120} | Jill e Barry… juntos no<br>inferno!{W:120} |
-| `st5/r513.dat:s12[122]` | {W:60} | Quer lutar? {W:60} | Vai encarar?!{W:60} |
-| `st5/r513.dat:s12[123]` | {W:60} | O quê? {W:60} | O quê?!{W:60} |
-| `st5/r513.dat:s12[124]` | {W:30} | Cedo demais... {W:30} | Cedo demais?!{W:30} |
-| `st5/r513.dat:s12[125]` | {W:30} | Não, Barry! {W:30} | Não, Barry!{W:30} |
-| `st5/r513.dat:s12[126]` | {W:50} | Seu monstro mutante!! {W:60} | Sua aberração mutante!!{W:60} |
-| `st5/r513.dat:s12[127]` | {W:60} | Barry ! Barry ! {W:60} | Barry! Barry!{W:60} |
-| `st5/r513.dat:s12[129]` | {W:60} | Ah... você está bem! {W:60} | Ah… você está bem!{W:60} |
-| `st5/r513.dat:s12[130]` | {W:60} | Jill... desculpe. {W:60} | Jill… me desculpe.{W:60} |
-| `st5/r513.dat:s12[131]` | {W:60} | Foi estupidez minha... {W:60} | Eu fui um tolo…{W:60} |
-| `st5/r513.dat:s12[132]` | {W:40} | Wesker ? {W:40} | Wesker?{W:40} |
-| `st5/r513.dat:s12[133]` | {W:40} | Ele se foi... {W:40} | Ele sumiu…{W:40} |
-| `st5/r513.dat:s12[134]` | {W:50} | Vamos sair daqui agora. {W:50} | Vamos sair daqui agora.{W:50} |
-| `st5/r513.dat:s12[135]` | {W:90} | A forma de vida suprema. {W:90} | A forma de vida suprema…{W:90} |
-| `st5/r513.dat:s12[136]` | {W:90} | Tyrant! {W:90} | Tyrant!{W:90} |
-| `st5/r513.dat:s12[137]` | {W:90} | Vocês fizeram experiências<br>com cobaias{W:70}{PAGE}humanas... não... {W:50} | Vocês fizeram experimentos<br>em cobaias{W:70}{PAGE}humanas… Não…{W:50} |
-| `st5/r513.dat:s12[138]` | {W:80} | é magnífico! {W:80} | É magnífico!{W:80} |
-| `st5/r513.dat:s12[139]` | {W:60} | Tudo isso por esse monstro. {W:60} | Tudo isso por esse monstro…{W:60} |
-| `st5/r513.dat:s12[140]` | {W:90} | Você nunca vai entender. {W:90} | Você nunca vai entender.{W:90} |
-| `st5/r513.dat:s12[141]` | {W:60} | Vou acabar com você, seu<br>monstro! {W:70} | Vou acabar com você, seu<br>monstro!{W:70} |
-| `st5/r514.dat:s12[0]` | {W:60} | Autodestruição<br>ativada. {W:60}           | Autodestruição ativada.{W:60} |
-| `st5/r514.dat:s12[1]` | {W:60} | Todo o pessoal deve evacuar<br>imediatamente. {W:60}         | Todo o pessoal deve evacuar<br>imediatamente.{W:60} |
-| `st5/r514.dat:s12[2]` | {W:60} | Desativando e liberando as<br>fechaduras. {W:60}   | Desativando e liberando<br>todas as travas.{W:60} |
-| `st5/r514.dat:s12[3]` | {W:70} | Isso deve ser obra de Wesker.<br>Vamos depressa. {W:70}   | Isso deve ser obra do Wesker.<br>Vamos depressa.{W:70} |
+| `st5/r513.dat:s12[0]` | Wesker.{W:30} | Wesker. {W:30} | Wesker.{W:30} |
+| `st5/r513.dat:s12[1]` | So you've come.{W:40} | Então, você veio. {W:40} | Então você veio.{W:40} |
+| `st5/r513.dat:s12[2]` | Chris you make me proud.{W:80} | Chris, estou orgulhoso de você. {W:80} | Chris, tenho orgulho de você.{W:80} |
+| `st5/r513.dat:s12[3]` | But of course, you are one of my men.{W:70} | Nada surpreendente: você é um<br>dos meus homens, afinal. {W:70} | Claro, você é um dos meus<br>homens.{W:70} |
+| `st5/r513.dat:s12[4]` | Thanks.{W:30} | Obrigado. {W:30} | Obrigado.{W:30} |
+| `st5/r513.dat:s12[5]` | Since when, Wesker?{W:55} | Desde quando, Wesker? {W:55} | Desde quando, Wesker?{W:55} |
+| `st5/r513.dat:s12[6]` | I'm afraid I don't know what you're<br>talking about.{W:80} | Desculpe, não sei do que<br>está falando. {W:80} | Receio não saber do que você<br>está falando.{W:80} |
+| `st5/r513.dat:s12[7]` | Since when have they been slipping you<br>a paycheck!?{W:100} | Desde quando você faz<br>bico por fora?! {W:100} | Desde quando eles estão<br>pagando você por fora?!{W:100} |
+| `st5/r513.dat:s12[8]` | I think you're a bit confused.{W:80} | Acho que você não entendeu<br>tudo. {W:80} | Acho que você está um pouco<br>confuso…{W:80} |
+| `st5/r513.dat:s12[9]` | I've always been with Umbrella.{W:80} | Sempre estive do lado<br>da Umbrella. {W:80} | Eu sempre estive com a<br>Umbrella.{W:80} |
+| `st5/r513.dat:s12[10]` | And S.T.A.R.S. were Umbrella's—{W:80} | E a S.T.A.R.S. era da Umbrella... {W:80} | E os S.T.A.R.S. eram da<br>Umbrella…{W:80} |
+| `st5/r513.dat:s12[11]` | No, rather, my little piggies.{W:110} | enfim, meus porquinhos. {W:100} | Quer dizer… minhas cobaias.{W:100} |
+| `st5/r513.dat:s12[12]` | The Tyrant Virus leaked polluting this<br>whole place.{W:90} | Um vazamento do Vírus Tyrant<br>contaminou toda a área. {W:90} | O Vírus Tyrant vazou,<br>contaminando todo este lugar.{W:90} |
+| `st5/r513.dat:s12[13]` | And unfortunately I had to give up my<br>lovely members of S.T.A.R.S.{W:130} | E, infelizmente, tive que<br>abandonar meus queridos{W:90}{PAGE}membros dos S.T.A.R.S. {W:40} | E, infelizmente, tive que abrir<br>mão dos meus queridos{W:90}{PAGE}membros dos S.T.A.R.S.{W:40} |
+| `st5/r513.dat:s12[14]` | You killed them with your own<br>dirty hands!{W:100} | Foi você que os matou com suas<br>mãos sujas e corruptas! {W:100} | Então você os matou com suas<br>próprias mãos sujas!{W:100} |
+| `st5/r513.dat:s12[15]` | You son of a bitch!{W:50} | Seu filho da puta! {W:50} | Seu filho da puta!{W:50} |
+| `st5/r513.dat:s12[16]` | No..{W:30} | Não... {W:30} | Não…{W:30} |
+| `st5/r513.dat:s12[17]` | Oh yes dear.{W:90} | Ah, sim, meu caro. {W:90} | Ah, sim, mocinha…{W:90} |
+| `st5/r513.dat:s12[18]` | Just like this.{W:40} | Exatamente assim: {W:30} | Bem assim.{W:30} |
+| `st5/r513.dat:s12[19]` | Rebecca!{W:30} | Rebecca ! {W:30} | Rebecca!{W:30} |
+| `st5/r513.dat:s12[20]` | Don't move!{W:30} | Não se mexa! {W:30} | Não se mexa!{W:30} |
+| `st5/r513.dat:s12[21]` | You...{W:30} | Seu... {W:30} | Seu…!{W:30} |
+| `st5/r513.dat:s12[22]` | I don't think you want to die just yet.{W:80} | Não sei se você quer<br>morrer agora. {W:80} | Acho que você não quer<br>morrer ainda.{W:80} |
+| `st5/r513.dat:s12[23]` | I have something that's of some interest<br>to you.{W:70} | Tenho algo que deve<br>interessar você. {W:70} | Tenho algo que deve<br>interessar a você.{W:70} |
+| `st5/r513.dat:s12[24]` | Wesker!{W:30} | Wesker ! {W:30} | Wesker!{W:30} |
+| `st5/r513.dat:s12[25]` | So you've come.{W:40} | Então, você veio. {W:40} | Então você veio.{W:40} |
+| `st5/r513.dat:s12[26]` | Chris you make me proud.{W:80} | Chris, estou orgulhoso de você. {W:80} | Chris, tenho orgulho de você.{W:80} |
+| `st5/r513.dat:s12[27]` | But of course, you are one of my men.{W:70} | Nada surpreendente: você é um<br>dos meus homens, afinal. {W:70} | Claro, você é um dos meus<br>homens.{W:70} |
+| `st5/r513.dat:s12[28]` | Thanks.{W:30} | Obrigado. {W:30} | Obrigado.{W:30} |
+| `st5/r513.dat:s12[29]` | Since when, Wesker?{W:55} | Desde quando, Wesker? {W:55} | Desde quando, Wesker?{W:55} |
+| `st5/r513.dat:s12[30]` | I'm afraid I don't know what you're<br>talking about.{W:80} | Desculpe, não sei do que<br>está falando. {W:80} | Receio não saber do que você<br>está falando.{W:80} |
+| `st5/r513.dat:s12[31]` | Since when have they been slipping you a<br>paycheck!?{W:100} | Desde quando você faz<br>bico por fora?! {W:100} | Desde quando eles estão<br>pagando você por fora?!{W:100} |
+| `st5/r513.dat:s12[32]` | I think you're a bit confused.{W:80} | Acho que você não entendeu<br>tudo. {W:80} | Acho que você está um pouco<br>confuso…{W:80} |
+| `st5/r513.dat:s12[33]` | I've always been with Umbrella.{W:80} | Sempre estive do lado<br>da Umbrella. {W:80} | Eu sempre estive com a<br>Umbrella.{W:80} |
+| `st5/r513.dat:s12[34]` | And S.T.A.R.S. were Umbrella's—{W:80} | E os S.T.A.R.S. sempre foram seus... {W:80} | E os S.T.A.R.S. sempre foram<br>deles…{W:80} |
+| `st5/r513.dat:s12[35]` | No, rather, my little piggies.{W:115} | enfim, meus fantoches. {W:60} | Quer dizer… meus fantoches.{W:60} |
+| `st5/r513.dat:s12[37]` | The Tyrant Virus leaked polluting this<br>whole place.{W:90} | Um vazamento do Vírus Tyrant<br>contaminou toda a área. {W:90} | O Vírus Tyrant vazou,<br>contaminando todo este lugar.{W:90} |
+| `st5/r513.dat:s12[38]` | And unfortunately I had to give up my<br>lovely members of S.T.A.R.S.{W:130} | E, infelizmente, tive que<br>abandonar meus queridos{W:90}{PAGE}membros dos S.T.A.R.S. {W:40} | E, infelizmente, tive que abrir<br>mão dos meus queridos{W:90}{PAGE}membros dos S.T.A.R.S.{W:40} |
+| `st5/r513.dat:s12[39]` | You killed Enrico with your own<br>dirty hands!{W:130} | Foi você que matou Enrico com<br>suas mãos sujas e corruptas! {W:130} | Você matou o Enrico com suas<br>próprias mãos sujas!{W:130} |
+| `st5/r513.dat:s12[40]` | You son of a bitch!{W:80} | Desgraçado! {W:80} | Seu filho da puta!{W:80} |
+| `st5/r513.dat:s12[41]` | Enrico? Yes.{W:80} | Enrico? Sim. Sou um<br>homem justo. {W:80} | Enrico? Sim. Eu sou um<br>homem justo.{W:80} |
+| `st5/r513.dat:s12[42]` | I'm a fair man.{W:65}{PAGE}I'll destroy all of you S.T.A.R.S.<br>along with this entire place!{W:105} | Vou destruir todos os<br>membros dos S.T.A.R.S. junto{W:90}{PAGE}com este lugar! {W:80} | Vou destruir todos vocês dos<br>S.T.A.R.S. junto com{W:90}{PAGE}este lugar inteiro!{W:80} |
+| `st5/r513.dat:s12[43]` | You...{W:30} | Seu... {W:30} | Seu…!{W:30} |
+| `st5/r513.dat:s12[44]` | Time for show and tell.{W:80} | E hora da aula de<br>biologia. {W:80} | É hora de uma pequena<br>demonstração.{W:80} |
+| `st5/r513.dat:s12[45]` | Get up.{W:60} | Levante. {W:60} | Erga-se.{W:60} |
+| `st5/r513.dat:s12[46]` | Get up.{W:60} | Levante. {W:60} | Erga-se.{W:60} |
+| `st5/r513.dat:s12[47]` | The ultimate life-form—{W:90} | A forma de vida suprema. {W:90} | A forma de vida suprema…{W:90} |
+| `st5/r513.dat:s12[48]` | Tyrant!{W:90} | Tyrant! {W:90} | Tyrant!{W:90} |
+| `st5/r513.dat:s12[49]` | Wesker, you've become senile.{W:90} | Wesker, você ficou<br>completamente louco. {W:90} | Wesker, você ficou senil!{W:90} |
+| `st5/r513.dat:s12[50]` | Chris, you'll never understand.{W:90} | Chris, você nunca vai<br>entender. {W:90} | Chris, você nunca vai<br>entender.{W:90} |
+| `st5/r513.dat:s12[51]` | It's magnificent.{W:60} | é magnífico! {W:60} | É magnífico!{W:60} |
+| `st5/r513.dat:s12[52]` | Wesker...{W:40} | Wesker... {W:40} | Wesker…{W:40} |
+| `st5/r513.dat:s12[53]` | C'mon you test-tube freak.{W:100} | Venha, aberração de laboratório. {W:70} | Venha, sua aberração de<br>laboratório!{W:70} |
+| `st5/r513.dat:s12[54]` | Rebecca!{W:30} | Rebecca ! {W:30} | Rebecca!{W:30} |
+| `st5/r513.dat:s12[55]` | Chris.{W:60} | Chris. {W:60} | Chris.{W:60} |
+| `st5/r513.dat:s12[56]` | It's a good thing you were wearing your<br>bullet proof vest.{W:90} | Ainda bem que você vestiu o<br>colete à prova de balas. {W:90} | Ainda bem que você estava de<br>colete à prova de balas.{W:90} |
+| `st5/r513.dat:s12[57]` | There's nothing left for us to do here.<br>Let's get moving.{W:120} | Não temos mais nada a fazer<br>aqui. Vamos. {W:120} | Não resta mais nada para<br>fazermos aqui. Vamos logo.{W:120} |
+| `st5/r513.dat:s12[58]` | OK.{W:60} | Ok. {W:60} | OK.{W:60} |
+| `st5/r513.dat:s12[59]` | Chris!{W:60} | Chris ! {W:60} | Chris!{W:60} |
+| `st5/r513.dat:s12[60]` | Rebecca! You're alive!{W:60} | Rebecca! Você está viva! {W:60} | Rebecca! Você está viva!{W:60} |
+| `st5/r513.dat:s12[61]` | Yeah.{W:60} | Sim. {W:60} | Sim.{W:60} |
+| `st5/r513.dat:s12[62]` | There's nothing left for us to do here.{W:60} | Não temos mais nada a fazer<br>aqui. {W:60} | Não resta mais nada para<br>fazermos aqui.{W:60} |
+| `st5/r513.dat:s12[63]` | Let's get moving.{W:30} | Vamos. {W:30} | Vamos.{W:30} |
+| `st5/r513.dat:s12[64]` | Wesker!{W:30} | Wesker ! {W:30} | Wesker!{W:30} |
+| `st5/r513.dat:s12[65]` | Barry's a disappointment.{W:60} | Barry é mesmo decepcionante. {W:60} | O Barry é tão decepcionante.{W:60} |
+| `st5/r513.dat:s12[66]` | It's too bad he wasn't much of<br>a Poker player.{W:90} | Pena que ele não era um<br>bom blefador. {W:90} | Pena que ele não sabia<br>blefar muito bem.{W:90} |
+| `st5/r513.dat:s12[68]` | You were behind all of this.{W:80} | Então era você por trás<br>de tudo isso. {W:80} | Então era você por trás<br>de tudo isso.{W:80} |
+| `st5/r513.dat:s12[69]` | Why eliminate S.T.A.R.S.?{W:60} | Por que eliminar os<br>S.T.A.R.S.? {W:60} | Por que eliminar os<br>S.T.A.R.S.?{W:60} |
+| `st5/r513.dat:s12[70]` | Believe it or not, that's<br>Umbrella's intention.{W:120} | Acredite ou não, esse é o plano<br>da Umbrella. {W:120} | Acredite ou não, essa é a<br>intenção da Umbrella.{W:120} |
+| `st5/r513.dat:s12[71]` | So having S.T.A.R.S. nosing about is an<br>inconvenience.{W:120} | E os S.T.A.R.S. são bem<br>incômodos, não? {W:120} | E os S.T.A.R.S. são bem<br>inconvenientes, não acha?{W:120} |
+| `st5/r513.dat:s12[72]` | You're just like all the other “things,”<br>a slave of Umbrella.{W:90} | Você é como esses monstros,<br>um escravo{W:70}{PAGE}da Umbrella. {W:20} | Você é igual a esses monstros:<br>um escravo{W:70}{PAGE}da Umbrella!{W:20} |
+| `st5/r513.dat:s12[73]` | Smart girl.{W:120} | Você é bem esperta. {W:120} | Você é bem esperta.{W:120} |
+| `st5/r513.dat:s12[74]` | But I think you misunderstand me.{W:60} | Acho que você me<br>entendeu mal. {W:60} | Acho que você me interpretou<br>mal.{W:60} |
+| `st5/r513.dat:s12[75]` | The “things” you mention are nothing.{W:60} | Esses monstros não são nada. {W:60} | Esses monstros não são nada.{W:60} |
+| `st5/r513.dat:s12[76]` | I'll burn all of them along with this<br>entire laboratory.{W:90} | Vou destruí-los junto com<br>este laboratório. {W:90} | Vou destruí-los junto com<br>todo este laboratório.{W:90} |
+| `st5/r513.dat:s12[77]` | That will be the end of my connection<br>with Umbrella.{W:120} | Isso encerrará minha relação<br>com a Umbrella. {W:120} | Isso encerrará meu vínculo<br>com a Umbrella.{W:120} |
+| `st5/r513.dat:s12[78]` | What?{W:90} | O quê? {W:90} | O quê?{W:90} |
+| `st5/r513.dat:s12[79]` | What are you planning?{W:90} | O que está tramando? {W:90} | O que você está tramando?{W:90} |
+| `st5/r513.dat:s12[80]` | I want to show you something.{W:60} | Quero mostrar algo a<br>você. {W:60} | Há algo que eu gostaria de<br>mostrar a você.{W:60} |
+| `st5/r513.dat:s12[81]` | Wesker!{W:30} | Wesker ! {W:30} | Wesker!{W:30} |
+| `st5/r513.dat:s12[82]` | Thank you, Barry.{W:60} | Obrigado, Barry. {W:60} | Obrigado, Barry.{W:60} |
+| `st5/r513.dat:s12[83]` | Well, what do you know?{W:40} | Ora, ora... {W:40} | Ora, ora…{W:40} |
+| `st5/r513.dat:s12[84]` | Oh, don't blame Barry for everything.{W:60} | Não culpe Barry por tudo. {W:60} | Não culpe o Barry por tudo.{W:60} |
+| `st5/r513.dat:s12[85]` | I hear that his better half and two<br>lovely daughters will be in danger{W:116}{PAGE}if he doesn't do everything I tell him to.{W:64} | Ouvi dizer que sua mulher<br>e suas duas lindas filhas{W:80}{PAGE}estarão em perigo se ele<br>não me obedecer{W:70}{PAGE}à risca. {W:30} | Ouvi dizer que a esposa e as<br>duas lindas filhas dele{W:80}{PAGE}estarão em perigo se ele não<br>seguir minhas ordens{W:70}{PAGE}à risca.{W:30} |
+| `st5/r513.dat:s12[87]` | Wesker, you're pathetic.{W:80} | Ahh... Wesker, você é<br>patético. {W:80} | Argh… Wesker, você é<br>patético!{W:80} |
+| `st5/r513.dat:s12[88]` | Well, you shouldn't worry too much,<br>dear.{W:70} | No seu lugar, eu não me<br>preocuparia. {W:70} | Eu não me preocuparia se<br>fosse você.{W:70} |
+| `st5/r513.dat:s12[89]` | You'll be free from all of this anyway.{W:70} | Logo você não terá mais<br>com que se preocupar. {W:70} | Logo você não terá mais com<br>o que se preocupar.{W:70} |
+| `st5/r513.dat:s12[90]` | Why eliminate S.T.A.R.S.?{W:60} | Por que eliminar os<br>S.T.A.R.S.? {W:60} | Por que eliminar os<br>S.T.A.R.S.?{W:60} |
+| `st5/r513.dat:s12[91]` | Believe it or not, that's<br>Umbrella's intention.{W:80} | Acredite ou não, esse é o plano<br>da Umbrella. {W:80} | Acredite ou não, essa é a<br>intenção da Umbrella.{W:80} |
+| `st5/r513.dat:s12[92]` | You're just a slave of Umbrella.{W:80} | Você é apenas um escravo<br>da Umbrella. {W:80} | Você não passa de um escravo<br>da Umbrella!{W:80} |
+| `st5/r513.dat:s12[93]` | Smart girl.{W:110} | Você é bem esperta. {W:110} | Você é bem esperta.{W:110} |
+| `st5/r513.dat:s12[94]` | But I think you misunderstand me.{W:60} | Mas acho que você me<br>entendeu mal. {W:60} | Mas acho que você me<br>interpretou mal.{W:60} |
+| `st5/r513.dat:s12[95]` | The “things” you mention are nothing.{W:60} | Esses monstros não são nada. {W:60} | Esses monstros não são nada.{W:60} |
+| `st5/r513.dat:s12[96]` | I'll burn all of them along with this<br>entire laboratory.{W:90} | Vou destruí-los junto com<br>este laboratório. {W:90} | Vou destruí-los junto com<br>todo este laboratório.{W:90} |
+| `st5/r513.dat:s12[97]` | Barry, go up on the ground and<br>wait there.{W:60} | Barry, suba e espere por nós<br>lá em cima. {W:60} | Barry, suba e espere lá<br>em cima.{W:60} |
+| `st5/r513.dat:s12[98]` | Barry...{W:40} | Barry... {W:40} | Barry…{W:40} |
+| `st5/r513.dat:s12[99]` | You gotta love Barry.{W:70} | Não culpe Barry. {W:70} | Tem que adorar o Barry…{W:70} |
+| `st5/r513.dat:s12[100]` | He must really be afraid of Umbrella.{W:70} | Ele deve estar com muito medo<br>da Umbrella. {W:70} | Ele deve ter muito medo da<br>Umbrella.{W:70} |
+| `st5/r513.dat:s12[101]` | You and Umbrella took his family!{W:60} | Você fez a família dele de<br>refém! {W:60} | Você e a Umbrella fizeram a<br>família dele de refém!{W:60} |
+| `st5/r513.dat:s12[102]` | You bastard!{W:40} | Desgraçado! {W:40} | Seu desgraçado!{W:40} |
+| `st5/r513.dat:s12[103]` | Umbrella?{W:110} | Umbrella ? {W:110} | Umbrella?{W:110} |
+| `st5/r513.dat:s12[104]` | Well, I used some carrots and sticks to<br>cow him.{W:110} | Eu o controlei com<br>recompensas e ameaças. {W:110} | Bem, usei promessas e ameaças<br>para intimidá-lo,{W:110} |
+| `st5/r513.dat:s12[105]` | But it had nothing to do with Umbrella.{W:60} | Mas ele não tinha nada a ver<br>com a Umbrella. {W:60} | mas não teve nada a ver com<br>a Umbrella.{W:60} |
+| `st5/r513.dat:s12[106]` | I just used Barry for my<br>personal interests.{W:90} | Só usei Barry para<br>meus próprios interesses. {W:90} | Só usei o Barry para meus<br>próprios interesses.{W:90} |
+| `st5/r513.dat:s12[107]` | Though both you and Barry seem to think<br>I was following Umbrella's orders.{W:120} | Mesmo que você e Barry pensem<br>que eu seguia as{W:80}{PAGE}ordens da Umbrella. {W:40} | Embora você e o Barry achassem<br>que eu seguia ordens{W:80}{PAGE}da Umbrella.{W:40} |
+| `st5/r513.dat:s12[108]` | What? What are you planning!?{W:90} | O quê!? O que você<br>está tramando!? {W:90} | O quê?! O que você está<br>tramando?!{W:90} |
+| `st5/r513.dat:s12[109]` | I guess it's time for show and tell.{W:70} | Bem, deve ser hora da<br>aula de biologia. {W:70} | Acho que é hora de uma<br>demonstração.{W:70} |
+| `st5/r513.dat:s12[110]` | It's magnificent.{W:40} | é magnífico! {W:40} | É magnífico!{W:40} |
+| `st5/r513.dat:s12[111]` | For the sake of this "thing."{W:60} | Tudo isso por esse monstro. {W:60} | Tudo isso por esse monstro…{W:60} |
+| `st5/r513.dat:s12[112]` | You know I hate goodbyes.{W:60} | Você sabe que odeio<br>despedidas. {W:60} | Sabe, eu odeio despedidas.{W:60} |
+| `st5/r513.dat:s12[113]` | Barry...{W:30} | Barry... {W:30} | Barry…{W:30} |
+| `st5/r513.dat:s12[114]` | Forgive me.{W:60} | Perdoe-me. {W:60} | Perdoe-me…{W:60} |
+| `st5/r513.dat:s12[115]` | No, you're not to blame.{W:60} | Não, não é culpa sua. {W:60} | Não, a culpa não é sua!{W:60} |
+| `st5/r513.dat:s12[116]` | It's Umbrella and Wesker.{W:60} | E culpa da Umbrella e de<br>Wesker. {W:60} | É culpa da Umbrella e do<br>Wesker!{W:60} |
+| `st5/r513.dat:s12[117]` | Even if it meant my family—{W:50} | Mesmo colocando minha família em risco, {W:50} | Mesmo pondo minha família<br>em perigo,{W:50} |
+| `st5/r513.dat:s12[118]` | I couldn't bear turning my back on my<br>friends again.{W:100} | eu não poderia trair meus<br>amigos de novo. {W:100} | eu não suportaria trair meus<br>amigos outra vez…{W:100} |
+| `st5/r513.dat:s12[119]` | Shit!{W:15} | Droga! {W:15} | Droga!{W:15} |
+| `st5/r513.dat:s12[120]` | Damn it!{W:15} | Droga! {W:15} | Droga!{W:15} |
+| `st5/r513.dat:s12[121]` | Jill and Barry together...in hell!{W:120} | Jill e Barry... Juntos no<br>inferno! {W:120} | Jill e Barry… juntos no<br>inferno!{W:120} |
+| `st5/r513.dat:s12[122]` | You wanna piece of me?{W:60} | Quer lutar? {W:60} | Vai encarar?!{W:60} |
+| `st5/r513.dat:s12[123]` | Wha?{W:60} | O quê? {W:60} | O quê?!{W:60} |
+| `st5/r513.dat:s12[124]` | Premature...{W:30} | Cedo demais... {W:30} | Cedo demais?!{W:30} |
+| `st5/r513.dat:s12[125]` | No Barry!{W:30} | Não, Barry! {W:30} | Não, Barry!{W:30} |
+| `st5/r513.dat:s12[126]` | You viral cultured freak!{W:50} | Seu monstro mutante!! {W:60} | Sua aberração mutante!!{W:60} |
+| `st5/r513.dat:s12[127]` | Barry! Barry!{W:60} | Barry ! Barry ! {W:60} | Barry! Barry!{W:60} |
+| `st5/r513.dat:s12[129]` | You're OK!{W:60} | Ah... você está bem! {W:60} | Ah… você está bem!{W:60} |
+| `st5/r513.dat:s12[130]` | Jill...sorry.{W:60} | Jill... desculpe. {W:60} | Jill… me desculpe.{W:60} |
+| `st5/r513.dat:s12[131]` | That was careless of me.{W:60} | Foi estupidez minha... {W:60} | Eu fui um tolo…{W:60} |
+| `st5/r513.dat:s12[132]` | Wesker?{W:40} | Wesker ? {W:40} | Wesker?{W:40} |
+| `st5/r513.dat:s12[133]` | He's gone.{W:40} | Ele se foi... {W:40} | Ele sumiu…{W:40} |
+| `st5/r513.dat:s12[134]` | First let's just get out of here.{W:50} | Vamos sair daqui agora. {W:50} | Vamos sair daqui agora.{W:50} |
+| `st5/r513.dat:s12[135]` | The ultimate life-form—{W:90} | A forma de vida suprema. {W:90} | A forma de vida suprema…{W:90} |
+| `st5/r513.dat:s12[136]` | Tyrant!{W:90} | Tyrant! {W:90} | Tyrant!{W:90} |
+| `st5/r513.dat:s12[137]` | You couldn't have been experimenting on<br>people... No...{W:140} | Vocês fizeram experiências<br>com cobaias{W:70}{PAGE}humanas... não... {W:50} | Vocês fizeram experimentos<br>em cobaias{W:70}{PAGE}humanas… Não…{W:50} |
+| `st5/r513.dat:s12[138]` | It's beautiful.{W:80} | é magnífico! {W:80} | É magnífico!{W:80} |
+| `st5/r513.dat:s12[139]` | For the sake of this "thing."{W:60} | Tudo isso por esse monstro. {W:60} | Tudo isso por esse monstro…{W:60} |
+| `st5/r513.dat:s12[140]` | You'll never understand.{W:90} | Você nunca vai entender. {W:90} | Você nunca vai entender.{W:90} |
+| `st5/r513.dat:s12[141]` | I'll deal with you freak!{W:95} | Vou acabar com você, seu<br>monstro! {W:70} | Vou acabar com você, seu<br>monstro!{W:70} |
+| `st5/r514.dat:s12[0]` | The self-destruct system has<br>been activated.{W:60} | Autodestruição<br>ativada. {W:60}           | Autodestruição ativada.{W:60} |
+| `st5/r514.dat:s12[1]` | All personnel must evacuate immediately.{W:60} | Todo o pessoal deve evacuar<br>imediatamente. {W:60}         | Todo o pessoal deve evacuar<br>imediatamente.{W:60} |
+| `st5/r514.dat:s12[2]` | Deactivating and releasing all locks.{W:60} | Desativando e liberando as<br>fechaduras. {W:60}   | Desativando e liberando<br>todas as travas.{W:60} |
+| `st5/r514.dat:s12[3]` | Wesker must have set it off.<br>Let's hurry!{W:70} | Isso deve ser obra de Wesker.<br>Vamos depressa. {W:70}   | Isso deve ser obra do Wesker.<br>Vamos depressa.{W:70} |
 
 </details>

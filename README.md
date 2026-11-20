@@ -73,7 +73,7 @@ re1-remake-gc-ptbr/
 │   └── DIFF_COMPLETO.md         # Tabela completa com todas as 1.972 entradas alteradas
 ├── patch/
 │   ├── README.md                # Detalhes técnicos e SHA-256 do patch
-│   └── re1_ptbr_assets.patch    # Deltas XOR+LZMA dos gráficos traduzidos e main.dol (7,95 MB)
+│   └── re1_ptbr_assets.patch    # Deltas XOR+LZMA dos gráficos traduzidos e main.dol (7,91 MB)
 ├── texts/                       # 8 bancos JSON com 100% dos textos revisados (2.140 entradas)
 │   ├── core.json                # etc/core.dat (219 entradas)
 │   ├── subscr_items.json        # subscr/subscr.dat Tabela 1 (376 entradas)

@@ -87,7 +87,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:80}",
+            "orig": "Richard's doing well, Chris.\nHe should recover soon.{W:80}",
             "trad_fan": "Richard está bem, Chris.\nEle logo vai se recuperar. {W:80} ",
             "text_pt": "Richard está bem, Chris.\nEle logo vai se recuperar.{W:80}"
           },
@@ -97,7 +97,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}{PAGE}{W:30}{W:40}",
+            "orig": "Good...{W:20}{PAGE}{W:30}Richard needs you now.{W:40}",
             "trad_fan": "Bem... {W:20}{PAGE}{W:30}Richard precisa de você. {W:40} ",
             "text_pt": "Que bom.{W:20}{PAGE}{W:30}Richard precisa de você agora.{W:40}"
           },
@@ -107,7 +107,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:100}",
+            "orig": "As soon as Richard gets better,\nwe'll come after you.{W:100}",
             "trad_fan": "Quando Richard melhorar,  \niremos até você.     {W:100}",
             "text_pt": "Assim que Richard melhorar,\nnós iremos atrás de você.{W:100}"
           },
@@ -117,7 +117,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:50}",
+            "orig": "Rebecca.\nYou OK with a gun?{W:50}",
             "trad_fan": "Rebecca. Você se sente\nbem com uma arma?    {W:70} ",
             "text_pt": "Rebecca, sabe se virar\ncom uma arma?{W:70}"
           },
@@ -127,7 +127,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "Yes.{W:20}",
             "trad_fan": "Sim… {W:20} ",
             "text_pt": "Sim…{W:20}"
           },
@@ -137,7 +137,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:80}",
+            "orig": "Alright.\nI'm gonna continue my investigation.{W:80}",
             "trad_fan": "Muito bem. Vou continuar\ninvestigando. {W:80}         ",
             "text_pt": "Certo. Vou continuar\ninvestigando.{W:80}"
           },
@@ -147,7 +147,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:90}",
+            "orig": "Be careful. OK?{W:90}",
             "trad_fan": "Tome cuidado, tá? {W:90}",
             "text_pt": "Tome cuidado… está bem?{W:90}"
           },
@@ -157,7 +157,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:85}",
+            "orig": "This room is equipped with all sorts of\nmedical supplies.{W:85}",
             "trad_fan": "Esta sala possui vários tipos\nde equipamentos e produtos\nmédicos.{W:30}",
             "text_pt": "Há vários equipamentos e\nmedicamentos nesta sala.{W:85}"
           },
@@ -177,7 +177,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "Yeah, would you?{W:20}",
             "trad_fan": "Sim, por favor. {W:20}    ",
             "text_pt": "Sim, por favor.{W:20}"
           },
@@ -187,7 +187,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "Thanks.{W:20}",
             "trad_fan": "Valeu. {W:20}",
             "text_pt": "Obrigado.{W:20}"
           },
@@ -197,7 +197,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:150}",
+            "orig": "Somebody sure knows how to get a deal.{W:75}{PAGE}Most of the medical supplies here are\nfrom Umbrella.{W:75}",
             "trad_fan": "Devem ter preços de\natacado. Maioria{W:75}{PAGE}dos materiais e\nremédios é da{W:50}{PAGE}empresa Umbrella. {W:25}",
             "text_pt": "Alguém aqui sabe mesmo\nconseguir um bom acordo...{W:75}{PAGE}A maioria dos suprimentos\nmédicos aqui{W:50}{PAGE}é da Umbrella.{W:25}"
           },
@@ -207,7 +207,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "Umbrella?{W:30}",
             "trad_fan": "Umbrella? {W:30}",
             "text_pt": "Umbrella?{W:30}"
           },
@@ -217,7 +217,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:25}",
+            "orig": "Don't you know?{W:25}",
             "trad_fan": "Nunca ouviu falar? {W:25}    ",
             "text_pt": "Nunca ouviu falar?{W:25}"
           },
@@ -227,7 +227,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:2}{W:86}{PAGE}{W:12}{W:135}",
+            "orig": "{W:2}They're only the biggest tax payers\naround here. They make most of these{W:86}{PAGE}{W:12}medicines right here, home grown in\nRaccoon City.{W:135}",
             "trad_fan": "{W:2}E a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam aqui a maior\nparte dos remédios, uma{W:75}{PAGE}especialidade de Raccoon City.{W:60}",
             "text_pt": "{W:2}É a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam quase todos\nestes remédios aqui mesmo,{W:75}{PAGE}em Raccoon City.{W:60}"
           },
@@ -237,7 +237,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:100}",
+            "orig": "But there's not much left.\nSo, take care of yourself.{W:100}",
             "trad_fan": "Mas não resta muito.\nTome cuidado. {W:100}                   ",
             "text_pt": "Mas já não resta muito.\nTome cuidado.{W:100}"
           },
@@ -247,7 +247,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:35}",
+            "orig": "Take care, Chris.{W:35}",
             "trad_fan": "Cuidado, Chris. {W:35}",
             "text_pt": "Cuidado, Chris.{W:35}"
           },
@@ -257,7 +257,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:35}{PAGE}{W:5}{W:75}",
+            "orig": "No, I'm OK. {W:35}{PAGE}{W:5}But if something should\nhappen to me, I'm counting on you.{W:75}",
             "trad_fan": "Não, tudo bem.{W:35}{PAGE}{W:5}Mas se algo acontecer comigo,\nconto com você.{W:60}{PAGE}{W:15}            ",
             "text_pt": "Não, estou bem.{W:35}{PAGE}{W:5}Mas, se algo acontecer comigo,\nconto com você.{W:75}"
           },
@@ -267,7 +267,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:35}{PAGE}{W:5}{W:120}",
+            "orig": "No problem.{W:35}{PAGE}{W:5}But we're very short on medical\nsupplies. So take care of yourself.{W:120}",
             "trad_fan": "Sem problema.{W:35}{PAGE}{W:5}Mas temos poucos\nmedicamentos.{W:60}{PAGE}Tome muito cuidado. {W:60}                          ",
             "text_pt": "Pode deixar.{W:35}{PAGE}{W:5}Mas temos poucos\nmedicamentos.{W:60}{PAGE}Tome muito cuidado.{W:60}"
           },
@@ -287,7 +287,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:70}",
+            "orig": "Well, this is it.\nWe're out of medicine.{W:70}",
             "trad_fan": "Bem, acabou. Não há mais\nremédios. {W:70}",
             "text_pt": "É, acabou. Não há mais\nremédios.{W:70}"
           },
@@ -297,7 +297,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:55}",
+            "orig": "Don't do anything I wouldn't do.{W:55}",
             "trad_fan": "Não se arrisque. {W:55} ",
             "text_pt": "Não se arrisque demais.{W:55}"
           },
@@ -307,7 +307,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:60}",
+            "orig": "He should be fine with a little\nmore time.{W:60}",
             "trad_fan": "Ele deve se recuperar\nrapidamente.{W:60}",
             "text_pt": "Ele deve se recuperar\nlogo.{W:60}"
           },
@@ -337,7 +337,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "Barry?{W:20}",
             "trad_fan": "Barry?{W:20}",
             "text_pt": "Barry?{W:20}"
           },
@@ -347,7 +347,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "Barry!?{W:20}",
             "trad_fan": "Barry!?{W:20}",
             "text_pt": "Barry!?{W:20}"
           },
@@ -726,7 +726,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "A dining room...{W:30}",
             "trad_fan": "Uma sala de jantar...{W:30}",
             "text_pt": "Uma sala de jantar...{W:30}"
           },
@@ -736,7 +736,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:50}",
+            "orig": "I think you'd better take a look\nat this.{W:50}",
             "trad_fan": "Venha ver\nisto.                  {W:50}",
             "text_pt": "Venha dar uma olhada nisto.{W:50}"
           },
@@ -746,7 +746,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "What is it?{W:20}",
             "trad_fan": "O que é isto?         {W:20}",
             "text_pt": "O que é isso?{W:20}"
           },
@@ -756,7 +756,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:15}",
+            "orig": "Blood...{W:15}",
             "trad_fan": "Sangue...  {W:15}",
             "text_pt": "Sangue...{W:15}"
           },
@@ -766,7 +766,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:10}",
+            "orig": "Jill{W:10}",
             "trad_fan": "Jill, {W:10}",
             "text_pt": "Jill.{W:10}"
           },
@@ -776,7 +776,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:120}",
+            "orig": "See if you can find any other clues.\nI'll be examining this.{W:120}",
             "trad_fan": "tente encontrar outras\npistas.      {W:70}{PAGE}Vou examinar isto.   {W:50}",
             "text_pt": "Veja se encontra outras\npistas.{W:70}{PAGE}Eu vou examinar isto.{W:50}"
           },
@@ -786,7 +786,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:50}",
+            "orig": "Let's just hope it's not Chris's.{W:50}",
             "trad_fan": "Espero que esse não seja\no sangue do Chris.{W:50}",
             "text_pt": "Espero que este não seja\no sangue do Chris.{W:50}"
           },
@@ -796,7 +796,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "Barry...{W:20}",
             "trad_fan": "Barry... {W:20}",
             "text_pt": "Barry...{W:20}"
           },
@@ -806,7 +806,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:10}",
+            "orig": "Barry!{W:10}",
             "trad_fan": "Barry! {W:10}",
             "text_pt": "Barry!{W:10}"
           },
@@ -816,7 +816,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:15}",
+            "orig": "What is it?{W:15}",
             "trad_fan": "O que foi?            {W:15}",
             "text_pt": "O que houve?{W:15}"
           },
@@ -826,7 +826,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:35}",
+            "orig": "Look out! It's a monster.{W:35}",
             "trad_fan": "Cuidado! Um monstro.  {W:35}",
             "text_pt": "Cuidado! É um monstro!{W:35}"
           },
@@ -836,7 +836,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "Let me take care of it!{W:30}",
             "trad_fan": "Deixe comigo.            {W:30}",
             "text_pt": "Deixe comigo!{W:30}"
           },
@@ -846,7 +846,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:55}",
+            "orig": "What the hell is this thing!?{W:55}",
             "trad_fan": "Mas que diabos é\nessa coisa !?                   {W:55}",
             "text_pt": "Mas que diabos é\nessa coisa!?{W:55}"
           },
@@ -856,7 +856,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:85}",
+            "orig": "I found Kenneth...\nkilled by this thing.{W:85}",
             "trad_fan": "Encontrei Kenneth... morto\npor esse monstro...{W:85}",
             "text_pt": "Encontrei o Kenneth... morto\npor essa coisa.{W:85}"
           },
@@ -866,7 +866,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:40}",
+            "orig": "Let's report this to Wesker.{W:40}",
             "trad_fan": "Vamos avisar Wesker.{W:40}",
             "text_pt": "Vamos avisar o Wesker.{W:40}"
           },
@@ -876,7 +876,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:45}",
+            "orig": "Got cold feet already?{W:45}",
             "trad_fan": "Já está com medo?        {W:45}",
             "text_pt": "Já está ficando com medo?{W:45}"
           },
@@ -886,7 +886,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:25}",
+            "orig": "That's not like you.{W:25}",
             "trad_fan": "Isso nem parece você.   {W:40}",
             "text_pt": "Isso não é do seu feitio.{W:40}"
           },
@@ -896,7 +896,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}",
+            "orig": "Who is it?{W:20}",
             "trad_fan": "Quem é?      {W:20}",
             "text_pt": "Quem está aí?{W:20}"
           },
@@ -906,7 +906,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:40}",
+            "orig": "You! Freeze!{W:40}",
             "trad_fan": "Ali ! Pare !             {W:40}",
             "text_pt": "Ei, você! Parado!{W:40}"
           },
@@ -916,7 +916,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:70}",
+            "orig": "Get away from him, Jill! He's insane!{W:70}",
             "trad_fan": "Afaste-se dele, Jill! Ele está\nlouco!{W:70}",
             "text_pt": "Afaste-se dele, Jill!\nEle enlouqueceu!{W:70}"
           },
@@ -926,7 +926,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:40}",
+            "orig": "What the hell?{W:40}",
             "trad_fan": "Mas o que...          {W:40}",
             "text_pt": "Mas que diabos...?{W:40}"
           },
@@ -936,7 +936,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:45}",
+            "orig": "We better report this to Wesker.{W:45}",
             "trad_fan": "Vamos avisar Wesker sobre\nisso.{W:55}",
             "text_pt": "Vamos avisar o Wesker\nsobre isso.{W:55}"
           }
@@ -1092,7 +1092,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Is everyone alright?{W:40}",
             "trad_fan": "Todos estão bem? {W:40}       ",
             "text_pt": "Estão todos bem?{W:40}"
           },
@@ -1112,7 +1112,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Barry? Where's Barry?{W:60}",
             "trad_fan": "Barry? Onde ele está? {W:60} ",
             "text_pt": "Barry? Onde ele está?{W:60}"
           },
@@ -1122,7 +1122,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "He's...{W:60}",
             "trad_fan": "Está...   {W:60}",
             "text_pt": "Ele...{W:60}"
           },
@@ -1142,7 +1142,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "No...{W:40}",
             "trad_fan": "Nada.  {W:40}",
             "text_pt": "Não...{W:40}"
           },
@@ -1152,7 +1152,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "What was that?{W:60}",
             "trad_fan": "O que foi isso?                {W:60}",
             "text_pt": "O que foi isso?{W:60}"
           },
@@ -1162,7 +1162,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "I'll go and check it out.{W:60}",
             "trad_fan": "Vou verificar. {W:60}     ",
             "text_pt": "Eu vou verificar.{W:60}"
           },
@@ -1172,7 +1172,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Alright. Jill and I will stay and\nsecure this area.{W:90}",
             "trad_fan": "Certo. Jill e eu ficaremos\naqui protegendo a área.{W:60}{PAGE}{W:30}",
             "text_pt": "Certo. Jill e eu ficaremos\naqui protegendo a área.{W:90}"
           },
@@ -1182,7 +1182,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Chris...{W:60}",
             "trad_fan": "Chris... {W:60}",
             "text_pt": "Chris...{W:60}"
           },
@@ -1192,7 +1192,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Take care.{W:60}",
             "trad_fan": "Cuidado. {W:60}",
             "text_pt": "Tome cuidado.{W:60}"
           },
@@ -1202,7 +1202,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Yeah.{W:35}",
             "trad_fan": "Sim. {W:35}",
             "text_pt": "Pode deixar.{W:35}"
           },
@@ -1212,7 +1212,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "That gunfire, I'm counting on you to\ninvestigate, Chris.{W:100}",
             "trad_fan": "Conto com você para descobrir\nde onde veio o tiro, Chris.{W:70}{PAGE}{W:30}",
             "text_pt": "Conto com você para descobrir\nde onde veio o tiro, Chris.{W:100}"
           },
@@ -1222,7 +1222,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "You got it Wesker.{W:40}",
             "trad_fan": "Certo, Wesker. {W:40}",
             "text_pt": "Entendido, Wesker.{W:40}"
           },
@@ -1232,7 +1232,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Wesker!? Jill!?{W:60}",
             "trad_fan": "Wesker! ? Jill  !? {W:60}",
             "text_pt": "Wesker!? Jill!?{W:60}"
           },
@@ -1242,7 +1242,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Where did they go?{W:60}",
             "trad_fan": "Onde eles foram...? {W:60}    ",
             "text_pt": "Para onde eles foram...?{W:60}"
           },
@@ -1252,7 +1252,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "What is this place?{W:60}",
             "trad_fan": "Que lugar é este?                     {W:60}",
             "text_pt": "Que lugar é este?{W:60}"
           },
@@ -1262,7 +1262,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Not quite your ordinary house,\nthat's for sure.{W:75}",
             "trad_fan": "Definitivamente não é uma\ncasa comum.{W:75}",
             "text_pt": "Definitivamente não é uma\ncasa comum.{W:75}"
           },
@@ -1272,7 +1272,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Hey Wesker, where's Chris?{W:75}",
             "trad_fan": "Wesker, onde está Chris?  {W:75}",
             "text_pt": "Wesker, onde está o Chris?{W:75}"
           },
@@ -1282,7 +1282,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Jill, no!{W:30}",
             "trad_fan": "Jill, pare! {W:30}",
             "text_pt": "Pare, Jill!{W:30}"
           },
@@ -1292,7 +1292,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "You don't want to go back out there.{W:60}",
             "trad_fan": "Você não deve voltar\npara lá. {W:60}",
             "text_pt": "Você não vai querer voltar\nlá para fora.{W:60}"
           },
@@ -1302,7 +1302,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "But we've got to find—{W:30}",
             "trad_fan": "Mas precisamos encontrá-lo. {W:30}",
             "text_pt": "Mas precisamos encontrá-lo!{W:30}"
           },
@@ -1312,7 +1312,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "What was that?{W:30}",
             "trad_fan": "O que foi isso?                {W:30}",
             "text_pt": "O que foi isso?{W:30}"
           },
@@ -1322,7 +1322,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Chris?{W:30}",
             "trad_fan": "Chris...? {W:30}",
             "text_pt": "Chris...?{W:30}"
           },
@@ -1332,7 +1332,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "No...{W:30}",
             "trad_fan": "Não... {W:30}",
             "text_pt": "Não...{W:30}"
           },
@@ -1342,7 +1342,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Jill, go and investigate.{W:60}",
             "trad_fan": "Jill, vá ver o que é isso.{W:60}",
             "text_pt": "Jill, vá verificar o que foi.{W:60}"
           },
@@ -1352,7 +1352,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "I'm going with her.{W:30}",
             "trad_fan": "Eu vou com ela.    {W:30}",
             "text_pt": "Eu vou com ela.{W:30}"
           },
@@ -1362,7 +1362,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Chris and I go back a long way.{W:60}",
             "trad_fan": "Chris e eu passamos por muita\ncoisa juntos. {W:60}",
             "text_pt": "Chris e eu já passamos por\nmuita coisa juntos.{W:60}"
           },
@@ -1372,7 +1372,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Alright. You two go.\nI'll secure this area.{W:60}",
             "trad_fan": "Vou proteger a área.       {W:60}",
             "text_pt": "Vou proteger esta área.{W:60}"
           },
@@ -1382,7 +1382,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Stay sharp!{W:30}",
             "trad_fan": "Fiquem atentos!         {W:30}",
             "text_pt": "Fiquem atentos!{W:30}"
           },
@@ -1402,7 +1402,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Wesker!{W:60}",
             "trad_fan": "Wesker!  {W:60}",
             "text_pt": "Wesker!{W:60}"
           },
@@ -1412,7 +1412,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Jill, help me look for him.{W:90}",
             "trad_fan": "Jill, me ajude a encontrá-lo.{W:90}",
             "text_pt": "Jill, ajude-me a procurá-lo.{W:90}"
           },
@@ -1422,7 +1422,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "But let's not leave this hall.{W:60}",
             "trad_fan": " Fique no hall?          {W:60}",
             "text_pt": "E não vamos sair deste salão.{W:60}"
           },
@@ -1432,7 +1432,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Good idea.{W:40}",
             "trad_fan": "Boa ideia.  {W:40}",
             "text_pt": "Boa ideia.{W:40}"
           },
@@ -1442,7 +1442,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Barry.{W:60}",
             "trad_fan": "Barry. {W:60}",
             "text_pt": "Barry.{W:60}"
           },
@@ -1452,7 +1452,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Any luck Jill?{W:60}",
             "trad_fan": "Novidades, Jill!?    {W:60}",
             "text_pt": "Achou alguma coisa, Jill?{W:60}"
           },
@@ -1462,7 +1462,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "No, nothing.{W:25}",
             "trad_fan": "Não há nada. {W:25}",
             "text_pt": "Nada.{W:25}"
           },
@@ -1472,7 +1472,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "What's going on around here?{W:60}",
             "trad_fan": "O que está acontecendo? {W:60}",
             "text_pt": "O que está acontecendo aqui?{W:60}"
           },
@@ -1482,7 +1482,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "I can't figure it out.{W:60}",
             "trad_fan": "Não entendo.           {W:60}",
             "text_pt": "Não consigo entender.{W:60}"
           },
@@ -1492,7 +1492,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Same here.{W:60}",
             "trad_fan": "Nem eu.       {W:60}",
             "text_pt": "Nem eu.{W:60}"
           },
@@ -1502,7 +1502,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Chris and now Wesker.{W:60}",
             "trad_fan": "Chris e agora Wesker.       {W:60}",
             "text_pt": "Primeiro o Chris, agora\no Wesker.{W:60}"
           },
@@ -1512,7 +1512,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "There's not much we can do.{W:60}",
             "trad_fan": "Pouco podemos fazer.                   {W:60}",
             "text_pt": "Bem, não há muito o que\nfazer.{W:60}"
           },
@@ -1522,7 +1522,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "We can search for him separately.{W:100}",
             "trad_fan": "Podemos procurá-lo      \nseparados.  {W:100}",
             "text_pt": "Vamos procurá-lo\nseparadamente.{W:100}"
           },
@@ -1532,7 +1532,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "I'll investigate the dining room again.{W:60}",
             "trad_fan": "Vou voltar para a sala de     \njantar. {W:60}",
             "text_pt": "Vou verificar a sala de\njantar de novo.{W:60}"
           },
@@ -1542,7 +1542,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Ok, then I'll try the door on\nthe other side.{W:60}",
             "trad_fan": "Certo, vou tentar a porta do   \noutro lado.   {W:60}",
             "text_pt": "Certo, vou tentar a porta\ndo outro lado.{W:60}"
           },
@@ -1552,7 +1552,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "This mansion is gigantic.{W:60}",
             "trad_fan": "Esta mansão é enorme.{W:60}",
             "text_pt": "Esta mansão é enorme.{W:60}"
           },
@@ -1562,7 +1562,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "We could easily get lost.\nLet's start from the first floor.{W:100}",
             "trad_fan": "E fácil se perder aqui.\nVamos começar pelo{W:60}{PAGE}andar térreo.{W:40}",
             "text_pt": "É fácil se perder aqui.\nVamos começar pelo{W:60}{PAGE}1º andar.{W:40}"
           },
@@ -1572,7 +1572,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Oh I almost forgot.{W:60}",
             "trad_fan": "Ah, quase esqueci.    {W:60}",
             "text_pt": "Ah, quase me esqueci.{W:60}"
           },
@@ -1582,7 +1582,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "It's a lock pick.{W:60}",
             "trad_fan": "Tenho uma gazua.              {W:60}",
             "text_pt": "É uma gazua.{W:60}"
           },
@@ -1592,7 +1592,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "You'd make better use of it.{W:60}",
             "trad_fan": "Vai ser mais útil para você. {W:60}",
             "text_pt": "Você fará melhor uso dela.{W:60}"
           },
@@ -1612,7 +1612,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Thanks. I may need it.{W:60}",
             "trad_fan": "Obrigada. Talvez eu precise.        {W:60}",
             "text_pt": "Obrigada. Talvez eu precise.{W:60}"
           },
@@ -1622,7 +1622,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Listen. If something happens—{W:70}{PAGE}—let's meet up in this hall.{W:60}",
             "trad_fan": "Se acontecer alguma coisa,           {W:70}{PAGE}nos vemos neste hall.        {W:50}",
             "text_pt": "Escute, se acontecer algo,{W:70}{PAGE}vamos nos encontrar neste\nsalão.{W:50}"
           },
@@ -1642,7 +1642,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Got it?{W:60}",
             "trad_fan": "Entendeu? {W:60}",
             "text_pt": "Entendido?{W:60}"
           },
@@ -1652,7 +1652,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "OK.{W:60}",
             "trad_fan": "OK. {W:60}",
             "text_pt": "Certo.{W:60}"
           },
@@ -1662,7 +1662,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Barry.{W:15}",
             "trad_fan": "Barry. {W:15}",
             "text_pt": "Barry.{W:15}"
           },
@@ -1672,7 +1672,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Got any good news?{W:60}",
             "trad_fan": "Jill. Alguma novidade?     {W:60}",
             "text_pt": "Jill. Alguma boa notícia?{W:60}"
           },
@@ -1682,7 +1682,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Other than I'm still alive in this{W:40}",
             "trad_fan": "Além de eu estar           {W:40}",
             "text_pt": "Além de eu ainda estar{W:40}"
           },
@@ -1692,7 +1692,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Can't say it's much safer here either.{W:60}",
             "trad_fan": "Não estamos exatamente\nseguros aqui. {W:60}            ",
             "text_pt": "Não dá para dizer que aqui\nseja muito mais seguro.{W:60}"
           },
@@ -1702,7 +1702,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "We'd better secure our escape\nroute first.{W:60}",
             "trad_fan": "Precisamos proteger o caminho\naté a saída.{W:60}",
             "text_pt": "É melhor garantirmos uma\nrota de fuga primeiro.{W:60}"
           },
@@ -1712,7 +1712,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "There's gotta be a back door somewhere.{W:60}",
             "trad_fan": "Deve haver uma porta\nnos fundos.{W:60}",
             "text_pt": "Deve haver uma porta dos\nfundos em algum lugar.{W:60}"
           },
@@ -1722,7 +1722,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Alright then. Let's split up again.{W:60}",
             "trad_fan": "Certo. Vamos nos separar\nde novo.   {W:60}",
             "text_pt": "Certo. Vamos nos separar\nde novo.{W:60}"
           },
@@ -1732,7 +1732,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Hey, hold on a sec! Look what\nI've found.{W:60}",
             "trad_fan": "Ei, espere um minuto!\nVeja o que encontrei. {W:60}",
             "text_pt": "Ei, espere um segundo!\nVeja o que encontrei.{W:60}"
           },
@@ -1742,7 +1742,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "What?{W:60}",
             "trad_fan": "O quê? {W:60}",
             "text_pt": "O quê?{W:60}"
           },
@@ -1752,7 +1752,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "A can of fizz.{W:60}",
             "trad_fan": "Granadas.    {W:60}",
             "text_pt": "Uma latinha efervescente!{W:60}"
           },
@@ -1762,7 +1762,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "It's sure to yellow and mellow\nthose \"things.\"{W:60}",
             "trad_fan": "Essas 'coisas' não vão\ngostar disto.{W:60}",
             "text_pt": "Vai derreter e acalmar\naquelas coisas.{W:60}"
           },
@@ -1772,7 +1772,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "It's yours.{W:60}",
             "trad_fan": "é sua.{W:60}",
             "text_pt": "É sua.{W:60}"
           },
@@ -1782,7 +1782,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Hopefully you won't have to use it.{W:60}",
             "trad_fan": "Espero que jamais precise\nusar isso.       {W:60}",
             "text_pt": "Espero que você não precise\nusar isso.{W:60}"
           },
@@ -1792,7 +1792,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "What about you?{W:60}",
             "trad_fan": "E você?  {W:60}",
             "text_pt": "E você?{W:60}"
           },
@@ -1802,7 +1802,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Oh, don't worry. I like the buddy-system\nwe have here.{W:100}",
             "trad_fan": "Fique tranquila. Estou em\nboa companhia.        {W:100}",
             "text_pt": "Não se preocupe. Gosto da\nparceria que temos aqui...{W:100}"
           },
@@ -1812,7 +1812,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Thanks, I'll take it.{W:60}",
             "trad_fan": "Obrigado, vou pegar.       {W:60}",
             "text_pt": "Entendi... Obrigada,\nvou levar.{W:60}"
           },
@@ -1822,7 +1822,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "See you later.{W:60}",
             "trad_fan": "Tchau.  {W:60}",
             "text_pt": "Até mais.{W:60}"
           },
@@ -1832,7 +1832,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Ciao.{W:30}",
             "trad_fan": "Tchau {W:30}",
             "text_pt": "Tchau.{W:30}"
           },
@@ -1842,7 +1842,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "See you later.{W:60}",
             "trad_fan": "Tchau.  {W:60}",
             "text_pt": "Até mais.{W:60}"
           },
@@ -1852,7 +1852,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Ciao.{W:30}",
             "trad_fan": "Tchau {W:30}",
             "text_pt": "Até logo.{W:30}"
           },
@@ -1862,7 +1862,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "There are only three S.T.A.R.S. members \nleft now.{W:60}",
             "trad_fan": "Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30}",
             "text_pt": "Restam apenas três membros\ndos S.T.A.R.S. agora:{W:70}"
           },
@@ -1872,7 +1872,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Captain Wesker, Jill, and myself.{W:60}",
             "trad_fan": "O capitão Wesker, Jill e\neu.{W:60}",
             "text_pt": "O capitão Wesker, Jill\ne eu.{W:60}"
           },
@@ -1882,7 +1882,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "We don't know where Barry is...{W:60}",
             "trad_fan": "Não sabemos onde\nBarry foi parar...{W:60}",
             "text_pt": "Não sabemos onde Barry\nfoi parar...{W:60}"
           },
@@ -1892,7 +1892,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "There are only three S.T.A.R.S. members\nleft now.{W:60}",
             "trad_fan": "Somos apenas três membros da{W:40}{PAGE}equipe S.T.A.R.S. {W:30}",
             "text_pt": "Restam apenas três membros\ndos S.T.A.R.S. agora:{W:70}"
           },
@@ -1902,7 +1902,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Captain Wesker, Barry, and myself.{W:60}",
             "trad_fan": "O capitão Wesker, Barry e\neu.{W:60}",
             "text_pt": "O capitão Wesker, Barry\ne eu.{W:60}"
           },
@@ -1912,7 +1912,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "We don't know where Chris is...{W:60}",
             "trad_fan": "Não sabemos onde\nChris foi parar... {W:60}",
             "text_pt": "Não sabemos onde Chris\nfoi parar...{W:60}"
           },
@@ -1922,7 +1922,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "That gunfire, I'm counting on you to\ninvestigate, Jill.{W:110}",
             "trad_fan": "Conto com você para descobrir\nde onde veio o tiro, Jill.{W:70}{PAGE}{W:40}",
             "text_pt": "Conto com você para descobrir\nde onde veio o tiro, Jill.{W:110}"
           },
@@ -1932,7 +1932,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Sure thing Wesker.{W:25}",
             "trad_fan": "Sem problema, Wesker.{W:25}",
             "text_pt": "Pode deixar, Wesker.{W:25}"
           },
@@ -1942,7 +1942,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Oh Jill.{W:40}",
             "trad_fan": "",
             "text_pt": ""
           },
@@ -1952,7 +1952,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "I see.{W:60}",
             "trad_fan": "Entendo... {W:60}",
             "text_pt": "Entendo...{W:60}"
           },
@@ -1962,7 +1962,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Alright. You two go.{W:60}",
             "trad_fan": "Certo. Sigam juntos.              {W:60}",
             "text_pt": "Certo. Vão vocês dois.{W:60}"
           },
@@ -1972,7 +1972,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "OK.{W:60}",
             "trad_fan": "Tá. {W:60}",
             "text_pt": "Certo.{W:60}"
           },
@@ -1982,7 +1982,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "\"madhouse\"?{W:45}{PAGE}No.{W:15}",
             "trad_fan": "ainda viva nesta\n“casa de loucos“? Não. {W:50}            ",
             "text_pt": "viva nesta “casa de loucos”?\nNão.{W:50}"
           }
@@ -2190,7 +2190,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Barry!{W:30}",
             "trad_fan": "Barry! {W:30}",
             "text_pt": "Barry!{W:30}"
           },
@@ -2200,7 +2200,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "That was a close one.{W:60}{PAGE}A second late, you\nwould have fit nicely into a sandwich.{W:80}",
             "trad_fan": "Essa foi por pouco.{W:60}{PAGE}Você quase virou recheio\nde sanduíche. {W:80}          ",
             "text_pt": "Essa foi por pouco.{W:60}{PAGE}Mais um segundo e você teria\nvirado recheio de sanduíche!{W:80}"
           },
@@ -2210,7 +2210,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Really.{W:40}{PAGE}Thanks.{W:50}",
             "trad_fan": "Sério,{W:40}{PAGE}valeu.{W:50}",
             "text_pt": "Pois é...{W:40}{PAGE}Obrigada.{W:50}"
           },
@@ -2220,7 +2220,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "But Barry, didn't you say you were going{W:60}{PAGE}back to the dining room to find other clues?{W:75}{PAGE}I'm glad and all, but why are you here?{W:75}",
             "trad_fan": "Mas Barry, você disse que\nvoltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas,\nnão foi?{W:60}{PAGE}Que bom ver você, mas\no que faz aqui?{W:75}",
             "text_pt": "Mas Barry, você não disse que\nvoltaria à sala de jantar{W:75}{PAGE}para procurar mais pistas?{W:60}{PAGE}Ainda bem que veio, mas\no que faz por aqui?{W:75}"
           },
@@ -2230,7 +2230,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "I just had something I wanted to check.{W:98}",
             "trad_fan": "Eu só queria verificar\numa coisa. {W:98}       ",
             "text_pt": "Ah, eu só queria verificar\numa coisa.{W:98}"
           },
@@ -2240,7 +2240,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Anyway, we should get back to searching\nfor Wesker and Chris.{W:80}",
             "trad_fan": "Certo, vamos continuar\nprocurando Wesker e Chris.{W:80}",
             "text_pt": "Enfim, vamos voltar a procurar\npor Wesker e Chris.{W:80}"
           },
@@ -2250,7 +2250,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Thanks Barry.{W:28}",
             "trad_fan": "Valeu Barry. {W:28}",
             "text_pt": "Obrigada, Barry.{W:28}"
           },
@@ -2260,7 +2260,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Don't mention it.{W:30}",
             "trad_fan": "Não foi nada.{W:30}",
             "text_pt": "Não foi nada.{W:30}"
           },
@@ -2270,7 +2270,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "I owe you one.{W:35}",
             "trad_fan": "Eu te devo uma. {W:35}                ",
             "text_pt": "Eu te devo uma.{W:35}"
           }
@@ -2811,7 +2811,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "It's me, Chris.{W:30}",
             "trad_fan": "Sou eu, Chris. {W:30}   ",
             "text_pt": "Sou eu, Chris.{W:30}"
           },
@@ -2821,7 +2821,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:25}",
+            "orig": "Rebecca!{W:25}",
             "trad_fan": "Rebecca! {W:25}",
             "text_pt": "Rebecca!{W:25}"
           },
@@ -2831,7 +2831,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:70}",
+            "orig": "That sounded like Moonlight Sonata.{W:70}",
             "trad_fan": "Parecia a Sonata ao       \nLuar.          {W:70}",
             "text_pt": "Isso parecia a\n“Sonata ao Luar”.{W:70}"
           },
@@ -2841,7 +2841,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:70}",
+            "orig": "That sounded like Moonlight Sonata.{W:70}",
             "trad_fan": "Ah, é a “Sonata ao Luar“. {W:70}              ",
             "text_pt": "Ah, é a “Sonata ao Luar”.{W:70}"
           },
@@ -2851,7 +2851,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "It's me, Chris.{W:30}",
             "trad_fan": "Sou eu, Chris. {W:30}   ",
             "text_pt": "Sou eu, Chris.{W:30}"
           },
@@ -2861,7 +2861,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:25}",
+            "orig": "You OK?{W:25}",
             "trad_fan": "Bem? {W:25}   ",
             "text_pt": "Você está bem?{W:25}"
           },
@@ -2871,7 +2871,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:90}",
+            "orig": "Yes, I'm OK. Can't grieve forever.{W:90}",
             "trad_fan": "Sim. Preciso superar\nminha tristeza. {W:90}      ",
             "text_pt": "Sim. Preciso superar\na minha tristeza.{W:90}"
           },
@@ -2881,7 +2881,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:50}",
+            "orig": "This is the Moonlight Sonata.{W:50}",
             "trad_fan": "E a Sonata ao Luar.{W:70}",
             "text_pt": "É a “Sonata ao Luar”.{W:70}"
           },
@@ -2891,7 +2891,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "Can you play?{W:30}",
             "trad_fan": "Você sabe tocar?   {W:30}",
             "text_pt": "Você sabe tocar?{W:30}"
           },
@@ -2901,7 +2901,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:40}",
+            "orig": "What was that?{W:40}",
             "trad_fan": "O que foi isso? {W:40}               ",
             "text_pt": "O que foi isso?{W:40}"
           },
@@ -2911,7 +2911,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:70}",
+            "orig": "My interpretation is off a little.{W:70}",
             "trad_fan": "Minha interpretação não é\nperfeita. {W:70}   ",
             "text_pt": "Minha interpretação está um\npouco enferrujada.{W:70}"
           },
@@ -2931,7 +2931,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:70}",
+            "orig": "Sure, but don't get too carried away.{W:70}",
             "trad_fan": "Ok... mas não se esqueça do\nresto. {W:70}  ",
             "text_pt": "Certo... mas não se distraia\ndemais.{W:70}"
           },
@@ -2941,7 +2941,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:45}",
+            "orig": "Oh I won't.{W:45}",
             "trad_fan": "Não, não se preocupe. {W:45} ",
             "text_pt": "Não, não se preocupe.{W:45}"
           },
@@ -2951,7 +2951,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:80}",
+            "orig": "We'd better get our priorities straight\nand get back to our investigation.{W:80}",
             "trad_fan": "Melhor nos                \nconcentrarmos na busca.       {W:80}",
             "text_pt": "É melhor nos concentrarmos\nna busca.{W:80}"
           },
@@ -2961,7 +2961,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "You're right.{W:30}",
             "trad_fan": "Tem razão. {W:30}   ",
             "text_pt": "Tem razão.{W:30}"
           },
@@ -2971,7 +2971,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "Rebecca?{W:30}",
             "trad_fan": "Rebecca...? {W:30}",
             "text_pt": "Rebecca...?{W:30}"
           },
@@ -2981,7 +2981,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:60}",
+            "orig": "I know, I know, but just a little bit\nlonger.{W:60}",
             "trad_fan": "Eu sei, eu sei. Só mais\num pouco... {W:60}        ",
             "text_pt": "Eu sei, eu sei. Só mais\num pouco...{W:60}"
           },
@@ -2991,7 +2991,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:40}",
+            "orig": "Chris! Chris!{W:40}",
             "trad_fan": "Chris! Chris! {W:40}",
             "text_pt": "Chris! Chris!{W:40}"
           },
@@ -3001,7 +3001,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "I think I got it.{W:30}",
             "trad_fan": "Acho que está bom. {W:30}     ",
             "text_pt": "Acho que peguei o jeito.{W:30}"
           },
@@ -3011,7 +3011,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:40}",
+            "orig": "Practice makes perfect.{W:40}",
             "trad_fan": "Nada melhor que praticar.{W:40}",
             "text_pt": "A prática leva à perfeição.{W:40}"
           },
@@ -3021,7 +3021,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "Huh? What's this!?{W:30}",
             "trad_fan": "O que é isso…? {W:30}        ",
             "text_pt": "O que é isso…?{W:30}"
           },
@@ -3031,7 +3031,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:30}",
+            "orig": "Were you alright in there?{W:30}",
             "trad_fan": "Foi para lá? {W:30}{PAGE}Sim. {W:20}     ",
             "text_pt": "Vai entrar aí?{W:30}{PAGE}Vou.{W:20}"
           },
@@ -3041,7 +3041,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:45}",
+            "orig": "Be careful, Chris.{W:45}",
             "trad_fan": "Tome cuidado, Chris. {W:45}",
             "text_pt": "Tome cuidado, Chris.{W:45}"
           },
@@ -3290,7 +3290,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Oh god. What did I do now?{W:60}",
             "trad_fan": "Meu Deus... o que foi que\neu fiz? {W:60} ",
             "text_pt": "Meu Deus... O que foi que\neu fiz agora?{W:60}"
           },
@@ -3300,7 +3300,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Wesker! Barry! Help!{W:60}",
             "trad_fan": "Wesker… Barry… Socorro… {W:60}    ",
             "text_pt": "Wesker! Barry! Socorro!{W:60}"
           },
@@ -3310,7 +3310,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Jill! You in there!?{W:60}",
             "trad_fan": "Jill… Está aí…? {W:60}  ",
             "text_pt": "Jill! Você está aí!?{W:60}"
           },
@@ -3320,7 +3320,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Barry!? Get me out of here!\nThe door's jammed.{W:100}",
             "trad_fan": "Barry!? Tire-me daqui!\nA porta está presa.{W:100}",
             "text_pt": "Barry!? Me tire daqui!\nA porta está emperrada!{W:100}"
           },
@@ -3330,7 +3330,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Stand back!{W:60}",
             "trad_fan": "Afaste-se…… {W:60}  ",
             "text_pt": "Afaste-se!{W:60}"
           },
@@ -3340,7 +3340,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Grab my hand!{W:50}",
             "trad_fan": "Segure minha mão… {W:50}",
             "text_pt": "Segure a minha mão!{W:50}"
           }
@@ -3789,7 +3789,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "{W:20}{PAGE}{W:10}{W:30}",
+            "orig": "Rebecca!{W:20}{PAGE}{W:10}Is she upstairs?{W:30}",
             "trad_fan": "Rebecca?!{W:30}{PAGE}Ela está lá em cima?{W:40}",
             "text_pt": "Rebecca!?{W:30}{PAGE}Ela está lá em cima!?{W:40}"
           }
@@ -3845,7 +3845,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": " ",
+            "orig": "Huh? What's a S.T.A.R.S. radio\ndoing here?{W:60}",
             "trad_fan": "O que um rádio dos S.T.A.R.S.\nfaz aqui? {W:60}         ",
             "text_pt": "O que um rádio dos S.T.A.R.S.\nestá fazendo aqui?{W:60}"
           },
@@ -3855,7 +3855,7 @@
             "shared_with": null,
             "lead_zero": true,
             "terminated": true,
-            "orig": "",
+            "orig": "Let's hope the thing still works.{W:50}",
             "trad_fan": "Espero que ainda\nfuncione. {W:50}         ",
             "text_pt": "Espero que ainda funcione.{W:50}"
           }
