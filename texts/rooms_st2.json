@@ -373,7 +373,7 @@
             "terminated": true,
             "orig": "We have to get to the others and find\na way out of here.{W:60}",
             "trad_fan": "Temos que achar os outros e\nsair daqui. {W:60}      ",
-            "text_pt": "Temos que achar os outros e\nsair daqui.{W:60}"
+            "text_pt": "Temos que achar os outros e\nencontrar uma saída daqui.{W:60}"
           },
           {
             "id": 7,
@@ -383,7 +383,7 @@
             "terminated": true,
             "orig": "You with me?{W:60}",
             "trad_fan": "De acordo? {W:60}",
-            "text_pt": "De acordo?{W:60}"
+            "text_pt": "Está comigo?{W:60}"
           },
           {
             "id": 8,
@@ -822,7 +822,7 @@
             "terminated": true,
             "orig": "What do you make of it?{W:30}",
             "trad_fan": "Então? {W:30} ",
-            "text_pt": "E então?{W:30}"
+            "text_pt": "O que você acha disso?{W:30}"
           },
           {
             "id": 5,
@@ -832,7 +832,7 @@
             "terminated": true,
             "orig": "Well, I guess we were right about this\nmansion being quite unnatural.{W:105}",
             "trad_fan": "Bem, isso confirma que esta\nmansão não é normal. {W:105}         ",
-            "text_pt": "Bem, isso confirma que esta\ncasa não tem nada de comum.{W:105}"
+            "text_pt": "Bem, acho que acertamos: esta\nmansão não tem nada de normal.{W:105}"
           },
           {
             "id": 6,
@@ -1100,7 +1100,7 @@
             "terminated": true,
             "orig": "Richard! What the hell happened to you?{W:70}",
             "trad_fan": "Richard… O que\naconteceu? {W:70}                ",
-            "text_pt": "Richard... O que\naconteceu?{W:70}"
+            "text_pt": "Richard! O que diabos\naconteceu com você?{W:70}"
           },
           {
             "id": 3,
@@ -1150,7 +1150,7 @@
             "terminated": true,
             "orig": "But the size of the bite mark is huge.{W:100}",
             "trad_fan": "A mordida é enorme. {W:100}",
-            "text_pt": "A mordida é enorme.{W:100}"
+            "text_pt": "Mas o tamanho da marca da\nmordida é enorme.{W:100}"
           },
           {
             "id": 8,
@@ -1190,7 +1190,7 @@
             "terminated": true,
             "orig": "Please hurry.{W:60}",
             "trad_fan": "Depressa. {W:60}",
-            "text_pt": "Depressa.{W:60}"
+            "text_pt": "Por favor, depressa.{W:60}"
           },
           {
             "id": 12,
@@ -1220,7 +1220,7 @@
             "terminated": true,
             "orig": "Please hurry Chris!{W:60}",
             "trad_fan": "Por favor, depressa,\nChris… {W:60}       ",
-            "text_pt": "Por favor, depressa,\nChris...{W:60}"
+            "text_pt": "Por favor, depressa, Chris!{W:60}"
           },
           {
             "id": 15,
@@ -1290,7 +1290,7 @@
             "terminated": true,
             "orig": "Rebecca, it's not safe here.{W:75}{PAGE}Let's get Richard to a safer place.{W:70}",
             "trad_fan": "Rebecca, não é seguro aqui.{W:75}{PAGE}Leve Richard\npara um lugar seguro. {W:70} ",
-            "text_pt": "Rebecca, aqui é perigoso.{W:75}{PAGE}Leve o Richard para um\nlugar seguro.{W:70}"
+            "text_pt": "Rebecca, aqui não é seguro.{W:75}{PAGE}Vamos levar o Richard para um\nlugar mais seguro.{W:70}"
           },
           {
             "id": 22,
@@ -1320,7 +1320,7 @@
             "terminated": true,
             "orig": "Richard! {W:65}{PAGE}What happened?{W:70}{PAGE}You're wounded!{W:60}",
             "trad_fan": "Richard…{W:60}{PAGE}O que aconteceu?{W:70}{PAGE}Você está ferido… {W:60}  ",
-            "text_pt": "Richard...{W:60}{PAGE}O que aconteceu?{W:70}{PAGE}Você está ferido...{W:60}"
+            "text_pt": "Richard!{W:60}{PAGE}O que aconteceu?{W:70}{PAGE}Você está ferido!{W:60}"
           },
           {
             "id": 25,
@@ -1330,7 +1330,7 @@
             "terminated": true,
             "orig": "This whole place is a killing zone.{W:110}{PAGE}There are monsters...{W:90}",
             "trad_fan": "Este lugar é um matadouro...{W:110}{PAGE}Ahhh. Há monstros...\nAhh. {W:90}               ",
-            "text_pt": "Este lugar é um matadouro...{W:110}{PAGE}Argh... Há monstros...\nArgh...{W:90}"
+            "text_pt": "Este lugar é um matadouro...{W:110}{PAGE}Há monstros...{W:90}"
           },
           {
             "id": 26,
@@ -1350,7 +1350,7 @@
             "terminated": true,
             "orig": "A big snake…{W:50}{PAGE}and it had to be poisonous...{W:60}",
             "trad_fan": "Uma cobra gigante... ahh...{W:50}{PAGE}e ainda por cima\nvenenosa... {W:60}       ",
-            "text_pt": "Uma cobra gigante... argh...{W:50}{PAGE}e ainda por cima\nvenenosa...{W:60}"
+            "text_pt": "Uma cobra enorme...{W:50}{PAGE}e logo tinha que ser venenosa...{W:60}"
           },
           {
             "id": 28,
@@ -1410,7 +1410,7 @@
             "terminated": true,
             "orig": "Jill, here's my radio. Take it. {W:150}{PAGE}{W:5}I'm...{W:55}",
             "trad_fan": "Jill, pegue meu rádio.{W:110}{PAGE}Pegue...\nEu... {W:55}{PAGE}   ",
-            "text_pt": "Jill, pegue meu rádio.{W:110}{PAGE}Pegue...\nEu...{W:55}{PAGE}"
+            "text_pt": "Jill, aqui está meu rádio.\nPegue.{W:110}{PAGE}Eu...{W:55}"
           },
           {
             "id": 34,
@@ -1430,7 +1430,7 @@
             "terminated": true,
             "orig": "Does it ever not hurt?{W:70}",
             "trad_fan": "Por que isso sempre tem que\ndoer? {W:70}           ",
-            "text_pt": "Por que essas coisas sempre\ntêm que doer?{W:70}"
+            "text_pt": "Será que nunca deixa de doer?{W:70}"
           },
           {
             "id": 36,
@@ -1556,7 +1556,7 @@
             "terminated": true,
             "orig": "SERUM... I remember seeing it.{W:65}",
             "trad_fan": "Eu vi SORO em algum\nlugar.{W:70}{PAGE}        ",
-            "text_pt": "Eu vi soro em algum\nlugar.{W:70}{PAGE}"
+            "text_pt": "Soro... Eu lembro de ter\nvisto.{W:70}"
           },
           {
             "id": 5,
@@ -1566,7 +1566,7 @@
             "terminated": true,
             "orig": "I'll be right back! Just hang in there!{W:60}",
             "trad_fan": "Já volto… ! {W:30}               ",
-            "text_pt": "Já volto!{W:30}"
+            "text_pt": "Já volto! Só aguente firme!{W:60}"
           },
           {
             "id": 6,
@@ -1626,7 +1626,7 @@
             "terminated": true,
             "orig": "Oh my head's killing me.{W:60}",
             "trad_fan": "Aaaaah...{W:25}{PAGE}cabeça... {W:60}",
-            "text_pt": "Argh...{W:25}{PAGE}minha cabeça...{W:60}"
+            "text_pt": "Ah, minha cabeça está me\nmatando.{W:60}"
           },
           {
             "id": 12,
@@ -1949,7 +1949,7 @@
             "terminated": true,
             "orig": "Jill, don't scare me!{W:60}",
             "trad_fan": "Jill, não me assuste\nassim… {W:60}       ",
-            "text_pt": "Jill, não me assuste\nassim...{W:60}"
+            "text_pt": "Jill, não me assuste assim!{W:60}"
           },
           {
             "id": 1,
@@ -1959,7 +1959,7 @@
             "terminated": true,
             "orig": "Speak for yourself Barry!{W:60}",
             "trad_fan": "Fale por você, Barry… {W:60}  ",
-            "text_pt": "Fale por você, Barry...{W:60}"
+            "text_pt": "Fale por você, Barry!{W:60}"
           },
           {
             "id": 2,
@@ -2059,7 +2059,7 @@
             "terminated": true,
             "orig": "We don't know what's going to happen.{W:60}{PAGE}Take it with you.{W:50}",
             "trad_fan": "Não sabemos o que nos\nespera.{W:60}{PAGE}Pegue isto. {W:50}        ",
-            "text_pt": "Não sabemos o que nos\nespera.{W:60}{PAGE}Pegue isto.{W:50}"
+            "text_pt": "Não sabemos o que nos\nespera.{W:60}{PAGE}Leve isto com você.{W:50}"
           },
           {
             "id": 12,

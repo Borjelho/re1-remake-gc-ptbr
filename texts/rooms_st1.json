@@ -99,7 +99,7 @@
             "terminated": true,
             "orig": "Good...{W:20}{PAGE}{W:30}Richard needs you now.{W:40}",
             "trad_fan": "Bem... {W:20}{PAGE}{W:30}Richard precisa de você. {W:40} ",
-            "text_pt": "Que bom.{W:20}{PAGE}{W:30}Richard precisa de você agora.{W:40}"
+            "text_pt": "Que bom...{W:20}{PAGE}{W:30}Richard precisa de você agora.{W:40}"
           },
           {
             "id": 2,
@@ -129,7 +129,7 @@
             "terminated": true,
             "orig": "Yes.{W:20}",
             "trad_fan": "Sim… {W:20} ",
-            "text_pt": "Sim…{W:20}"
+            "text_pt": "Sim.{W:20}"
           },
           {
             "id": 5,
@@ -139,7 +139,7 @@
             "terminated": true,
             "orig": "Alright.\nI'm gonna continue my investigation.{W:80}",
             "trad_fan": "Muito bem. Vou continuar\ninvestigando. {W:80}         ",
-            "text_pt": "Certo. Vou continuar\ninvestigando.{W:80}"
+            "text_pt": "Certo. Vou continuar\nminha investigação.{W:80}"
           },
           {
             "id": 6,
@@ -149,7 +149,7 @@
             "terminated": true,
             "orig": "Be careful. OK?{W:90}",
             "trad_fan": "Tome cuidado, tá? {W:90}",
-            "text_pt": "Tome cuidado… está bem?{W:90}"
+            "text_pt": "Tome cuidado, está bem?{W:90}"
           },
           {
             "id": 7,
@@ -159,7 +159,7 @@
             "terminated": true,
             "orig": "This room is equipped with all sorts of\nmedical supplies.{W:85}",
             "trad_fan": "Esta sala possui vários tipos\nde equipamentos e produtos\nmédicos.{W:30}",
-            "text_pt": "Há vários equipamentos e\nmedicamentos nesta sala.{W:85}"
+            "text_pt": "Esta sala tem todo tipo de\nsuprimentos médicos.{W:85}"
           },
           {
             "id": 8,
@@ -199,7 +199,7 @@
             "terminated": true,
             "orig": "Somebody sure knows how to get a deal.{W:75}{PAGE}Most of the medical supplies here are\nfrom Umbrella.{W:75}",
             "trad_fan": "Devem ter preços de\natacado. Maioria{W:75}{PAGE}dos materiais e\nremédios é da{W:50}{PAGE}empresa Umbrella. {W:25}",
-            "text_pt": "Alguém aqui sabe mesmo\nconseguir um bom acordo...{W:75}{PAGE}A maioria dos suprimentos\nmédicos aqui{W:50}{PAGE}é da Umbrella.{W:25}"
+            "text_pt": "Alguém aqui sabe mesmo fazer\num bom negócio.{W:75}{PAGE}A maioria dos suprimentos\nmédicos aqui{W:50}{PAGE}é da Umbrella.{W:25}"
           },
           {
             "id": 12,
@@ -229,7 +229,7 @@
             "terminated": true,
             "orig": "{W:2}They're only the biggest tax payers\naround here. They make most of these{W:86}{PAGE}{W:12}medicines right here, home grown in\nRaccoon City.{W:135}",
             "trad_fan": "{W:2}E a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam aqui a maior\nparte dos remédios, uma{W:75}{PAGE}especialidade de Raccoon City.{W:60}",
-            "text_pt": "{W:2}É a maior empresa da região.{W:86}{PAGE}{W:12}Eles fabricam quase todos\nestes remédios aqui mesmo,{W:75}{PAGE}em Raccoon City.{W:60}"
+            "text_pt": "{W:2}São só os maiores contribuintes\ndaqui. Fabricam a maioria destes{W:86}{PAGE}{W:12}remédios aqui mesmo, produção\nlocal de Raccoon City.{W:135}"
           },
           {
             "id": 15,
@@ -269,7 +269,7 @@
             "terminated": true,
             "orig": "No problem.{W:35}{PAGE}{W:5}But we're very short on medical\nsupplies. So take care of yourself.{W:120}",
             "trad_fan": "Sem problema.{W:35}{PAGE}{W:5}Mas temos poucos\nmedicamentos.{W:60}{PAGE}Tome muito cuidado. {W:60}                          ",
-            "text_pt": "Pode deixar.{W:35}{PAGE}{W:5}Mas temos poucos\nmedicamentos.{W:60}{PAGE}Tome muito cuidado.{W:60}"
+            "text_pt": "Pode deixar.{W:35}{PAGE}{W:5}Mas temos poucos suprimentos\nmédicos.{W:60}{PAGE}Então tome cuidado.{W:60}"
           },
           {
             "id": 19,
@@ -299,7 +299,7 @@
             "terminated": true,
             "orig": "Don't do anything I wouldn't do.{W:55}",
             "trad_fan": "Não se arrisque. {W:55} ",
-            "text_pt": "Não se arrisque demais.{W:55}"
+            "text_pt": "Não faça nada que eu não\nfaria.{W:55}"
           },
           {
             "id": 22,
@@ -309,7 +309,7 @@
             "terminated": true,
             "orig": "He should be fine with a little\nmore time.{W:60}",
             "trad_fan": "Ele deve se recuperar\nrapidamente.{W:60}",
-            "text_pt": "Ele deve se recuperar\nlogo.{W:60}"
+            "text_pt": "Ele deve ficar bem com mais\num pouco de tempo.{W:60}"
           },
           {
             "id": 23,
@@ -738,7 +738,7 @@
             "terminated": true,
             "orig": "I think you'd better take a look\nat this.{W:50}",
             "trad_fan": "Venha ver\nisto.                  {W:50}",
-            "text_pt": "Venha dar uma olhada nisto.{W:50}"
+            "text_pt": "Acho melhor você dar uma\nolhada nisto.{W:50}"
           },
           {
             "id": 2,
@@ -938,7 +938,7 @@
             "terminated": true,
             "orig": "We better report this to Wesker.{W:45}",
             "trad_fan": "Vamos avisar Wesker sobre\nisso.{W:55}",
-            "text_pt": "Vamos avisar o Wesker\nsobre isso.{W:55}"
+            "text_pt": "É melhor avisarmos o Wesker\nsobre isso.{W:55}"
           }
         ]
       }
@@ -1114,7 +1114,7 @@
             "terminated": true,
             "orig": "Barry? Where's Barry?{W:60}",
             "trad_fan": "Barry? Onde ele está? {W:60} ",
-            "text_pt": "Barry? Onde ele está?{W:60}"
+            "text_pt": "Barry? Onde está o Barry?{W:60}"
           },
           {
             "id": 3,
@@ -1284,7 +1284,7 @@
             "terminated": true,
             "orig": "Jill, no!{W:30}",
             "trad_fan": "Jill, pare! {W:30}",
-            "text_pt": "Pare, Jill!{W:30}"
+            "text_pt": "Jill, não!{W:30}"
           },
           {
             "id": 20,
@@ -1304,7 +1304,7 @@
             "terminated": true,
             "orig": "But we've got to find—{W:30}",
             "trad_fan": "Mas precisamos encontrá-lo. {W:30}",
-            "text_pt": "Mas precisamos encontrá-lo!{W:30}"
+            "text_pt": "Mas temos que encontrar—{W:30}"
           },
           {
             "id": 22,
@@ -1374,7 +1374,7 @@
             "terminated": true,
             "orig": "Alright. You two go.\nI'll secure this area.{W:60}",
             "trad_fan": "Vou proteger a área.       {W:60}",
-            "text_pt": "Vou proteger esta área.{W:60}"
+            "text_pt": "Certo. Vão vocês dois.\nVou proteger esta área.{W:60}"
           },
           {
             "id": 29,
@@ -1464,7 +1464,7 @@
             "terminated": true,
             "orig": "No, nothing.{W:25}",
             "trad_fan": "Não há nada. {W:25}",
-            "text_pt": "Nada.{W:25}"
+            "text_pt": "Não, nada.{W:25}"
           },
           {
             "id": 38,
@@ -1524,7 +1524,7 @@
             "terminated": true,
             "orig": "We can search for him separately.{W:100}",
             "trad_fan": "Podemos procurá-lo      \nseparados.  {W:100}",
-            "text_pt": "Vamos procurá-lo\nseparadamente.{W:100}"
+            "text_pt": "Podemos procurá-lo\nseparadamente.{W:100}"
           },
           {
             "id": 44,
@@ -1674,7 +1674,7 @@
             "terminated": true,
             "orig": "Got any good news?{W:60}",
             "trad_fan": "Jill. Alguma novidade?     {W:60}",
-            "text_pt": "Jill. Alguma boa notícia?{W:60}"
+            "text_pt": "Alguma boa notícia?{W:60}"
           },
           {
             "id": 59,
@@ -1684,7 +1684,7 @@
             "terminated": true,
             "orig": "Other than I'm still alive in this{W:40}",
             "trad_fan": "Além de eu estar           {W:40}",
-            "text_pt": "Além de eu ainda estar{W:40}"
+            "text_pt": "Além de ainda estar viva{W:40}"
           },
           {
             "id": 60,
@@ -1764,7 +1764,7 @@
             "terminated": true,
             "orig": "It's sure to yellow and mellow\nthose \"things.\"{W:60}",
             "trad_fan": "Essas 'coisas' não vão\ngostar disto.{W:60}",
-            "text_pt": "Vai derreter e acalmar\naquelas coisas.{W:60}"
+            "text_pt": "Vai derreter e acalmar\naquelas “coisas”.{W:60}"
           },
           {
             "id": 68,
@@ -1814,7 +1814,7 @@
             "terminated": true,
             "orig": "Thanks, I'll take it.{W:60}",
             "trad_fan": "Obrigado, vou pegar.       {W:60}",
-            "text_pt": "Entendi... Obrigada,\nvou levar.{W:60}"
+            "text_pt": "Obrigada, vou levar.{W:60}"
           },
           {
             "id": 73,
@@ -1854,7 +1854,7 @@
             "terminated": true,
             "orig": "Ciao.{W:30}",
             "trad_fan": "Tchau {W:30}",
-            "text_pt": "Até logo.{W:30}"
+            "text_pt": "Tchau.{W:30}"
           },
           {
             "id": 77,
@@ -1944,7 +1944,7 @@
             "terminated": true,
             "orig": "Oh Jill.{W:40}",
             "trad_fan": "",
-            "text_pt": ""
+            "text_pt": "Ah, Jill.{W:40}"
           },
           {
             "id": 86,
@@ -1984,7 +1984,7 @@
             "terminated": true,
             "orig": "\"madhouse\"?{W:45}{PAGE}No.{W:15}",
             "trad_fan": "ainda viva nesta\n“casa de loucos“? Não. {W:50}            ",
-            "text_pt": "viva nesta “casa de loucos”?\nNão.{W:50}"
+            "text_pt": "nesta “casa de loucos”?{W:35}{PAGE}Não.{W:15}"
           }
         ]
       }
@@ -2843,7 +2843,7 @@
             "terminated": true,
             "orig": "That sounded like Moonlight Sonata.{W:70}",
             "trad_fan": "Ah, é a “Sonata ao Luar“. {W:70}              ",
-            "text_pt": "Ah, é a “Sonata ao Luar”.{W:70}"
+            "text_pt": "Isso parecia a\n“Sonata ao Luar”.{W:70}"
           },
           {
             "id": 4,
@@ -2873,7 +2873,7 @@
             "terminated": true,
             "orig": "Yes, I'm OK. Can't grieve forever.{W:90}",
             "trad_fan": "Sim. Preciso superar\nminha tristeza. {W:90}      ",
-            "text_pt": "Sim. Preciso superar\na minha tristeza.{W:90}"
+            "text_pt": "Sim, estou bem. Não posso\nficar de luto para sempre.{W:90}"
           },
           {
             "id": 7,
@@ -2943,7 +2943,7 @@
             "terminated": true,
             "orig": "Oh I won't.{W:45}",
             "trad_fan": "Não, não se preocupe. {W:45} ",
-            "text_pt": "Não, não se preocupe.{W:45}"
+            "text_pt": "Pode deixar, não vou.{W:45}"
           },
           {
             "id": 14,
@@ -2953,7 +2953,7 @@
             "terminated": true,
             "orig": "We'd better get our priorities straight\nand get back to our investigation.{W:80}",
             "trad_fan": "Melhor nos                \nconcentrarmos na busca.       {W:80}",
-            "text_pt": "É melhor nos concentrarmos\nna busca.{W:80}"
+            "text_pt": "Melhor definirmos prioridades\ne voltar à investigação.{W:80}"
           },
           {
             "id": 15,
@@ -3023,7 +3023,7 @@
             "terminated": true,
             "orig": "Huh? What's this!?{W:30}",
             "trad_fan": "O que é isso…? {W:30}        ",
-            "text_pt": "O que é isso…?{W:30}"
+            "text_pt": "Hã? O que é isso?!{W:30}"
           },
           {
             "id": 22,
@@ -3033,7 +3033,7 @@
             "terminated": true,
             "orig": "Were you alright in there?{W:30}",
             "trad_fan": "Foi para lá? {W:30}{PAGE}Sim. {W:20}     ",
-            "text_pt": "Vai entrar aí?{W:30}{PAGE}Vou.{W:20}"
+            "text_pt": "Você ficou bem lá dentro?{W:30}"
           },
           {
             "id": 23,

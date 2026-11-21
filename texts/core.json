@@ -1541,7 +1541,7 @@
       "terminated": false,
       "orig": "{OP2:0}where we are searching for the\nhelicopter of our compatriots, {IF:7,13}{BR2:ffff,d6}{W:18}",
       "trad_fan": "{OP2:0}em busca do helicóptero\nde nossos companheiros, {IF:7,13}{BR2:ffff,d6}{W:18}             ",
-      "text_pt": "{OP2:0}em busca do helicóptero de\nnossos colegas, {IF:7,13}{BR2:ffff,d6}{W:18}"
+      "text_pt": "{OP2:0}em busca do helicóptero de\nnossos companheiros, {IF:7,13}{BR2:ffff,d6}{W:18}"
     },
     {
       "id": 154,
@@ -1571,7 +1571,7 @@
       "terminated": true,
       "orig": "{OP2:0}The Bravo team was sent in to\ninvestigate.",
       "trad_fan": "{OP2:0}A equipe Bravo foi enviada\npara investigar. ",
-      "text_pt": "{OP2:0}A Equipe Bravo foi enviada\npara investigar…"
+      "text_pt": "{OP2:0}A Equipe Bravo foi enviada\npara investigar."
     },
     {
       "id": 157,
@@ -1581,7 +1581,7 @@
       "terminated": true,
       "orig": "{OP2:0}But we lost contact.",
       "trad_fan": "{OP2:0}...mas perdemos todo o\ncontato. ",
-      "text_pt": "{OP2:0}…mas perdemos todo o\ncontato."
+      "text_pt": "{OP2:0}Mas perdemos contato."
     },
     {
       "id": 158,
@@ -1651,7 +1651,7 @@
       "terminated": true,
       "orig": "{OP2:0}Where the hell's he going!?",
       "trad_fan": "{OP2:0}Mas onde vai?! ",
-      "text_pt": "{OP2:0}Aonde ele vai?!"
+      "text_pt": "{OP2:0}Aonde diabos ele vai?!"
     },
     {
       "id": 165,
@@ -1711,7 +1711,7 @@
       "terminated": true,
       "orig": "{OP2:0}Rebecca, you did just fine.",
       "trad_fan": "{OP2:0}Rebecca, você fez tudo\no que podia.        ",
-      "text_pt": "{OP2:0}Rebecca, você deu o seu\nmelhor."
+      "text_pt": "{OP2:0}Rebecca, você se saiu\nmuito bem."
     },
     {
       "id": 171,
@@ -1751,7 +1751,7 @@
       "terminated": true,
       "orig": "{OP2:0}Yeah. My wife and kids.",
       "trad_fan": "{OP2:0}Sim... minha esposa e filhas... ",
-      "text_pt": "{OP2:0}Sim… minha esposa e filhas…"
+      "text_pt": "{OP2:0}Sim. Minha esposa e filhas."
     },
     {
       "id": 175,
@@ -1761,7 +1761,7 @@
       "terminated": true,
       "orig": "{OP2:0}They always wait up for me.",
       "trad_fan": "{OP2:0}Elas ainda me esperam.      ",
-      "text_pt": "{OP2:0}Elas estão esperando por mim."
+      "text_pt": "{OP2:0}Elas sempre ficam me esperando."
     },
     {
       "id": 176,
@@ -1771,7 +1771,7 @@
       "terminated": true,
       "orig": "{OP2:0}Even today my eldest daughter—",
       "trad_fan": "{OP2:0}A mais velha... ",
-      "text_pt": "{OP2:0}A mais velha…"
+      "text_pt": "{OP2:0}Até hoje, minha filha mais\nvelha—"
     },
     {
       "id": 177,
@@ -1781,7 +1781,7 @@
       "terminated": true,
       "orig": "{OP2:0}I didn't mean to...",
       "trad_fan": "{OP2:0}...Eu não queria...      ",
-      "text_pt": "{OP2:0}…Me desculpe, não quis…"
+      "text_pt": "{OP2:0}Eu não quis…"
     },
     {
       "id": 178,
@@ -1801,7 +1801,7 @@
       "terminated": true,
       "orig": "{OP2:0}He's alive.",
       "trad_fan": "{OP2:0}Ele está vivo. ",
-      "text_pt": "{OP2:0}Ele sobreviveu."
+      "text_pt": "{OP2:0}Ele está vivo."
     },
     {
       "id": 180,
@@ -1811,7 +1811,7 @@
       "terminated": true,
       "orig": "{OP2:0}I just know.",
       "trad_fan": "{OP2:0}Eu sei.     ",
-      "text_pt": "{OP2:0}Eu sei."
+      "text_pt": "{OP2:0}Eu simplesmente sei."
     },
     {
       "id": 181,

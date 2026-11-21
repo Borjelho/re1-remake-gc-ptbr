@@ -79,7 +79,7 @@
             "terminated": true,
             "orig": "This is Chris!{W:40}",
             "trad_fan": "Aqui é Chris… {W:40}",
-            "text_pt": "Aqui é Chris...{W:40}"
+            "text_pt": "Aqui é o Chris!{W:40}"
           },
           {
             "id": 4,
@@ -99,7 +99,7 @@
             "terminated": true,
             "orig": "S.T.A.R.S. Alpha team, Bravo team, it doesn't\nmatter.{W:80}",
             "trad_fan": "Equipe STARS Alpha ou Bravo.\nRespondam! {W:80}",
-            "text_pt": "S.T.A.R.S., Equipe Alpha\nou Bravo, respondam!{W:80}"
+            "text_pt": "S.T.A.R.S., Equipe Alpha ou\nBravo, não importa!{W:80}"
           },
           {
             "id": 6,
@@ -109,7 +109,7 @@
             "terminated": true,
             "orig": "Respond! I repeat, this is Brad—{W:40}",
             "trad_fan": "Repito, aqui e B... {W:40}",
-            "text_pt": "Repito, aqui é B...{W:40}"
+            "text_pt": "Respondam! Repito, aqui é\no Brad—{W:40}"
           },
           {
             "id": 7,
@@ -119,7 +119,7 @@
             "terminated": true,
             "orig": "Brad! This is Chris!{W:60}",
             "trad_fan": "Brad… Aqui é Chris… {W:60}",
-            "text_pt": "Brad... Aqui é Chris...{W:60}"
+            "text_pt": "Brad! Aqui é o Chris!{W:60}"
           },
           {
             "id": 8,
@@ -129,7 +129,7 @@
             "terminated": true,
             "orig": "Brad!{W:40}",
             "trad_fan": "Brad!! {W:40}",
-            "text_pt": "Brad!!{W:40}"
+            "text_pt": "Brad!{W:40}"
           },
           {
             "id": 9,
@@ -139,7 +139,7 @@
             "terminated": true,
             "orig": "Damn! The thing's broken.{W:70}",
             "trad_fan": "Droga… Está quebrado. {W:70}",
-            "text_pt": "Droga... Está quebrado.{W:70}"
+            "text_pt": "Droga! Esta coisa quebrou.{W:70}"
           },
           {
             "id": 10,
@@ -159,7 +159,7 @@
             "terminated": true,
             "orig": "If you can hear me, just give me a sign!{W:60}",
             "trad_fan": "Se estiver me ouvindo,\nde um sinal… {W:60}",
-            "text_pt": "Se alguém estiver ouvindo,\ndê um sinal...{W:60}"
+            "text_pt": "Se puderem me ouvir, deem um\nsinal!{W:60}"
           },
           {
             "id": 12,
@@ -179,7 +179,7 @@
             "terminated": true,
             "orig": "Jill to Brad! Can you hear me!?{W:60}",
             "trad_fan": "Jill para Brad… Me ouve…? {W:60}    ",
-            "text_pt": "Jill para Brad... Me ouve...?{W:60}"
+            "text_pt": "Jill para Brad! Está me\nouvindo?!{W:60}"
           },
           {
             "id": 14,
@@ -189,7 +189,7 @@
             "terminated": true,
             "orig": "Shit! It's broken.{W:60}",
             "trad_fan": "Droga… Está quebrado. {W:60}   ",
-            "text_pt": "Droga... Está quebrado.{W:60}"
+            "text_pt": "Droga! Está quebrado.{W:60}"
           }
         ]
       }
@@ -507,7 +507,7 @@
             "terminated": true,
             "orig": "Hm?{W:60}",
             "trad_fan": "{W:60}",
-            "text_pt": "{W:60}"
+            "text_pt": "Hm?{W:60}"
           },
           {
             "id": 16,
@@ -527,7 +527,7 @@
             "terminated": true,
             "orig": "You made it!{W:60}",
             "trad_fan": "{IF:4,14c}{BR2:13,ffff}Ah, você chegou… {W:50}",
-            "text_pt": "{IF:4,14c}{BR2:13,ffff}Ah, você chegou...{W:50}"
+            "text_pt": "{IF:4,14c}{BR2:13,ffff}Você conseguiu!{W:50}"
           },
           {
             "id": 18,
@@ -547,7 +547,7 @@
             "terminated": true,
             "orig": "You made it!{W:50}",
             "trad_fan": "Ah, aí está! {W:50}",
-            "text_pt": "Ah, aí está!{W:50}"
+            "text_pt": "Você conseguiu!{W:50}"
           },
           {
             "id": 20,
@@ -587,7 +587,7 @@
             "terminated": true,
             "orig": "You made it!{W:50}",
             "trad_fan": "Ah, aí está! {W:50}",
-            "text_pt": "Ah, aí está!{W:50}"
+            "text_pt": "Você conseguiu!{W:50}"
           },
           {
             "id": 24,
@@ -628,7 +628,7 @@
             "terminated": true,
             "orig": "This is Brad!{W:25}{PAGE}{W:12}If you can't answer me,\nsomehow give me a sign!{W:69}",
             "trad_fan": "Aqui é Brad…{W:25}{PAGE}{W:12}Se não puderem responder,\nfaçam algum sinal… {W:69}       ",
-            "text_pt": "Aqui é Brad...{W:25}{PAGE}{W:12}Se não puderem responder,\nfaçam algum sinal...{W:69}"
+            "text_pt": "Aqui é o Brad!{W:25}{PAGE}{W:12}Se não puderem responder,\ndeem algum sinal!{W:69}"
           },
           {
             "id": 1,
@@ -638,7 +638,7 @@
             "terminated": true,
             "orig": "Chris to Brad!{W:23}{PAGE}{W:15}Can you hear me!?{W:20}",
             "trad_fan": "Chris para Brad…{W:23}{PAGE}{W:15}Me ouve…? {W:20}    ",
-            "text_pt": "Chris para Brad...{W:23}{PAGE}{W:15}Me ouve...?{W:20}"
+            "text_pt": "Chris para Brad!{W:23}{PAGE}{W:15}Está me ouvindo?!{W:20}"
           },
           {
             "id": 2,
@@ -668,7 +668,7 @@
             "terminated": true,
             "orig": "Damn!{W:18}",
             "trad_fan": "Droga… {W:18}    ",
-            "text_pt": "Droga...{W:18}"
+            "text_pt": "Droga!{W:18}"
           },
           {
             "id": 5,
@@ -678,7 +678,7 @@
             "terminated": true,
             "orig": "This is Brad.{W:17}{PAGE}{W:5}Come in S.T.A.R.S. Alpha\nteam. Come in!{W:69}",
             "trad_fan": "Aqui é Brad.{W:17}{PAGE}{W:5}S.T.A.R.S. Equipe Alpha,\nresponda… {W:69}     ",
-            "text_pt": "Aqui é Brad.{W:17}{PAGE}{W:5}S.T.A.R.S., Equipe Alpha,\nrespondam...{W:69}"
+            "text_pt": "Aqui é o Brad.{W:17}{PAGE}{W:5}S.T.A.R.S., Equipe Alpha,\nrespondam!{W:69}"
           },
           {
             "id": 6,
@@ -688,7 +688,7 @@
             "terminated": true,
             "orig": "This is Jill!{W:23}",
             "trad_fan": "Aqui é Jill… {W:23}",
-            "text_pt": "Aqui é Jill...{W:23}"
+            "text_pt": "Aqui é a Jill!{W:23}"
           },
           {
             "id": 7,
@@ -708,7 +708,7 @@
             "terminated": true,
             "orig": "I hear you Brad! Over.{W:100}",
             "trad_fan": "Ouvi, Brad !\nFale. {W:55}        ",
-            "text_pt": "Na escuta, Brad!\nPode falar.{W:55}"
+            "text_pt": "Estou ouvindo, Brad! Câmbio.{W:55}"
           },
           {
             "id": 9,
@@ -728,7 +728,7 @@
             "terminated": true,
             "orig": "S.T.A.R.S. Alpha team, Bravo team,{W:96}",
             "trad_fan": "Equipe S.T.A.R.S. Alpha\nou Bravo. {W:96}",
-            "text_pt": "S.T.A.R.S., Equipe Alpha\nou Bravo.{W:96}"
+            "text_pt": "S.T.A.R.S., Equipe Alpha,\nEquipe Bravo,{W:96}"
           },
           {
             "id": 11,
@@ -738,7 +738,7 @@
             "terminated": true,
             "orig": "it doesn't matter.\nRespond!{W:57}",
             "trad_fan": "Respondam! {W:57}",
-            "text_pt": "Respondam!{W:57}"
+            "text_pt": "não importa.\nRespondam!{W:57}"
           },
           {
             "id": 12,
@@ -748,7 +748,7 @@
             "terminated": true,
             "orig": "I repeat, this is Brad—{W:65497}",
             "trad_fan": "Repito, aqui é Brad. {W:65497}",
-            "text_pt": "Repito, aqui é Brad.{W:65497}"
+            "text_pt": "Repito, aqui é o Brad—{W:65497}"
           },
           {
             "id": 13,
@@ -778,7 +778,7 @@
             "terminated": true,
             "orig": "This is Brad.{W:15}{PAGE}{W:2}If you can't answer me,\nsomehow give me a sign!{W:74}",
             "trad_fan": "Aqui é Brad.{W:15}{PAGE}{W:2}Se não puderem responder,\nfaçam algum sinal… {W:74}   ",
-            "text_pt": "Aqui é Brad.{W:15}{PAGE}{W:2}Se não puderem responder,\nfaçam algum sinal...{W:74}"
+            "text_pt": "Aqui é o Brad.{W:15}{PAGE}{W:2}Se não puderem responder,\ndeem algum sinal!{W:74}"
           },
           {
             "id": 16,
@@ -788,7 +788,7 @@
             "terminated": true,
             "orig": "Jill to Brad! Can you hear me!?{W:65}",
             "trad_fan": "Jill para Brad… Me ouve…? {W:65}    ",
-            "text_pt": "Jill para Brad... Me ouve...?{W:65}"
+            "text_pt": "Jill para Brad! Está me\nouvindo?!{W:65}"
           },
           {
             "id": 17,
@@ -828,7 +828,7 @@
             "terminated": true,
             "orig": "{W:15}Shit! It's broken.{W:100}",
             "trad_fan": "{W:15}Droga… Está quebrado. {W:60}   ",
-            "text_pt": "{W:15}Droga... Está quebrado.{W:60}"
+            "text_pt": "{W:15}Droga! Está quebrado.{W:60}"
           }
         ]
       }
@@ -1118,7 +1118,7 @@
             "terminated": true,
             "orig": "Barry!? Thank god you're safe.{W:60}",
             "trad_fan": "Barry…? Que bom, você\nestá bem. {W:60}  ",
-            "text_pt": "Barry...? Que bom que você\nestá bem.{W:60}"
+            "text_pt": "Barry?! Graças a Deus você\nestá a salvo.{W:60}"
           },
           {
             "id": 2,
@@ -1264,7 +1264,7 @@
             "terminated": true,
             "orig": "Enrico!{W:20}",
             "trad_fan": "Enrico? {W:20}",
-            "text_pt": "Enrico?{W:20}"
+            "text_pt": "Enrico!{W:20}"
           },
           {
             "id": 7,
@@ -1274,7 +1274,7 @@
             "terminated": true,
             "orig": "Umbrella...{W:80}",
             "trad_fan": "Argh... Umbrella... {W:80}{PAGE}Enrico! {W:40}",
-            "text_pt": "Argh... Umbrella...{W:80}{PAGE}Enrico!{W:40}"
+            "text_pt": "Umbrella...{W:80}"
           },
           {
             "id": 8,
@@ -1284,7 +1284,7 @@
             "terminated": true,
             "orig": "Enrico!{W:1}",
             "trad_fan": "Enrico ? {W:1}",
-            "text_pt": "Enrico?{W:35}"
+            "text_pt": "Enrico!{W:35}"
           },
           {
             "id": 9,
@@ -1344,7 +1344,7 @@
             "terminated": true,
             "orig": "You're alive!{W:60}",
             "trad_fan": "Está vivo… {W:60}    ",
-            "text_pt": "Você está vivo...{W:60}"
+            "text_pt": "Você está vivo!{W:60}"
           },
           {
             "id": 15,
@@ -1384,7 +1384,7 @@
             "terminated": true,
             "orig": "Are you with anybody, Jill?{W:60}",
             "trad_fan": "Tem alguém com você?{W:60}",
-            "text_pt": "Tem alguém com você?{W:60}"
+            "text_pt": "Tem alguém com você, Jill?{W:60}"
           },
           {
             "id": 19,
@@ -1664,7 +1664,7 @@
             "terminated": true,
             "orig": "Someone respond.{W:47}",
             "trad_fan": "Responda. {W:47}",
-            "text_pt": "...alguém responda...{W:47}"
+            "text_pt": "...alguém responda.{W:47}"
           },
           {
             "id": 1,
@@ -1694,7 +1694,7 @@
             "terminated": true,
             "orig": "The monster in chains...{W:42}",
             "trad_fan": "O monstro algemado... {W:42}",
-            "text_pt": "...monstro acorrentado...{W:42}"
+            "text_pt": "O monstro acorrentado...{W:42}"
           },
           {
             "id": 4,
@@ -1704,7 +1704,7 @@
             "terminated": true,
             "orig": "Retreat...do not resist...{W:75}",
             "trad_fan": "vá embora... não tente\nresistir... {W:75} ",
-            "text_pt": "...afaste-se... não tente\nenfrentá-lo...{W:75}"
+            "text_pt": "Recue... não resista...{W:75}"
           },
           {
             "id": 5,
@@ -1714,7 +1714,7 @@
             "terminated": true,
             "orig": "Stay away...the woods outside...\nThe mansion...{W:75}",
             "trad_fan": "Não entre na floresta fora\nda mansão. {W:75}             ",
-            "text_pt": "...na floresta fora da\nmansão...{W:75}"
+            "text_pt": "Fique longe... a floresta fora...\nda mansão...{W:75}"
           },
           {
             "id": 6,
@@ -1724,7 +1724,7 @@
             "terminated": true,
             "orig": "Somebody respond! Over!{W:59}",
             "trad_fan": "Responda… Câmbio… {W:59}  ",
-            "text_pt": "Alguém responda... Câmbio!{W:59}"
+            "text_pt": "Alguém responda! Câmbio!{W:59}"
           },
           {
             "id": 7,
@@ -1744,7 +1744,7 @@
             "terminated": true,
             "orig": "Monster...in chains...{W:65}",
             "trad_fan": "Um monstro... preso... {W:65}",
-            "text_pt": "...monstro... acorrentado...{W:65}"
+            "text_pt": "Monstro... acorrentado...{W:65}"
           },
           {
             "id": 9,
@@ -1754,7 +1754,7 @@
             "terminated": true,
             "orig": "Guns...ineffective against it!{W:75}",
             "trad_fan": "As armas de fogo... são\nineficazes… {W:75}  ",
-            "text_pt": "...armas... ineficazes...{W:75}"
+            "text_pt": "Armas... ineficazes contra ele!{W:75}"
           },
           {
             "id": 10,
@@ -1764,7 +1764,7 @@
             "terminated": true,
             "orig": "Stay away...the forest outside the\nmansion.{W:115}",
             "trad_fan": "Não entre na floresta fora\nda mansão. {W:115}             ",
-            "text_pt": "...fique longe... da floresta\nfora da mansão...{W:115}"
+            "text_pt": "Fique longe... da floresta\nfora da mansão.{W:115}"
           },
           {
             "id": 11,
@@ -1774,7 +1774,7 @@
             "terminated": true,
             "orig": "Stay away...{W:60}",
             "trad_fan": "Repito, não entre. {W:60}       ",
-            "text_pt": "...fique... longe...{W:60}"
+            "text_pt": "Fique longe...{W:60}"
           },
           {
             "id": 12,
@@ -2063,7 +2063,7 @@
             "terminated": true,
             "orig": "You're a bit of a mess up!{W:40}",
             "trad_fan": "Você está muito mal… {W:40} ",
-            "text_pt": "Você é um belo desastre...{W:40}"
+            "text_pt": "Você é um belo desastre!{W:40}"
           },
           {
             "id": 1,
@@ -2093,7 +2093,7 @@
             "terminated": true,
             "orig": "You're alive!{W:30}",
             "trad_fan": "Você está viva……? {W:30}",
-            "text_pt": "Você está viva...?{W:30}"
+            "text_pt": "Você está viva!{W:30}"
           },
           {
             "id": 4,
@@ -2133,7 +2133,7 @@
             "terminated": true,
             "orig": "Start talking!{W:50}",
             "trad_fan": "Fale… {W:50}  ",
-            "text_pt": "Fale...{W:50}"
+            "text_pt": "Comece a falar!{W:50}"
           },
           {
             "id": 8,
@@ -2153,7 +2153,7 @@
             "terminated": true,
             "orig": "I didn't want to do it.\nBelieve me, I can explain!{W:60}",
             "trad_fan": "Eu não queria. {W:30}{PAGE}Acredite, posso\nexplicar tudo… {W:30}         ",
-            "text_pt": "Eu não queria.{W:30}{PAGE}Acredite, eu posso\nexplicar tudo...{W:30}"
+            "text_pt": "Eu não queria fazer isso.{W:30}{PAGE}Acredite, eu posso explicar!{W:30}"
           },
           {
             "id": 10,
@@ -2163,7 +2163,7 @@
             "terminated": true,
             "orig": "Don't lie to me!{W:40}",
             "trad_fan": "Pare de mentir! {W:40}",
-            "text_pt": "Pare de mentir!{W:40}"
+            "text_pt": "Não minta para mim!{W:40}"
           },
           {
             "id": 11,
@@ -2233,7 +2233,7 @@
             "terminated": true,
             "orig": "Barry!{W:25}",
             "trad_fan": "Barry!!! {W:25}",
-            "text_pt": "Barry!!!{W:25}"
+            "text_pt": "Barry!{W:25}"
           },
           {
             "id": 18,
@@ -2243,7 +2243,7 @@
             "terminated": true,
             "orig": "I don't believe that thing's really\ndead.{W:60}",
             "trad_fan": "Não acho que essa\ncoisa esteja morta. {W:60}      ",
-            "text_pt": "Não acho que essa coisa\nesteja morta.{W:60}"
+            "text_pt": "Não acho que essa coisa esteja\nrealmente morta.{W:60}"
           },
           {
             "id": 19,
@@ -2419,7 +2419,7 @@
             "terminated": true,
             "orig": "What the hell is that sound?{W:60}",
             "trad_fan": "Que diabos é esse\nbarulho…? {W:60}                  ",
-            "text_pt": "Que diabos é esse barulho...?{W:60}"
+            "text_pt": "Que diabos é esse barulho?{W:60}"
           },
           {
             "id": 1,

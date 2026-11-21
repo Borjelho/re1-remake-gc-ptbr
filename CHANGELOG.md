@@ -22,7 +22,17 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 
 ---
 
-## [Não lançado] — Menu da Tela de Título (`etc/title.dat`)
+## [Não lançado] — Revisão de Cutscenes (EN) e Menu da Tela de Título
+
+### Revisão Integral das Legendas de Cutscenes (187 entradas)
+
+- Revisão completa das legendas de FMVs (`texts/core.json`, IDs `151–180` e `213–218`) e cenas de sala (`texts/rooms_st1..5.json`, Slot 12) comparadas diretamente ao inglês oficial extraído do HD Remaster:
+  - **Falas ausentes restauradas:** 3 falas de Wesker atrás da porta na Residência (`st4/r405.dat:s12[14, 16, 18]`), `"Ah, Jill."` (`st1/r106.dat:s12[85]`) e `"Hm?"` (`st3/r303.dat:s12[15]`).
+  - **Sentido, timing e duplicações corrigidos:** `st1/r10f.dat:s12[22]` (*"Você ficou bem lá dentro?"*), realinhamento de `"Eu sou um homem justo."` em `st5/r513.dat:s12[41..42]`, remoção de falas duplicadas/cortadas em `st5/r501.dat:s12[26..27]`, `st3/r30a.dat:s12[7..8]`, `st2/r20d.dat:s12[33]` e `st2/r20e.dat:s12[4]`.
+  - **Fidelidade ao roteiro EN e consistência:** correções em `core[153–180]`, `st1/r100` (*"Não faça nada que eu não faria."* alinhado a `st2/r20e[12..13]`), `st2/r20d[21]`, `st4/r408[5, 13]` (*"preparar algo útil"*), `st5/r50c[3]`, `st5/r513` e unificação de termos/tom em todas as transmissões de rádio e cenas finais.
+- Atualizados `docs/DIFF_COMPLETO.md` e `docs/revisao_visual.html` (validação completa `validate_isos.py` com **0 erros**).
+
+### Menu da Tela de Título (`etc/title.dat`)
 
 - **Refeitos os 9 sprites RGBA8 do menu inicial (`etc/title.dat`, TPL `0x76700`)** com tipografia serifada proporcional (*Palatino Linotype*) e canal RGB branco puro (`255, 255, 255`) fiel ao original USA, preservando integralmente a tela de splash/créditos da equipe original (`0x60`):
   - `CARREGAR PARTIDA` → **`CARREGAR JOGO`** (`LOAD GAME`)

@@ -49,7 +49,7 @@
             "terminated": true,
             "orig": "C'mon. C'mon!{W:50}",
             "trad_fan": "Vamos. Vamos!{W:30}{PAGE}Rápido! {W:20}",
-            "text_pt": "Vamos, vamos!{W:30}{PAGE}Rápido!{W:20}"
+            "text_pt": "Vamos, vamos!{W:50}"
           },
           {
             "id": 1,
@@ -125,7 +125,7 @@
             "terminated": true,
             "orig": "This is Brad! Running out of fuel.\nThis is your last chance!{W:120}",
             "trad_fan": "Aqui Brad… O combustível\nestá acabando. Esta é a{W:80}{PAGE}última chance… {W:40} ",
-            "text_pt": "Aqui é o Brad… Estou ficando\nsem combustível.{W:80}{PAGE}Esta é a última chance…{W:40}"
+            "text_pt": "Aqui é o Brad… Estou ficando\nsem combustível.{W:80}{PAGE}Esta é a sua última chance!{W:40}"
           },
           {
             "id": 1,
@@ -165,7 +165,7 @@
             "terminated": true,
             "orig": "Good work. Brad's up in the helicopter!{W:120}",
             "trad_fan": "Muito bem. Brad está no\nhelicóptero… {W:57}    ",
-            "text_pt": "Bom trabalho. O Brad está no\nhelicóptero…{W:57}"
+            "text_pt": "Bom trabalho. O Brad está no\nhelicóptero!{W:57}"
           },
           {
             "id": 5,
@@ -175,7 +175,7 @@
             "terminated": true,
             "orig": "Those things are coming.{W:120}",
             "trad_fan": "Monstros chegando. {W:50}    ",
-            "text_pt": "Monstros vindo aí.{W:50}"
+            "text_pt": "Aquelas coisas estão vindo.{W:50}"
           },
           {
             "id": 6,
@@ -205,7 +205,7 @@
             "terminated": true,
             "orig": "Chris. You just get in contact with\nBrad, somehow.{W:120}",
             "trad_fan": "Chris. Tente entrar em\ncontato com Brad. {W:60}  ",
-            "text_pt": "Chris, tente entrar em\ncontato com o Brad.{W:60}"
+            "text_pt": "Chris, dê um jeito de entrar\nem contato com o Brad.{W:60}"
           },
           {
             "id": 9,
@@ -245,7 +245,7 @@
             "terminated": true,
             "orig": "Good work. Brad's up in the helicopter!{W:120}",
             "trad_fan": "Muito bem. Brad está no\nhelicóptero… {W:70}    ",
-            "text_pt": "Bom trabalho. O Brad está no\nhelicóptero…{W:70}"
+            "text_pt": "Bom trabalho. O Brad está no\nhelicóptero!{W:70}"
           },
           {
             "id": 13,
@@ -265,7 +265,7 @@
             "terminated": true,
             "orig": "Chris, if Brad's still up there, please\ntry to get in contact with him.{W:120}",
             "trad_fan": "Chris,{W:24}{PAGE}se Brad ainda estiver lá em cima,\ntente falar com ele{W:70}{PAGE}pelo rádio. {W:30}",
-            "text_pt": "Chris,{W:24}{PAGE}se o Brad ainda estiver lá em\ncima, tente falar com ele{W:70}{PAGE}pelo rádio.{W:30}"
+            "text_pt": "Chris,{W:24}{PAGE}se o Brad ainda estiver lá em\ncima, por favor, tente falar{W:70}{PAGE}com ele.{W:30}"
           },
           {
             "id": 15,
@@ -335,7 +335,7 @@
             "terminated": true,
             "orig": "Chris. You just get in contact with\nBrad, somehow.{W:120}",
             "trad_fan": "Chris. Tente entrar em\ncontato com Brad. {W:100}  ",
-            "text_pt": "Chris, tente entrar em\ncontato com o Brad.{W:100}"
+            "text_pt": "Chris, dê um jeito de entrar\nem contato com o Brad.{W:100}"
           },
           {
             "id": 22,
@@ -385,7 +385,7 @@
             "terminated": true,
             "orig": "Jill! You just get in contact with Brad.{W:120}",
             "trad_fan": "Jill! Tente falar com\nBrad. {W:86}{PAGE}Não! {W:14}",
-            "text_pt": "Jill! Tente falar com o\nBrad!{W:86}{PAGE}Não!{W:14}"
+            "text_pt": "Jill! Apenas entre em contato\ncom o Brad.{W:86}"
           },
           {
             "id": 27,
@@ -405,7 +405,7 @@
             "terminated": true,
             "orig": "We can make it! Jill, ladies first!{W:120}",
             "trad_fan": "Vamos conseguir… Jill,{W:61}{PAGE}primeiro as mulheres… {W:60}  ",
-            "text_pt": "Vamos conseguir… Jill,{W:61}{PAGE}primeiro as damas…{W:60}"
+            "text_pt": "Vamos conseguir! Jill,{W:61}{PAGE}primeiro as damas!{W:60}"
           },
           {
             "id": 29,
@@ -425,7 +425,7 @@
             "terminated": true,
             "orig": "Would ya let me have my moments, too?{W:120}",
             "trad_fan": "Agora é minha vez de\nbrilhar. {W:60}           ",
-            "text_pt": "Agora é a minha vez de\nbrilhar.{W:60}"
+            "text_pt": "Pode me deixar ter o meu\nmomento também?{W:60}"
           },
           {
             "id": 31,
@@ -435,7 +435,7 @@
             "terminated": true,
             "orig": "Alright! We'll rendezvous at the\nheli-port!{W:120}",
             "trad_fan": "Muito bem.{W:33}{PAGE}Encontro no heliporto… {W:60}    ",
-            "text_pt": "Tudo bem.{W:33}{PAGE}Nos vemos no heliponto…{W:60}"
+            "text_pt": "Certo!{W:33}{PAGE}Nos encontramos no heliponto!{W:60}"
           },
           {
             "id": 32,
@@ -455,7 +455,7 @@
             "terminated": true,
             "orig": "I'll go get them. You just get in\ncontact with Brad. Whatever it takes.{W:120}",
             "trad_fan": "Deixa comigo.{W:35}{PAGE}Tente falar com Brad a\nqualquer custo. {W:100}  ",
-            "text_pt": "Deixa comigo.{W:35}{PAGE}Entre em contato com o Brad\ncuste o que custar.{W:100}"
+            "text_pt": "Eu cuido deles.{W:35}{PAGE}Entre em contato com o Brad,\ncuste o que custar.{W:100}"
           },
           {
             "id": 34,
@@ -475,7 +475,7 @@
             "terminated": true,
             "orig": "No. We've come so far.{W:120}",
             "trad_fan": "Não... já superamos tantas\ncoisas. {W:60}",
-            "text_pt": "Não… já passamos por tanta\ncoisa.{W:60}"
+            "text_pt": "Não. Já chegamos tão longe.{W:60}"
           },
           {
             "id": 36,
@@ -485,7 +485,7 @@
             "terminated": true,
             "orig": "We can make it! Jill, ladies first!{W:120}",
             "trad_fan": "Vamos conseguir…{W:60}{PAGE}Jill, primeiro as mulheres… {W:60}  ",
-            "text_pt": "Vamos conseguir…{W:60}{PAGE}Jill, primeiro as damas…{W:60}"
+            "text_pt": "Vamos conseguir!{W:60}{PAGE}Jill, primeiro as damas!{W:60}"
           },
           {
             "id": 37,
@@ -505,7 +505,7 @@
             "terminated": true,
             "orig": "Would ya let me have my moments, too?{W:120}",
             "trad_fan": "Agora é minha vez de\nbrilhar. {W:60}           ",
-            "text_pt": "Agora é a minha vez de\nbrilhar.{W:60}"
+            "text_pt": "Pode me deixar ter o meu\nmomento também?{W:60}"
           },
           {
             "id": 39,
@@ -515,7 +515,7 @@
             "terminated": true,
             "orig": "Alright! We'll rendezvous at the\nheli-port!{W:120}",
             "trad_fan": "Muito bem. Encontro no\nheliporto… {W:60}    ",
-            "text_pt": "Tudo bem. Nos vemos no\nheliponto…{W:60}"
+            "text_pt": "Certo! Nos encontramos no\nheliponto!{W:60}"
           },
           {
             "id": 40,
@@ -1041,7 +1041,7 @@
             "terminated": true,
             "orig": "Let's get going!{W:30}",
             "trad_fan": "Vamos. {W:30}",
-            "text_pt": "Vamos.{W:30}"
+            "text_pt": "Vamos indo!{W:30}"
           },
           {
             "id": 1,
@@ -1509,7 +1509,7 @@
             "terminated": true,
             "orig": "It won't open.{W:40}",
             "trad_fan": "Urgh… A porta não quer\nabrir. {W:50}        ",
-            "text_pt": "Urgh… Não quer abrir!{W:50}"
+            "text_pt": "Não quer abrir.{W:50}"
           },
           {
             "id": 14,
@@ -1645,7 +1645,7 @@
             "terminated": true,
             "orig": "Well, I'm glad you're OK.{W:95}{PAGE}No morefollowing, just stay with me kid.{W:100}",
             "trad_fan": "Bem... Que bom que está\nbem.{W:95}{PAGE}Chega de esconde-esconde, fique\ncomigo agora. {W:120}             ",
-            "text_pt": "Bem… Que bom que você está\nbem.{W:95}{PAGE}Chega de esconde-esconde,\nfique comigo agora.{W:120}"
+            "text_pt": "Bem… Que bom que você está\nbem.{W:95}{PAGE}Chega de me seguir, fique\ncomigo agora.{W:120}"
           },
           {
             "id": 4,
@@ -2135,7 +2135,7 @@
             "terminated": true,
             "orig": "Let's get out of here.{W:60}",
             "trad_fan": "Vamos. {W:35}",
-            "text_pt": "Vamos.{W:35}"
+            "text_pt": "Vamos sair daqui.{W:35}"
           },
           {
             "id": 8,
@@ -2215,7 +2215,7 @@
             "terminated": true,
             "orig": "Well, almost. Now let's get the hell out\nof here.{W:60}",
             "trad_fan": "Quase...{W:40}{PAGE}Primeiro, vamos sair. {W:45}     ",
-            "text_pt": "Quase…{W:40}{PAGE}Primeiro, vamos sair daqui.{W:45}"
+            "text_pt": "Bem, quase…{W:40}{PAGE}Agora vamos dar o fora daqui!{W:45}"
           }
         ]
       }
@@ -2511,7 +2511,7 @@
             "terminated": true,
             "orig": "No, rather, my little piggies.{W:110}",
             "trad_fan": "enfim, meus porquinhos. {W:100}",
-            "text_pt": "Quer dizer… minhas cobaias.{W:100}"
+            "text_pt": "Não, melhor… minhas cobaias.{W:100}"
           },
           {
             "id": 12,
@@ -2541,7 +2541,7 @@
             "terminated": true,
             "orig": "You killed them with your own\ndirty hands!{W:100}",
             "trad_fan": "Foi você que os matou com suas\nmãos sujas e corruptas! {W:100}",
-            "text_pt": "Então você os matou com suas\npróprias mãos sujas!{W:100}"
+            "text_pt": "Você os matou com suas\npróprias mãos sujas!{W:100}"
           },
           {
             "id": 15,
@@ -2741,7 +2741,7 @@
             "terminated": true,
             "orig": "And S.T.A.R.S. were Umbrella's—{W:80}",
             "trad_fan": "E os S.T.A.R.S. sempre foram seus... {W:80}",
-            "text_pt": "E os S.T.A.R.S. sempre foram\ndeles…{W:80}"
+            "text_pt": "E os S.T.A.R.S. eram da\nUmbrella…{W:80}"
           },
           {
             "id": 35,
@@ -2751,7 +2751,7 @@
             "terminated": true,
             "orig": "No, rather, my little piggies.{W:115}",
             "trad_fan": "enfim, meus fantoches. {W:60}",
-            "text_pt": "Quer dizer… meus fantoches.{W:60}"
+            "text_pt": "Não, melhor… minhas cobaias.{W:60}"
           },
           {
             "id": 36,
@@ -2811,7 +2811,7 @@
             "terminated": true,
             "orig": "Enrico? Yes.{W:80}",
             "trad_fan": "Enrico? Sim. Sou um\nhomem justo. {W:80}",
-            "text_pt": "Enrico? Sim. Eu sou um\nhomem justo.{W:80}"
+            "text_pt": "Enrico? Sim.{W:80}"
           },
           {
             "id": 42,
@@ -2821,7 +2821,7 @@
             "terminated": true,
             "orig": "I'm a fair man.{W:65}{PAGE}I'll destroy all of you S.T.A.R.S.\nalong with this entire place!{W:105}",
             "trad_fan": "Vou destruir todos os\nmembros dos S.T.A.R.S. junto{W:90}{PAGE}com este lugar! {W:80}",
-            "text_pt": "Vou destruir todos vocês dos\nS.T.A.R.S. junto com{W:90}{PAGE}este lugar inteiro!{W:80}"
+            "text_pt": "Eu sou um homem justo.{W:65}{PAGE}Vou destruir todos vocês dos\nS.T.A.R.S. junto com{W:60}{PAGE}este lugar inteiro!{W:45}"
           },
           {
             "id": 43,
@@ -3111,7 +3111,7 @@
             "terminated": true,
             "orig": "So having S.T.A.R.S. nosing about is an\ninconvenience.{W:120}",
             "trad_fan": "E os S.T.A.R.S. são bem\nincômodos, não? {W:120}",
-            "text_pt": "E os S.T.A.R.S. são bem\ninconvenientes, não acha?{W:120}"
+            "text_pt": "Então, ter os S.T.A.R.S.\nfuçando por aí é inconveniente.{W:120}"
           },
           {
             "id": 72,
@@ -3161,7 +3161,7 @@
             "terminated": true,
             "orig": "I'll burn all of them along with this\nentire laboratory.{W:90}",
             "trad_fan": "Vou destruí-los junto com\neste laboratório. {W:90}",
-            "text_pt": "Vou destruí-los junto com\ntodo este laboratório.{W:90}"
+            "text_pt": "Vou queimar todos eles junto\ncom todo este laboratório.{W:90}"
           },
           {
             "id": 77,
@@ -3271,7 +3271,7 @@
             "terminated": true,
             "orig": "Wesker, you're pathetic.{W:80}",
             "trad_fan": "Ahh... Wesker, você é\npatético. {W:80}",
-            "text_pt": "Argh… Wesker, você é\npatético!{W:80}"
+            "text_pt": "Wesker, você é patético!{W:80}"
           },
           {
             "id": 88,
@@ -3281,7 +3281,7 @@
             "terminated": true,
             "orig": "Well, you shouldn't worry too much,\ndear.{W:70}",
             "trad_fan": "No seu lugar, eu não me\npreocuparia. {W:70}",
-            "text_pt": "Eu não me preocuparia se\nfosse você.{W:70}"
+            "text_pt": "Bem, não devia se preocupar\ntanto assim, querida.{W:70}"
           },
           {
             "id": 89,
@@ -3291,7 +3291,7 @@
             "terminated": true,
             "orig": "You'll be free from all of this anyway.{W:70}",
             "trad_fan": "Logo você não terá mais\ncom que se preocupar. {W:70}",
-            "text_pt": "Logo você não terá mais com\no que se preocupar.{W:70}"
+            "text_pt": "Logo você estará livre de\ntudo isso mesmo.{W:70}"
           },
           {
             "id": 90,
@@ -3361,7 +3361,7 @@
             "terminated": true,
             "orig": "I'll burn all of them along with this\nentire laboratory.{W:90}",
             "trad_fan": "Vou destruí-los junto com\neste laboratório. {W:90}",
-            "text_pt": "Vou destruí-los junto com\ntodo este laboratório.{W:90}"
+            "text_pt": "Vou queimar todos eles junto\ncom todo este laboratório.{W:90}"
           },
           {
             "id": 97,
@@ -3641,7 +3641,7 @@
             "terminated": true,
             "orig": "Premature...{W:30}",
             "trad_fan": "Cedo demais... {W:30}",
-            "text_pt": "Cedo demais?!{W:30}"
+            "text_pt": "Prematuro…{W:30}"
           },
           {
             "id": 125,
@@ -3661,7 +3661,7 @@
             "terminated": true,
             "orig": "You viral cultured freak!{W:50}",
             "trad_fan": "Seu monstro mutante!! {W:60}",
-            "text_pt": "Sua aberração mutante!!{W:60}"
+            "text_pt": "Sua aberração mutante!{W:60}"
           },
           {
             "id": 127,
@@ -3691,7 +3691,7 @@
             "terminated": true,
             "orig": "You're OK!{W:60}",
             "trad_fan": "Ah... você está bem! {W:60}",
-            "text_pt": "Ah… você está bem!{W:60}"
+            "text_pt": "Você está bem!{W:60}"
           },
           {
             "id": 130,
@@ -3711,7 +3711,7 @@
             "terminated": true,
             "orig": "That was careless of me.{W:60}",
             "trad_fan": "Foi estupidez minha... {W:60}",
-            "text_pt": "Eu fui um tolo…{W:60}"
+            "text_pt": "Fui descuidado…{W:60}"
           },
           {
             "id": 132,
@@ -3771,7 +3771,7 @@
             "terminated": true,
             "orig": "You couldn't have been experimenting on\npeople... No...{W:140}",
             "trad_fan": "Vocês fizeram experiências\ncom cobaias{W:70}{PAGE}humanas... não... {W:50}",
-            "text_pt": "Vocês fizeram experimentos\nem cobaias{W:70}{PAGE}humanas… Não…{W:50}"
+            "text_pt": "Vocês não podem ter feito\nexperimentos em pessoas…{W:70}{PAGE}Não…{W:50}"
           },
           {
             "id": 138,
@@ -3781,7 +3781,7 @@
             "terminated": true,
             "orig": "It's beautiful.{W:80}",
             "trad_fan": "é magnífico! {W:80}",
-            "text_pt": "É magnífico!{W:80}"
+            "text_pt": "É lindo!{W:80}"
           },
           {
             "id": 139,
@@ -3811,7 +3811,7 @@
             "terminated": true,
             "orig": "I'll deal with you freak!{W:95}",
             "trad_fan": "Vou acabar com você, seu\nmonstro! {W:70}",
-            "text_pt": "Vou acabar com você, seu\nmonstro!{W:70}"
+            "text_pt": "Eu cuido de você, aberração!{W:70}"
           }
         ]
       }
@@ -3832,7 +3832,7 @@
             "terminated": true,
             "orig": "The self-destruct system has\nbeen activated.{W:60}",
             "trad_fan": "Autodestruição\nativada. {W:60}          ",
-            "text_pt": "Autodestruição ativada.{W:60}"
+            "text_pt": "O sistema de autodestruição\nfoi ativado.{W:60}"
           },
           {
             "id": 1,
@@ -3862,7 +3862,7 @@
             "terminated": true,
             "orig": "Wesker must have set it off.\nLet's hurry!{W:70}",
             "trad_fan": "Isso deve ser obra de Wesker.\nVamos depressa. {W:70}  ",
-            "text_pt": "Isso deve ser obra do Wesker.\nVamos depressa.{W:70}"
+            "text_pt": "O Wesker deve ter ativado.\nVamos depressa!{W:70}"
           }
         ]
       }
