@@ -16,7 +16,7 @@ SUSPICIOUS_CHECKS = [
     (re.compile(r"(?:^|[\n.!?”]\s*)E\s+(um|uma|o|a|melhor|hora|fácil|difícil|perigoso|verdade|possível|impossível|preciso|necessário|muito|tarde|isso|isto|ele|ela|você|só|apenas|mesmo)\b"), "Possible 'E ' missing accent ('É ')"),
     (re.compile(r"\b(nao|voce|tambem|ninguem|alguem| atras| entao| sera| estao| sao)\b", re.I), "Unaccented PT word"),
     (re.compile(r"\S\s+[?!]"), "French space before ? or !"),
-    (re.compile(r"\b(Grimório|Chave Velha|reservatório|Doze|dossiê|jardim interno|maman|morceau|Dernier|toupeira)\b", re.I), "Deprecated fan/French glossary term"),
+    (re.compile(r"\b(Grimório|reservatório|Doze|dossiê|jardim interno|maman|morceau|Dernier|toupeira)\b", re.I), "Deprecated fan/French glossary term"),
     (re.compile(r"\b(the|with|from|your|this|that|there's|it's|can't|don't|vous|les|dans|avec|pour|mais oui|ça)\b", re.I), "Untranslated EN/FR word"),
     (re.compile(r"(?<!\.)\.\.(?!\.)"), "Double period '..' instead of '.' or '...'"),
 ]

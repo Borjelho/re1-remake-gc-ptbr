@@ -1,6 +1,7 @@
 """
 Gera `docs/revisao_visual.html` — ferramenta interativa local para revisão manual
-lado a lado dos textos de Resident Evil Remake (Original USA × Tradução Fã × Versão Atual).
+lado a lado dos textos de Resident Evil Remake (Original USA × Tradução Fã × Versão Atual),
+com agrupamento automático de duplicatas.
 
 Uso:
     python scripts/generate_review_viewer.py
@@ -9,6 +10,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import defaultdict
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -27,10 +29,19 @@ SECTIONS = [
 ]
 
 TAG_RE = re.compile(r"\{[^}]+\}")
+NONDISPLAY_RE = re.compile(r"\{(SE|W|X|IF|BR1|BR2|VAR|OP\w+|CHOICE|RAW|BTN)(?::[^}]*)?\}")
 
 
 def strip_tags(s: str) -> str:
-    return TAG_RE.sub("", s or "")
+    s = (s or "").replace("{CM}", "cm")
+    return TAG_RE.sub("", s)
+
+
+def normalize_for_dedup(s: str) -> str:
+    s = (s or "").replace("{CM}", "cm")
+    s = NONDISPLAY_RE.sub("", s)
+    s = "\n".join(line.rstrip() for line in s.splitlines())
+    return s.strip()
 
 
 def max_line_width(s: str) -> int:
@@ -44,7 +55,7 @@ def is_empty_or_control_only(orig: str, fan: str, cur: str) -> bool:
     return not (strip_tags(orig).strip() or strip_tags(fan).strip() or strip_tags(cur).strip())
 
 
-def load_all_entries() -> tuple[list[dict], list[dict]]:
+def load_all_entries() -> tuple[list[dict], list[dict], dict]:
     sections_meta = []
     items = []
 
@@ -68,8 +79,10 @@ def load_all_entries() -> tuple[list[dict], list[dict]]:
                 if not empty:
                     sec_text += 1
                 uid = f"{key}:{e['id']}"
+                loc = f"{fname} [{e['id']}]"
                 items.append({
                     "uid": uid,
+                    "loc": loc,
                     "sec": key,
                     "file": fname,
                     "room": None,
@@ -101,8 +114,10 @@ def load_all_entries() -> tuple[list[dict], list[dict]]:
                         if not empty:
                             sec_text += 1
                         uid = f"{key}:{rpath}:s{slot_num}:{e['id']}"
+                        loc = f"{rpath}:s{slot_num} [{e['id']}]"
                         items.append({
                             "uid": uid,
+                            "loc": loc,
                             "sec": key,
                             "file": fname,
                             "room": rpath,
@@ -130,7 +145,40 @@ def load_all_entries() -> tuple[list[dict], list[dict]]:
             "rooms": rooms_set,
         })
 
-    return sections_meta, items
+    # Compute deduplication groups across all non-empty items
+    groups: dict[str, list[dict]] = defaultdict(list)
+    for it in items:
+        if it["empty"]:
+            it["dupKey"] = None
+            it["isPrimary"] = True
+            it["dupUids"] = [it["uid"]]
+            it["dupLocs"] = [it["loc"]]
+            continue
+        dk = f"{normalize_for_dedup(it['orig'])}\x1f{normalize_for_dedup(it['cur'])}"
+        it["dupKey"] = dk
+        groups[dk].append(it)
+
+    dup_removed = 0
+    for dk, members in groups.items():
+        uids = [m["uid"] for m in members]
+        locs = [m["loc"] for m in members]
+        # Prefer changed=True as primary if any member was changed
+        primary_idx = next((i for i, m in enumerate(members) if m["changed"]), 0)
+        for i, m in enumerate(members):
+            m["isPrimary"] = (i == primary_idx)
+            m["dupUids"] = uids
+            m["dupLocs"] = locs
+            if not m["isPrimary"]:
+                dup_removed += 1
+
+    non_empty_count = sum(1 for it in items if not it["empty"])
+    dedup_stats = {
+        "total": len(items),
+        "nonEmpty": non_empty_count,
+        "unique": non_empty_count - dup_removed,
+        "duplicatesRemoved": dup_removed,
+    }
+    return sections_meta, items, dedup_stats
 
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>
@@ -153,11 +201,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     --text-dim: #626c77;
 
     --usa: #58a6ff;
-    --usa-bg: rgba(88, 166, 255, 0.08);
     --fan: #d29922;
-    --fan-bg: rgba(210, 153, 34, 0.08);
     --cur: #3fb950;
-    --cur-bg: rgba(63, 185, 80, 0.08);
 
     --ok: #3fb950;
     --warn: #d29922;
@@ -185,7 +230,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     overflow: hidden;
   }
 
-  /* Sidebar */
   .sidebar {
     background: var(--bg-panel);
     border-right: 1px solid var(--border);
@@ -224,6 +268,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: flex; gap: 10px; margin-top: 8px; font-size: 11px; color: var(--text-muted);
   }
   .stats-mini span { display: inline-flex; align-items: center; gap: 4px; }
+  .dedup-note {
+    margin-top: 6px; font-size: 11px; color: #79c0ff;
+  }
 
   .sec-list {
     flex: 1; overflow-y: auto; padding: 8px;
@@ -268,7 +315,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .btn-row { display: flex; gap: 6px; }
   .btn-row .btn { flex: 1; }
 
-  /* Main area */
   .main {
     display: flex; flex-direction: column; overflow: hidden;
   }
@@ -280,7 +326,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
   }
   .search-wrap {
-    flex: 1; min-width: 220px; position: relative;
+    flex: 1; min-width: 200px; position: relative;
   }
   .search-wrap input {
     width: 100%; background: var(--bg-input); border: 1px solid var(--border);
@@ -309,7 +355,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .segmented button.active { background: #263347; color: #fff; }
 
   .chk-label {
-    display: inline-flex; align-items: center; gap: 6px;
+    display: inline-flex; align-items: center; gap: 5px;
     font-size: 12px; color: var(--text-muted); cursor: pointer; user-select: none;
   }
 
@@ -333,7 +379,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .col-h-fan { color: var(--fan); }
   .col-h-cur { color: var(--cur); }
 
-  /* Cards container */
   .list-wrap {
     flex: 1; overflow-y: auto; padding: 14px 18px 60px;
     scroll-behavior: smooth;
@@ -373,6 +418,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .b-same { background: rgba(139, 148, 158, 0.15); color: var(--text-muted); }
   .b-slot12 { background: rgba(163, 113, 247, 0.18); color: #c297ff; }
   .b-slot11 { background: rgba(88, 166, 255, 0.14); color: #79c0ff; }
+  .b-dup { background: rgba(210, 153, 34, 0.18); color: #e3b341; cursor: help; }
   .b-width { background: #212936; color: var(--text-muted); font-family: var(--font-mono); }
   .b-width.over { background: rgba(248, 81, 73, 0.2); color: #ff7b72; }
 
@@ -405,7 +451,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .cell-fan { background: linear-gradient(180deg, rgba(210,153,34,0.03), transparent 40px), var(--bg-card); }
   .cell-cur { background: linear-gradient(180deg, rgba(63,185,80,0.04), transparent 40px), var(--bg-card); }
 
-  /* Rendered text styles */
   .game-pages { display: flex; flex-direction: column; gap: 8px; }
   .game-page {
     background: #0e131a;
@@ -436,7 +481,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .empty-txt { color: var(--text-dim); font-style: italic; font-size: 12px; }
 
-  /* Diff highlight */
   .diff-del {
     background: rgba(248, 81, 73, 0.22); color: #ffa198;
     text-decoration: line-through; border-radius: 3px; padding: 0 2px;
@@ -446,7 +490,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     border-radius: 3px; padding: 0 2px;
   }
 
-  /* Tech mode */
   .tech-box {
     font-family: var(--font-mono); font-size: 12px; line-height: 1.6;
     white-space: pre-wrap; word-break: break-word;
@@ -461,7 +504,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .tag-raw { background: rgba(248, 81, 73, 0.25); color: #ff7b72; border-color: var(--bad); }
   .ws-dot { color: #3d4859; }
 
-  /* Note box */
   .note-row {
     padding: 8px 12px;
     background: #11161f;
@@ -475,7 +517,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .note-row input:focus { border-color: var(--border-focus); }
 
-  /* Pagination */
   .pager {
     display: flex; align-items: center; gap: 8px;
   }
@@ -509,7 +550,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <aside class="sidebar">
     <div class="brand">
       <h1>🧟 RE1 Remake PT-BR</h1>
-      <div class="sub">Revisão Manual: USA × Fã × Atual</div>
+      <div class="sub">Revisão Manual: USA × Atual × Fã</div>
     </div>
 
     <div class="progress-box">
@@ -528,6 +569,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <span>❌ <b id="st-bad">0</b></span>
         <span>⏳ <b id="st-pend">0</b></span>
       </div>
+      <div class="dedup-note" id="dedup-note"></div>
     </div>
 
     <div class="sec-list" id="sec-list"></div>
@@ -570,6 +612,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <option value="flagged">🚩 Sinalizadas (⚠️ + ❌)</option>
       </select>
 
+      <label class="chk-label" title="Agrupa textos idênticos para você revisar cada frase apenas uma vez">
+        <input type="checkbox" id="chk-dedup" checked />
+        Agrupar duplicatas
+      </label>
+
       <label class="chk-label">
         <input type="checkbox" id="chk-hide-empty" checked />
         Ocultar vazias
@@ -596,8 +643,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     <div class="col-headers">
       <div class="col-h-usa">🇺🇸 Original (USA)</div>
-      <div class="col-h-fan">🕰️ Tradução Fã (Antes)</div>
       <div class="col-h-cur">✨ Versão Atual (PT-BR)</div>
+      <div class="col-h-fan">🕰️ Tradução Fã (Antes)</div>
     </div>
 
     <div class="list-wrap" id="list-wrap"></div>
@@ -610,12 +657,40 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   const DATA = JSON.parse(document.getElementById("re1-data").textContent);
   const SECTIONS = DATA.sections;
   const ITEMS = DATA.items;
+  const DEDUP_STATS = DATA.dedupStats;
+  const ITEM_BY_UID = Object.fromEntries(ITEMS.map(it => [it.uid, it]));
   const STORAGE_KEY = "re1_ptbr_manual_review_v1";
 
   let reviews = {};
   try {
     reviews = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
   } catch { reviews = {}; }
+
+  // Sync existing reviews across identical duplicate groups so already-reviewed texts aren't repeated
+  function syncDuplicateReviews() {
+    let changed = false;
+    const seenKeys = new Set();
+    for (const it of ITEMS) {
+      if (!it.dupKey || seenKeys.has(it.dupKey) || it.dupUids.length <= 1) continue;
+      seenKeys.add(it.dupKey);
+      let source = null;
+      for (const u of it.dupUids) {
+        if (reviews[u] && (reviews[u].v || reviews[u].note)) {
+          source = reviews[u];
+          break;
+        }
+      }
+      if (source) {
+        for (const u of it.dupUids) {
+          if (!reviews[u] || (!reviews[u].v && source.v)) {
+            reviews[u] = { v: source.v || "", note: (reviews[u]?.note || source.note || "") };
+            changed = true;
+          }
+        }
+      }
+    }
+    if (changed) saveReviews();
+  }
 
   const state = {
     sec: "core",
@@ -624,8 +699,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     change: "changed",
     status: "all",
     hideEmpty: true,
+    dedup: true,
     q: "",
-    mode: "game", // game | diff | tech
+    mode: "game",
     page: 1,
     perPage: 40,
     focusedIdx: 0,
@@ -644,9 +720,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       .replace(/"/g, "&quot;");
   }
 
-  // Render clean game-like view
   function renderGameView(raw) {
-    if (!raw || !raw.replace(/\{[^}]+\}/g, "").trim()) {
+    if (!raw || !raw.replace(/\{CM\}/g, "cm").replace(/\{[^}]+\}/g, "").trim()) {
       return '<span class="empty-txt">(vazio / apenas códigos de controle)</span>';
     }
     const pages = raw.split("{PAGE}");
@@ -654,24 +729,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     let html = '<div class="game-pages">';
 
     pages.forEach((p, idx) => {
-      // Remove technical tags but keep color tags, CENTER, YESNO, BTN
       let hasYesNo = p.includes("{YESNO}");
       let hasBtn = p.includes("{BTN}");
       let cleaned = p
+        .replace(/\{CM\}/g, "cm")
+        .replace(/\{TRI_R\}/g, "▶")
+        .replace(/\{TRI_D\}/g, "▼")
         .replace(/\{YESNO\}/g, "")
         .replace(/\{BTN\}/g, "")
-        .replace(/\{(SE|W|X|IF|BR1|BR2|VAR|CM|OP\w+|CHOICE|RAW):[^}]*\}/g, "")
-        .replace(/\{(SE|W|X|IF|BR1|BR2|VAR|CM|OP\w+|CHOICE|RAW)\}/g, "");
+        .replace(/\{(SE|W|X|IF|BR1|BR2|VAR|OP\w+|CHOICE|RAW):[^}]*\}/g, "")
+        .replace(/\{(SE|W|X|IF|BR1|BR2|VAR|OP\w+|CHOICE|RAW)\}/g, "");
 
       if (!cleaned.replace(/\{[^}]+\}/g, "").trim() && !hasYesNo) return;
 
-      // Process line by line to support {CENTER} and color spans across lines
       let activeColor = null;
       const lines = cleaned.split("\n");
       const renderedLines = lines.map(line => {
         const isCenter = line.includes("{CENTER}");
         line = line.replace(/\{CENTER\}/g, "");
-        // Tokenize by color tags
         const parts = line.split(/(\{(?:GRN|RED|BLU|\/C|C:[^}]+)\})/g);
         let out = activeColor ? `<span class="${activeColor}">` : "";
         for (const part of parts) {
@@ -712,9 +787,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     return html;
   }
 
-  // Word-level LCS diff on stripped text
   function cleanForDiff(raw) {
     return (raw || "")
+      .replace(/\{CM\}/g, "cm")
       .replace(/\{PAGE\}/g, "\n── Pág ──\n")
       .replace(/\{YESNO\}/g, " [Sim/Não]")
       .replace(/\{[^}]+\}/g, "")
@@ -765,11 +840,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     };
   }
 
-  // Tech mode with highlighted tags and trailing space markers
   function renderTechView(raw) {
     if (!raw) return '<span class="empty-txt">(vazio)</span>';
     const lines = raw.split("\n").map(line => {
-      // Visualize trailing spaces
       const m = line.match(/^(.*?)( +)$/);
       let main = m ? m[1] : line;
       let trail = m ? `<span class="ws-dot">${"·".repeat(m[2].length)}</span>` : "";
@@ -787,9 +860,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     return `<div class="tech-box">${lines.join("\n")}</div>`;
   }
 
+  function getRelevantItems() {
+    return ITEMS.filter(it => !it.empty && (!state.dedup || it.isPrimary));
+  }
+
   function updateProgress() {
     let ok = 0, warn = 0, bad = 0;
-    const relevant = ITEMS.filter(it => !it.empty);
+    const relevant = getRelevantItems();
     const total = relevant.length;
     for (const it of relevant) {
       const r = reviews[it.uid];
@@ -807,23 +884,26 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     document.getElementById("st-warn").textContent = warn;
     document.getElementById("st-bad").textContent = bad;
     document.getElementById("st-pend").textContent = total - done;
+    document.getElementById("dedup-note").textContent = state.dedup
+      ? `✨ ${DEDUP_STATS.duplicatesRemoved} duplicatas agrupadas (${DEDUP_STATS.nonEmpty} → ${DEDUP_STATS.unique} únicas)`
+      : `Exibindo todas as ${DEDUP_STATS.nonEmpty} entradas (sem agrupar)`;
   }
 
   function renderSidebar() {
     const el = document.getElementById("sec-list");
     let html = "";
 
-    const allReviewed = ITEMS.filter(it => !it.empty && reviews[it.uid]?.v).length;
-    const allText = ITEMS.filter(it => !it.empty).length;
+    const allRelevant = getRelevantItems();
+    const allReviewed = allRelevant.filter(it => reviews[it.uid]?.v).length;
     html += `
       <button class="sec-btn ${state.sec === "all" ? "active" : ""}" data-sec="all">
-        <div class="top"><span>📚 Todas as Seções</span><span class="sec-pill">${allReviewed}/${allText}</span></div>
+        <div class="top"><span>📚 Todas as Seções</span><span class="sec-pill">${allReviewed}/${allRelevant.length}</span></div>
         <div class="meta"><span>Todos os 8 arquivos JSON</span><span>${ITEMS.length} total</span></div>
       </button>
     `;
 
     for (const s of SECTIONS) {
-      const secItems = ITEMS.filter(it => it.sec === s.key && !it.empty);
+      const secItems = allRelevant.filter(it => it.sec === s.key);
       const rev = secItems.filter(it => reviews[it.uid]?.v).length;
       const flagged = secItems.filter(it => ["warn", "bad"].includes(reviews[it.uid]?.v)).length;
       html += `
@@ -876,6 +956,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     state.filtered = ITEMS.filter(it => {
       if (state.sec !== "all" && it.sec !== state.sec) return false;
       if (state.hideEmpty && it.empty) return false;
+      if (state.dedup && !it.empty && !it.isPrimary) return false;
       if (state.room !== "all" && it.room !== state.room) return false;
       if (state.slot !== "all" && String(it.slot) !== state.slot) return false;
       if (state.change === "changed" && !it.changed) return false;
@@ -890,7 +971,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       if (q) {
         const note = (reviews[it.uid]?.note || "").toLowerCase();
-        const hay = `${it.uid} ${it.orig} ${it.fan} ${it.cur} ${note}`.toLowerCase();
+        const locs = (it.dupLocs || []).join(" ").toLowerCase();
+        const hay = `${it.uid} ${locs} ${it.orig} ${it.fan} ${it.cur} ${note}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -930,6 +1012,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const slotBadge = it.room
         ? `<span class="badge ${it.slot === 12 ? "b-slot12" : "b-slot11"}">Slot ${it.slot}</span>`
         : "";
+      const dupCount = it.dupUids ? it.dupUids.length : 1;
+      const dupBadge = (state.dedup && dupCount > 1)
+        ? `<span class="badge b-dup" title="Texto idêntico em ${dupCount} locais:\n${escHtml(it.dupLocs.join("\n"))}">×${dupCount} ocorrências</span>`
+        : "";
       const widthOver = it.curW > it.maxW;
 
       let usaHtml, fanHtml, curHtml;
@@ -956,6 +1042,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             <div class="card-id">
               <span>${escHtml(loc)}</span>
               ${slotBadge}
+              ${dupBadge}
               <span class="badge ${it.changed ? "b-changed" : "b-same"}">${it.changed ? "Alterada" : "Igual à fã"}</span>
               <span class="badge b-width ${widthOver ? "over" : ""}" title="Maior linha na versão atual / limite visual">${it.curW}/${it.maxW} cols</span>
             </div>
@@ -968,8 +1055,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           </div>
           <div class="card-grid">
             <div class="cell cell-usa">${usaHtml}</div>
-            <div class="cell cell-fan">${fanHtml}</div>
             <div class="cell cell-cur">${curHtml}</div>
+            <div class="cell cell-fan">${fanHtml}</div>
           </div>
           <div class="note-row" style="${showNote ? "" : "display:none"}">
             <span>📝</span>
@@ -984,6 +1071,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     wrap.querySelectorAll(".card").forEach(card => {
       const uid = card.dataset.uid;
       const idx = Number(card.dataset.idx);
+      const it = ITEM_BY_UID[uid];
 
       card.addEventListener("click", () => {
         if (state.focusedIdx !== idx) {
@@ -1011,22 +1099,30 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       });
 
       noteInput.addEventListener("input", () => {
-        if (!reviews[uid]) reviews[uid] = {};
-        reviews[uid].note = noteInput.value;
+        const targets = (state.dedup && it?.dupUids) ? it.dupUids : [uid];
+        for (const u of targets) {
+          if (!reviews[u]) reviews[u] = {};
+          reviews[u].note = noteInput.value;
+        }
         saveReviews();
       });
     });
   }
 
   function setVerdict(uid, v, cardEl) {
-    if (!reviews[uid]) reviews[uid] = {};
-    reviews[uid].v = reviews[uid].v === v ? "" : v;
+    const it = ITEM_BY_UID[uid];
+    const current = reviews[uid]?.v || "";
+    const nv = current === v ? "" : v;
+    const targets = (state.dedup && it?.dupUids) ? it.dupUids : [uid];
+    for (const u of targets) {
+      if (!reviews[u]) reviews[u] = {};
+      reviews[u].v = nv;
+    }
     saveReviews();
     updateProgress();
     renderSidebar();
 
     if (cardEl) {
-      const nv = reviews[uid].v;
       cardEl.classList.remove("v-ok", "v-warn", "v-bad");
       if (nv) cardEl.classList.add("v-" + nv);
       cardEl.querySelectorAll(".v-btn[data-v]").forEach(b => {
@@ -1040,7 +1136,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
   }
 
-  // Controls
   document.getElementById("q").addEventListener("input", e => {
     state.q = e.target.value; state.page = 1; applyFilters();
   });
@@ -1055,6 +1150,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   });
   document.getElementById("sel-status").addEventListener("change", e => {
     state.status = e.target.value; state.page = 1; applyFilters();
+  });
+  document.getElementById("chk-dedup").addEventListener("change", e => {
+    state.dedup = e.target.checked; state.page = 1;
+    updateProgress(); renderSidebar(); applyFilters();
   });
   document.getElementById("chk-hide-empty").addEventListener("change", e => {
     state.hideEmpty = e.target.checked; state.page = 1; applyFilters();
@@ -1077,7 +1176,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     if (state.page < totalPages) { state.page++; state.focusedIdx = 0; renderList(); document.getElementById("list-wrap").scrollTop = 0; }
   });
 
-  // Keyboard shortcuts
   document.addEventListener("keydown", e => {
     if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) {
       if (e.key === "Escape") document.activeElement.blur();
@@ -1118,9 +1216,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
   });
 
-  // Export Markdown report
   document.getElementById("btn-export-md").addEventListener("click", () => {
-    const relevant = ITEMS.filter(it => !it.empty);
+    const relevant = getRelevantItems();
     let ok = 0, warn = 0, bad = 0;
     const flagged = [];
     for (const it of relevant) {
@@ -1133,7 +1230,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     const lines = [
       "# Relatório de Revisão Manual — RE1 Remake PT-BR",
       "",
-      `- **Total revisado:** ${ok + warn + bad} / ${relevant.length}`,
+      `- **Total revisado:** ${ok + warn + bad} / ${relevant.length}${state.dedup ? " (textos únicos)" : ""}`,
       `- **✅ Boas:** ${ok}`,
       `- **⚠️ Ajustar:** ${warn}`,
       `- **❌ Ruins:** ${bad}`,
@@ -1148,6 +1245,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         const icon = r.v === "bad" ? "❌ RUIM" : "⚠️ AJUSTAR";
         const loc = it.room ? `${it.file} -> ${it.room} (slot ${it.slot}) [${it.id}]` : `${it.file} [${it.id}]`;
         lines.push(`### ${icon} — \`${loc}\``);
+        if (it.dupLocs && it.dupLocs.length > 1) {
+          lines.push(`- **Ocorrências idênticas (${it.dupLocs.length}):** ${it.dupLocs.map(x => `\`${x}\``).join(", ")}`);
+        }
         if (r.note) lines.push(`- **Comentário:** ${r.note}`);
         lines.push(`- **Original (USA):** \`${it.orig.replace(/\n/g, "\\n")}\``);
         lines.push(`- **Tradução Fã:** \`${it.fan.replace(/\n/g, "\\n")}\``);
@@ -1162,7 +1262,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     a.click();
   });
 
-  // Backup / Restore JSON
   document.getElementById("btn-backup").addEventListener("click", () => {
     const blob = new Blob([JSON.stringify(reviews, null, 2)], { type: "application/json" });
     const a = document.createElement("a");
@@ -1179,6 +1278,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     try {
       const parsed = JSON.parse(await file.text());
       reviews = { ...reviews, ...parsed };
+      syncDuplicateReviews();
       saveReviews();
       updateProgress();
       renderSidebar();
@@ -1189,7 +1289,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
   });
 
-  // Init
+  syncDuplicateReviews();
   updateProgress();
   renderSidebar();
   updateRoomSlotControls();
@@ -1202,14 +1302,20 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
 
 def main() -> None:
-    sections_meta, items = load_all_entries()
-    payload = json.dumps({"sections": sections_meta, "items": items}, ensure_ascii=False)
-    # Prevent closing </script> inside embedded JSON
+    sections_meta, items, dedup_stats = load_all_entries()
+    payload = json.dumps(
+        {"sections": sections_meta, "items": items, "dedupStats": dedup_stats},
+        ensure_ascii=False,
+    )
     payload = payload.replace("</", "<\\/")
     html = HTML_TEMPLATE.replace("__EMBEDDED_JSON__", payload)
     OUT_HTML.parent.mkdir(parents=True, exist_ok=True)
     OUT_HTML.write_text(html, encoding="utf-8")
-    print(f"Wrote {OUT_HTML} ({len(items)} entries, {OUT_HTML.stat().st_size:,} bytes)")
+    print(
+        f"Wrote {OUT_HTML} ({dedup_stats['total']} total, "
+        f"{dedup_stats['nonEmpty']} non-empty -> {dedup_stats['unique']} unique, "
+        f"-{dedup_stats['duplicatesRemoved']} duplicates, {OUT_HTML.stat().st_size:,} bytes)"
+    )
 
 
 if __name__ == "__main__":

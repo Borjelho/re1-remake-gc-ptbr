@@ -76,7 +76,7 @@ As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório 
 | Master Key | Chave-Mestra | Gazua |
 | X-Ray (CLARK/GAIL) | Raio-X de CLARK / GAIL | Rádio de… |
 | Coin | Moeda | Peça |
-| Book of Curse | Livro das Maldições | Grimório |
+| Book of Curse | Livro da Maldição | Grimório |
 | Shotgun / Broken Shotgun | Escopeta / Escopeta Quebrada | Doze boa / Doze ruim |
 | Red / Green / Blue Herb | Erva Vermelha / Verde / Azul | Erva Verm. / Verd. |
 | Battery (elevador) | Bateria | — |

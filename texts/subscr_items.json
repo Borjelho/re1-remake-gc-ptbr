@@ -304,7 +304,7 @@
       "terminated": true,
       "orig": "Select your weapon. ",
       "trad_fan": "Escolher arma.",
-      "text_pt": "Selecione sua arma."
+      "text_pt": "Escolha sua arma."
     },
     {
       "id": 30,
@@ -384,7 +384,7 @@
       "terminated": true,
       "orig": "Book of Curse. ",
       "trad_fan": "Grimório.",
-      "text_pt": "Livro das Maldições"
+      "text_pt": "Livro da Maldição"
     },
     {
       "id": 38,
@@ -784,7 +784,7 @@
       "terminated": true,
       "orig": "Self defense gun ",
       "trad_fan": "Pistola de autodefesa",
-      "text_pt": "Arma de Autodefesa"
+      "text_pt": "Arma de Defesa Pessoal"
     },
     {
       "id": 78,
@@ -794,7 +794,7 @@
       "terminated": true,
       "orig": "A self defense gun that\nfires .22 Magnum\nrounds. One round has{BTN}{PAGE}been fired already. ",
       "trad_fan": "Arma de defesa que usa\nmunição .22 Magnum.{BTN}{PAGE}Um tiro já foi disparado.",
-      "text_pt": "Arma de autodefesa que\nusa munição .22 Magnum.{BTN}{PAGE}Um disparo já foi\nefetuado."
+      "text_pt": "Arma de defesa pessoal\nque usa munição .22 Magnum.{BTN}{PAGE}Um disparo já foi\nefetuado."
     },
     {
       "id": 79,
@@ -824,7 +824,7 @@
       "terminated": true,
       "orig": "Fires 12 Gauge Shells.\nA weapon that is\ncapable of firing{BTN}{PAGE}wide-range. ",
       "trad_fan": "Dispara cartuchos     \ncalibre 12.{BTN}{PAGE}O alcance do tiro       \ndesta arma é amplo.",
-      "text_pt": "Dispara cartuchos\ncalibre 12. Capaz de\natingir uma área ampla."
+      "text_pt": "Dispara cartuchos\ncalibre 12. Capaz de\natingir uma ampla área."
     },
     {
       "id": 82,
@@ -1024,7 +1024,7 @@
       "terminated": true,
       "orig": "Fires .44 Magnum\nrounds. An extremely\npowerful handgun, not{BTN}{PAGE}to mention one of\nBarry's favorites. ",
       "trad_fan": "Dispara balas .44\nMagnum. Este revólver\né extremamente poderoso{BTN}{PAGE}é uma das armas favoritas\nde Barry.",
-      "text_pt": "Dispara munição .44\nMagnum. Uma arma\nextremamente potente,{BTN}{PAGE}além de ser uma das\nfavoritas de Barry."
+      "text_pt": "Dispara munição .44\nMagnum. Uma arma\nextremamente poderosa,{BTN}{PAGE}além de ser uma das\nfavoritas de Barry."
     },
     {
       "id": 102,
@@ -1104,7 +1104,7 @@
       "terminated": true,
       "orig": "Shells for the Grenade\nLauncher. They are\nfilled with sulfuric acid.",
       "trad_fan": "Munição para o\nlança-granadas.{BTN}{PAGE}Contém\nácido sulfúrico.",
-      "text_pt": "Munição para o\nLança-granadas, repleta\nde ácido sulfúrico."
+      "text_pt": "Munição para o\nlança-granadas.\nContém ácido sulfúrico."
     },
     {
       "id": 110,
@@ -1144,7 +1144,7 @@
       "terminated": true,
       "orig": "The arrowhead looks\nlike it can be removed. ",
       "trad_fan": "Flecha Dourada. é possível\nretirar a ponta da\nflecha.",
-      "text_pt": "Parece possível remover\na ponta da flecha."
+      "text_pt": "Parece ser possível\nremover a ponta da flecha."
     },
     {
       "id": 114,
@@ -1154,7 +1154,7 @@
       "terminated": true,
       "orig": "Book of Curse ",
       "trad_fan": "Grimório",
-      "text_pt": "Livro das Maldições"
+      "text_pt": "Livro da Maldição"
     },
     {
       "id": 115,
@@ -1164,7 +1164,7 @@
       "terminated": true,
       "orig": "It's titled,\n“Book of Curse” ",
       "trad_fan": "Título:        \n“Grimório”.",
-      "text_pt": "O título é:\n“Livro das Maldições”."
+      "text_pt": "O título é:\n“Livro da Maldição”."
     },
     {
       "id": 116,
@@ -1574,7 +1574,7 @@
       "terminated": true,
       "orig": "Old Key ",
       "trad_fan": "Chave Velha",
-      "text_pt": "Chave Antiga"
+      "text_pt": "Chave Velha"
     },
     {
       "id": 157,
@@ -1584,7 +1584,7 @@
       "terminated": true,
       "orig": "An old key of the\nmansion. Looks like you\nmight be able open most{BTN}{PAGE}simply designed door\nlocks. ",
       "trad_fan": "Uma chave velha da\nmansão.{BTN}{PAGE}Parece que ela\npode abrir portas\ncom fechaduras{BTN}{PAGE}simples.",
-      "text_pt": "Uma chave antiga da\nmansão. Parece abrir\nfechaduras de mecanismo{BTN}{PAGE}simples."
+      "text_pt": "Uma chave velha da\nmansão. Parece abrir\nfechaduras de mecanismo{BTN}{PAGE}simples."
     },
     {
       "id": 158,
@@ -2544,7 +2544,7 @@
       "terminated": true,
       "orig": "Chris doesn't have the\nnecessary backgrounds\nin chemistry to mix. It{BTN}{PAGE}won't do him any good\nto keep the empty\nbottle. ",
       "trad_fan": "Chris não entende o\nsuficiente de química.{BTN}{PAGE}Não adianta carregar\numa garrafa vazia.",
-      "text_pt": "Chris não tem o preparo\nem química necessário.{BTN}{PAGE}Não adianta guardar o\nfrasco vazio."
+      "text_pt": "Chris não tem o preparo\nem química necessário.{BTN}{PAGE}Não adianta carregar o\nfrasco vazio."
     },
     {
       "id": 254,
@@ -2714,7 +2714,7 @@
       "terminated": true,
       "orig": "It's an assembly of\nmany large fuses.  It's\nrated for high currents{BTN}{PAGE}of electricity. ",
       "trad_fan": "Conjunto de\nvários fusíveis grandes.{BTN}{PAGE}Foram feitos para\ninstalações de alta\ncorrente.",
-      "text_pt": "Conjunto de grandes\nfusíveis projetado para\nalta corrente elétrica."
+      "text_pt": "É um conjunto de vários\nfusíveis grandes.{BTN}{PAGE}Suporta altas correntes\nde eletricidade."
     },
     {
       "id": 271,
@@ -3124,7 +3124,7 @@
       "terminated": true,
       "orig": "Control Room Key ",
       "trad_fan": "Chave sala controle",
-      "text_pt": "Chave Sala de Controle"
+      "text_pt": "Chave da Sala de Controle"
     },
     {
       "id": 312,
@@ -3174,7 +3174,7 @@
       "terminated": true,
       "orig": "By stabbing this\ndagger you'll be able to\nprotect yourself and{BTN}{PAGE}escape from hostile\nsituations. ",
       "trad_fan": "Este punhal pode ser usado\npara se defender e escapar\nde situações perigosas.",
-      "text_pt": "Cravando esta adaga,\nvocê pode se defender e\nescapar de situações{BTN}{PAGE}hostis."
+      "text_pt": "Cravando esta adaga,\nvocê pode se defender e\nescapar de situações{BTN}{PAGE}perigosas."
     },
     {
       "id": 317,
@@ -3194,7 +3194,7 @@
       "terminated": true,
       "orig": "A self defense item.\nNormally used to\ndisturb the offender's{BTN}{PAGE}vision. ",
       "trad_fan": "Uma ferramenta de defesa.\né usada para cegar\ntemporariamente o agressor.",
-      "text_pt": "Um item de autodefesa.\nUsado para ofuscar a\nvisão do agressor."
+      "text_pt": "Um item de defesa pessoal.\nUsado para ofuscar a\nvisão do agressor."
     },
     {
       "id": 319,
@@ -3214,7 +3214,7 @@
       "terminated": true,
       "orig": "A self defense item.\nYou'll be able to take\ndown an assailant,{BTN}{PAGE}leaving him disoriented\nmomentarily. ",
       "trad_fan": "Uma arma de defesa.\nPode protegê-lo de um\nagressor, desorientando-o.",
-      "text_pt": "Um item de autodefesa.\nDerruba o agressor,\ndeixando-o{BTN}{PAGE}desorientado por alguns\ninstantes."
+      "text_pt": "Um item de defesa pessoal.\nDerruba o agressor,\ndeixando-o{BTN}{PAGE}desorientado por alguns\ninstantes."
     },
     {
       "id": 321,
@@ -3354,7 +3354,7 @@
       "terminated": true,
       "orig": "An ordinary battery\nsold in stores.  Looks\nlike it could be used as{BTN}{PAGE}spares for the stun gun.",
       "trad_fan": "Uma bateria comum,\ncomo as vendidas\nno comércio.{BTN}{PAGE}Talvez sirva para\na arma de\nchoque.",
-      "text_pt": "Uma bateria comum vendida\nem lojas. Serve de recarga\npara a Arma de Choque."
+      "text_pt": "Uma bateria comum vendida\nem lojas. Parece que pode\nservir de recarga para{BTN}{PAGE}a Arma de Choque."
     },
     {
       "id": 335,
@@ -3394,7 +3394,7 @@
       "terminated": true,
       "orig": "A circular metal object\nwith a hole in the\ncenter. Symbols are{BTN}{PAGE}carved in its side. ",
       "trad_fan": "Item o metálico circular\ncom o centro oco.{BTN}{PAGE}Há símbolos gravados\nna lateral.",
-      "text_pt": "Um objeto metálico\ncircular com centro oco.{BTN}{PAGE}Há símbolos gravados na\nlateral."
+      "text_pt": "Um objeto metálico\ncircular com um furo no\ncentro. Há símbolos{BTN}{PAGE}gravados na lateral."
     },
     {
       "id": 339,

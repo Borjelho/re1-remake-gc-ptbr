@@ -221,7 +221,7 @@
       "terminated": true,
       "orig": "You used the  {GRN}Old Key{/C}.{SE:1,29}",
       "trad_fan": "Você usou a {GRN}chave\nantiga{/C}. {SE:1,29}       ",
-      "text_pt": "Você usou a {GRN}Chave Antiga{/C}.{SE:1,29}"
+      "text_pt": "Você usou a {GRN}Chave Velha{/C}.{SE:1,29}"
     },
     {
       "id": 22,
@@ -331,7 +331,7 @@
       "terminated": true,
       "orig": "You used the\n{GRN}Control Room Key{/C}.{SE:1,29}",
       "trad_fan": "Você usou a {GRN}chave da\nsala de controle{/C}. {SE:1,29}         ",
-      "text_pt": "Você usou a\n{GRN}Chave Sala de Controle{/C}.{SE:1,29}"
+      "text_pt": "Você usou a\n{GRN}Chave da Sala de Controle{/C}.{SE:1,29}"
     },
     {
       "id": 33,
@@ -401,7 +401,7 @@
       "terminated": true,
       "orig": "You might be able to unlock it\nusing an {GRN}Old Key{/C}.{BTN}{PAGE}Use the {GRN}Old Key{/C}?\n{YESNO}",
       "trad_fan": "Talvez eu consiga abrir\ncom a {GRN}chave antiga{/C}.{BTN}{PAGE}Usar a {GRN}chave antiga{/C}?\n{YESNO}                      ",
-      "text_pt": "Talvez dê para destrancar\ncom uma {GRN}Chave Antiga{/C}.{BTN}{PAGE}Usar a {GRN}Chave Antiga{/C}?\n{YESNO}"
+      "text_pt": "Talvez dê para destrancar\ncom uma {GRN}Chave Velha{/C}.{BTN}{PAGE}Usar a {GRN}Chave Velha{/C}?\n{YESNO}"
     },
     {
       "id": 40,
@@ -411,7 +411,7 @@
       "terminated": true,
       "orig": "The lock is released.",
       "trad_fan": "A fechadura foi aberta.       ",
-      "text_pt": "A tranca foi liberada."
+      "text_pt": "A fechadura foi destrancada."
     },
     {
       "id": 41,
@@ -441,7 +441,7 @@
       "terminated": true,
       "orig": "Use the {GRN}Old Key{/C}? {YESNO}",
       "trad_fan": "Usar a {GRN}chave antiga{/C}?\n{YESNO}      ",
-      "text_pt": "Usar a {GRN}Chave Antiga{/C}? {YESNO}"
+      "text_pt": "Usar a {GRN}Chave Velha{/C}? {YESNO}"
     },
     {
       "id": 44,
@@ -461,7 +461,7 @@
       "terminated": true,
       "orig": "You used the {GRN}Old Key{/C}.",
       "trad_fan": "Você usou a {GRN}chave antiga{/C}.        ",
-      "text_pt": "Você usou a {GRN}Chave Antiga{/C}."
+      "text_pt": "Você usou a {GRN}Chave Velha{/C}."
     },
     {
       "id": 46,
@@ -481,7 +481,7 @@
       "terminated": true,
       "orig": "I have to help Chris.",
       "trad_fan": "Ajudar Chris.        ",
-      "text_pt": "Preciso ajudar o Chris."
+      "text_pt": "Tenho que ajudar o Chris."
     },
     {
       "id": 48,
@@ -771,7 +771,7 @@
       "terminated": true,
       "orig": "{OP18:0}/{SE:0,20} {SE:0,21}M{SE:0,20}i{SE:0,20}n{SE:0,20}i{SE:0,20}n{SE:0,20}g{SE:0,20} {SE:0,21}A{SE:0,20}r{SE:0,20}e{SE:0,20}a{SE:0,20} {SE:0,21}{SE:0,22}",
       "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}A{SE:0,20}r{SE:0,20}e{SE:0,20}a{SE:0,20} {SE:0,21}M{SE:0,20}i{SE:0,20}n{SE:0,20}a{SE:0,20}.{SE:0,20}{SE:0,22}",
-      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}Á{SE:0,20}r{SE:0,20}e{SE:0,20}a{SE:0,20} {SE:0,21}d{SE:0,20}e{SE:0,20} {SE:0,21}M{SE:0,20}i{SE:0,20}n{SE:0,20}a{SE:0,20}s{SE:0,20}{SE:0,22}"
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}Á{SE:0,20}r{SE:0,20}e{SE:0,20}a{SE:0,20} {SE:0,21}d{SE:0,20}a{SE:0,20} {SE:0,21}M{SE:0,20}i{SE:0,20}n{SE:0,20}a{SE:0,20}{SE:0,22}"
     },
     {
       "id": 77,
@@ -851,7 +851,7 @@
       "terminated": true,
       "orig": "{OP18:0}/{SE:0,20} {SE:0,21}C{SE:0,20}L{SE:0,20}E{SE:0,20}A{SE:0,20}R{SE:0,20} {SE:0,21}/{SE:0,20}",
       "trad_fan": "{OP18:0}/{SE:0,20} {SE:0,21}T{SE:0,20}E{SE:0,20}R{SE:0,20}M{SE:0,20}.{SE:0,20} {SE:0,21}/{SE:0,20}",
-      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}F{SE:0,20}I{SE:0,20}M{SE:0,20} {SE:0,21}/{SE:0,20}"
+      "text_pt": "{OP18:0}/{SE:0,20} {SE:0,21}Z{SE:0,20}E{SE:0,20}R{SE:0,20}A{SE:0,20}D{SE:0,20}O{SE:0,20} {SE:0,21}/{SE:0,20}"
     },
     {
       "id": 85,
@@ -911,7 +911,7 @@
       "terminated": true,
       "orig": "{OP2:0}Don't Save",
       "trad_fan": "{OP2:0}Não salvar         ",
-      "text_pt": "{OP2:0}Não Salvar"
+      "text_pt": "{OP2:0}Não salvar"
     },
     {
       "id": 91,
@@ -921,7 +921,7 @@
       "terminated": true,
       "orig": "{OP2:0}Don't Load",
       "trad_fan": "{OP2:0}Não carregar   ",
-      "text_pt": "{OP2:0}Não Carregar"
+      "text_pt": "{OP2:0}Não carregar"
     },
     {
       "id": 92,
@@ -931,7 +931,7 @@
       "terminated": true,
       "orig": "You have neutralized the\npoison in your body. ",
       "trad_fan": "Você neutralizou o veneno\nem seu corpo.                    ",
-      "text_pt": "Você neutralizou o veneno\nem seu corpo."
+      "text_pt": "O veneno em seu corpo\nfoi neutralizado."
     },
     {
       "id": 93,
@@ -1311,7 +1311,7 @@
       "terminated": true,
       "orig": "{OP2:0}Enter the survival horror.",
       "trad_fan": "{OP2:0}Tente sobreviver em um\nmundo de terror.       ",
-      "text_pt": "{OP2:0}Entre no survival horror."
+      "text_pt": "{OP2:0}Tente sobreviver em um\nmundo de terror."
     },
     {
       "id": 131,
@@ -1321,7 +1321,7 @@
       "terminated": true,
       "orig": "{OP2:0}Enter the survival horror.",
       "trad_fan": "{OP2:0}Tente sobreviver em um\nmundo de terror.       ",
-      "text_pt": "{OP2:0}Entre no survival horror."
+      "text_pt": "{OP2:0}Tente sobreviver em um\nmundo de terror."
     },
     {
       "id": 132,
@@ -1331,7 +1331,7 @@
       "terminated": true,
       "orig": "{OP2:0}Fear can't kill you.\nBut...",
       "trad_fan": "{OP2:0}Talvez você não morra\nde medo. Mas...          ",
-      "text_pt": "{OP2:0}O medo não pode matar você.\nMas…"
+      "text_pt": "{OP2:0}Talvez você não morra\nde medo. Mas…"
     },
     {
       "id": 133,
@@ -1341,7 +1341,7 @@
       "terminated": true,
       "orig": "{OP2:0}Fight your fears and survive.",
       "trad_fan": "{OP2:0}Supere seus medos para\nsobreviver. ",
-      "text_pt": "{OP2:0}Enfrente seus medos e sobreviva."
+      "text_pt": "{OP2:0}Supere seus medos para\nsobreviver."
     },
     {
       "id": 134,
@@ -1351,7 +1351,7 @@
       "terminated": true,
       "orig": "{OP2:0}In the darkness lies your\nfears.",
       "trad_fan": "{OP2:0}Seus piores pesadelos\nespreitam na escuridão.       ",
-      "text_pt": "{OP2:0}Na escuridão habitam seus\nmedos."
+      "text_pt": "{OP2:0}Seus piores pesadelos\nespreitam na escuridão."
     },
     {
       "id": 135,
