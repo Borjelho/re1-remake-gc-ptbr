@@ -17,6 +17,8 @@ import lzma
 import struct
 import sys
 import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
@@ -36,6 +38,7 @@ from re1_codec import (
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TEXTS_DIR = REPO_ROOT / "texts"
 DEFAULT_PATCH_FILE = REPO_ROOT / "patch" / "re1_ptbr_assets.patch"
+ASSETS_META_FILE = REPO_ROOT / "patch" / "assets_meta.json"
 PATCH_MAGIC = b"RE1P\x00\x01\x00\x00"
 
 GRAPHIC_DAT_FILES = [
@@ -201,6 +204,61 @@ def patch_disc(
     print(f"  DONE ({dt:.1f}s): {out_path} ({out_path.stat().st_size:,} bytes)")
 
 
+def load_assets_meta() -> Optional[Dict]:
+    if not ASSETS_META_FILE.exists():
+        return None
+    return json.loads(ASSETS_META_FILE.read_text(encoding="utf-8"))
+
+
+def download_patch_from_release(dest_path: Path) -> None:
+    meta = load_assets_meta()
+    if not meta:
+        raise FileNotFoundError(
+            f"Metadados do patch não encontrados em {ASSETS_META_FILE}. "
+            f"Baixe 're1_ptbr_assets.patch' manualmente na aba Releases."
+        )
+    url = meta["download_url"]
+    expected_sha = meta["sha256"].lower()
+    expected_size = int(meta["size"])
+
+    dest_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = dest_path.with_suffix(dest_path.suffix + ".tmp")
+
+    print(f"Baixando {meta['filename']} ({expected_size:,} bytes) de:\n  {url}")
+    req = urllib.request.Request(url, headers={"User-Agent": "re1-remake-gc-ptbr-patcher"})
+    hasher = hashlib.sha256()
+    downloaded = 0
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp, open(tmp_path, "wb") as out:
+            while True:
+                chunk = resp.read(256 * 1024)
+                if not chunk:
+                    break
+                out.write(chunk)
+                hasher.update(chunk)
+                downloaded += len(chunk)
+    except urllib.error.URLError as exc:
+        if tmp_path.exists():
+            tmp_path.unlink()
+        raise RuntimeError(
+            f"Falha ao baixar o patch de {url}: {exc}\n"
+            f"Baixe manualmente na aba Releases do repositório e salve em {dest_path}."
+        ) from exc
+
+    got_sha = hasher.hexdigest().lower()
+    if downloaded != expected_size or got_sha != expected_sha:
+        if tmp_path.exists():
+            tmp_path.unlink()
+        raise ValueError(
+            f"Falha na verificação de integridade do download!\n"
+            f"  Tamanho: obtido {downloaded:,}, esperado {expected_size:,}\n"
+            f"  SHA-256: obtido {got_sha}, esperado {expected_sha}"
+        )
+
+    tmp_path.replace(dest_path)
+    print(f"Download concluído e verificado (SHA-256 OK): {dest_path}")
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         description="Aplica o patch PT-BR revisado sobre as ISOs originais USA (GBIE08) de Resident Evil Remake (GameCube)."
@@ -210,16 +268,30 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--out-dir", type=Path, default=Path("patched"), help="Pasta de saída das ISOs corrigidas")
     parser.add_argument("--patch-file", type=Path, default=DEFAULT_PATCH_FILE, help="Caminho do arquivo re1_ptbr_assets.patch")
     parser.add_argument("--texts-dir", type=Path, default=DEFAULT_TEXTS_DIR, help="Pasta com os 8 JSONs de texto revisados")
+    parser.add_argument(
+        "--download-patch",
+        action="store_true",
+        help="Baixa automaticamente o re1_ptbr_assets.patch da aba Releases (com verificação SHA-256) se ainda não existir",
+    )
     args = parser.parse_args(argv)
 
-    if not args.disc1 and not args.disc2:
-        parser.error("Informe ao menos --disc1 ou --disc2.")
+    if not args.disc1 and not args.disc2 and not args.download_patch:
+        parser.error("Informe ao menos --disc1, --disc2 ou --download-patch.")
 
     if not args.patch_file.exists():
-        raise FileNotFoundError(
-            f"Arquivo de patch não encontrado: {args.patch_file}\n"
-            f"Baixe 're1_ptbr_assets.patch' na aba Releases do repositório e informe via --patch-file."
-        )
+        if args.download_patch:
+            download_patch_from_release(args.patch_file)
+        else:
+            meta = load_assets_meta()
+            url_hint = f"\n  URL: {meta['download_url']}" if meta and meta.get("download_url") else ""
+            raise FileNotFoundError(
+                f"Arquivo de patch não encontrado: {args.patch_file}\n"
+                f"Execute novamente com --download-patch ou baixe 're1_ptbr_assets.patch' na aba Releases do repositório.{url_hint}"
+            )
+
+    if not args.disc1 and not args.disc2:
+        print("Patch binário pronto para uso.")
+        return 0
 
     patch_entries, patch_payload = load_patch_bundle(args.patch_file)
     args.out_dir.mkdir(parents=True, exist_ok=True)

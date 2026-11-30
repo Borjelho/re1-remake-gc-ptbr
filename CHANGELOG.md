@@ -2,7 +2,7 @@
 
 Este documento registra todas as correções textuais, de gameplay, de *lore*, de sincronia e de integridade binária aplicadas sobre a tradução fã original de **Resident Evil Remake** (*Biohazard* / `GBIE08` — Nintendo GameCube, Discos 1 e 2).
 
-> Para consultar **todas as 1.972 entradas modificadas linha por linha** (Original USA × Tradução Fã × Revisada), acesse [docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md).
+> Para consultar **todas as 1.977 entradas modificadas linha por linha** (Original USA × Tradução Fã × Revisada), acesse [docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md).
 
 ---
 
@@ -11,18 +11,24 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 | Arquivo / Setor | Total de Entradas | Entradas Revisadas | Cobertura |
 | :--- | :---: | :---: | :---: |
 | `etc/core.dat` (`texts/core.json`) | 219 | 202 | 92,2% |
-| `subscr/subscr.dat` — Tabela 1: Itens e Menus (`texts/subscr_items.json`) | 376 | 303 | 80,6% |
+| `subscr/subscr.dat` — Tabela 1: Itens e Menus (`texts/subscr_items.json`) | 376 | 302 | 80,3% |
 | `subscr/subscr.dat` — Tabela 2: Documentos (`texts/subscr_docs.json`) | 44 | 31 | 70,5% |
-| Estágio 1 — Mansão 1º Andar (`texts/rooms_st1.json`) | 373 | 347 | 93,0% |
+| Estágio 1 — Mansão 1º Andar (`texts/rooms_st1.json`) | 373 | 348 | 93,3% |
 | Estágio 2 — Mansão 2º Andar e Cripta (`texts/rooms_st2.json`) | 230 | 223 | 97,0% |
-| Estágio 3 — Pátio e Residência (`texts/rooms_st3.json`) | 245 | 231 | 94,3% |
-| Estágio 4 — Cavernas, Aqua Ring e Altar (`texts/rooms_st4.json`) | 291 | 278 | 95,5% |
+| Estágio 3 — Pátio e Residência (`texts/rooms_st3.json`) | 245 | 233 | 95,1% |
+| Estágio 4 — Cavernas, Aqua Ring e Altar (`texts/rooms_st4.json`) | 291 | 281 | 96,6% |
 | Estágio 5 — Laboratório Subterrâneo (`texts/rooms_st5.json`) | 362 | 357 | 98,6% |
-| **Total Geral (112 salas + arquivos globais)** | **2.140** | **1.972** | **92,1%** |
+| **Total Geral (112 salas + arquivos globais)** | **2.140** | **1.977** | **92,4%** |
 
 ---
 
-## [Não lançado] — Revisão de Cutscenes (EN) e Menu da Tela de Título
+## [v1.1.0] — Revisão de Cutscenes (EN), Documentos/Menus e Menu da Tela de Título
+
+### Polimento de Documentos, Diários, Itens e Menus
+- Revisão manual adicional em `texts/subscr_docs.json`, `texts/subscr_items.json` e `texts/core.json` (polimento de documentos, diários, textos de menu e consistência geral).
+- Buffers fixos de `subscr/subscr.dat`: Tabela 1 ocupando **`25.184 / 25.344 bytes`** (160 B livres); Tabela 2 ocupando **`51.744 / 55.360 bytes`** (3.616 B livres).
+- Validador offline `scripts/validate_texts.py` (sem dependência de ISOs), `scripts/validate_isos.py` desacoplado de `tradFans/` (validando diretamente contra ISOs USA + `re1_ptbr_assets.patch`), `LICENSE` (MIT) e `CONTRIBUTING.md`.
+- Distribuição de `re1_ptbr_assets.patch` movida para **GitHub Releases** com workflow automatizado (`.github/workflows/release.yml`) e suporte a `--download-patch` em `scripts/apply_patch.py`.
 
 ### Revisão Integral das Legendas de Cutscenes (187 entradas)
 

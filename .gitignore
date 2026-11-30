@@ -13,6 +13,7 @@
 *.adp
 
 # Patches binários grandes (distribuídos via GitHub Releases)
+patch/*.patch
 *.xdelta
 *.vcdiff
 *.bps
@@ -23,6 +24,8 @@
 original/
 tradFans/
 corrigido/
+patched/
+pal/
 work/
 tmp/
 dist/

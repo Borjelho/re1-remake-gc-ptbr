@@ -17,13 +17,13 @@ Instruções para agentes (IA ou humanos) que forem trabalhar na **revisão da t
 | :--- | :--- |
 | `texts/*.json` | **Fonte da verdade dos textos** (2.140 entradas). Edite apenas o campo `text_pt`. |
 | `scripts/re1_codec.py` | Codec 16-bit BE, tabelas de ponteiros, repack `.dat`/`subscr.dat`, `DiscReader` (`.iso`/`.ciso`) e `rebuild_gc_iso`. |
-| `scripts/apply_patch.py` | Patcher para o usuário final: ISO USA + `patch/re1_ptbr_assets.patch` + `texts/` → ISOs PT-BR. |
+| `scripts/apply_patch.py` | Patcher universal: ISO USA + `patch/re1_ptbr_assets.patch` + `texts/` → ISOs PT-BR (usuário final e testes). |
 | `scripts/create_patch.py` | Regenera o patch de assets (deltas XOR+LZMA com SHA-256 de origem e destino). |
-| `scripts/build_isos.py` | Gera `corrigido/*.iso` a partir de `tradFans/*.iso` + `texts/` (usado no desenvolvimento). |
-| `scripts/validate_isos.py` | Validador independente ponta a ponta (gate obrigatório). |
+| `scripts/validate_texts.py` | Validador offline (sem ISOs) de codec 16-bit, buffers `subscr.dat`, opcodes e layout (gate obrigatório). |
+| `scripts/validate_isos.py` | Validador independente ponta a ponta das ISOs geradas contra ISOs USA + `re1_ptbr_assets.patch`. |
 | `scripts/deep_linguistic_audit.py` | Auditoria de ortografia, glossário e resíduos FR/EN. |
+| `scripts/generate_review_viewer.py` | Regenera `docs/revisao_visual.html` (revisor visual offline). |
 | `scripts/generate_changelog_diff.py` | Regenera `docs/DIFF_COMPLETO.md`. |
-| `scripts/revise_*.py` | Scripts históricos que geraram `core.json`, `subscr_items.json` e `subscr_docs.json` a partir de `extracted/`. **Não os rode sem necessidade:** eles sobrescrevem `texts/` e apagam edições manuais feitas depois. |
 
 As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório ou em `RE1_WORK_DIR`:
 `original/` (ISOs USA `.ciso`), `tradFans/` (`game.iso` e `disc2.iso` da tradução fã), `corrigido/` (saída) e `extracted/`.
@@ -45,8 +45,8 @@ As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório 
 - **Magics das tabelas de ponteiros:** `0x7052973C`, `0x70F5993C` e `0xF018AB3C`.
 - **`.dat` padrão:** 16 slots tipados + tabela de offsets. O **slot 11** guarda os textos de exame/puzzles/sistema e o **slot 12** as legendas sincronizadas. Todo subarquivo é alinhado a **32 bytes (`0x20`)**.
 - **`subscr/subscr.dat`** tem regiões fixas que não podem crescer:
-  - Tabela 1 (itens/menus): `0x106320..0x10C620` = **25.344 bytes** (uso atual: 25.088).
-  - Tabela 2 (documentos): `0x1CCD00..0x1DA540` = **55.360 bytes** (uso atual: 51.360).
+  - Tabela 1 (itens/menus): `0x106320..0x10C620` = **25.344 bytes** (uso atual: 25.184).
+  - Tabela 2 (documentos): `0x1CCD00..0x1DA540` = **55.360 bytes** (uso atual: 51.744).
 - **`etc/core.dat` — legendas da FMV de abertura (60Hz):** as entradas `152→213`, `153→214`, `154→215`, `155→216→217` e `161→218` são **`terminated: false`** e continuam (*fall-through*) na entrada fisicamente seguinte, por meio de `{IF:7,13}{BR2:ffff,...}`. **Não adicione terminador e não mude `phys_rank`**, senão as legendas em 60Hz quebram. `subscr_docs` 30→31→32 também são encadeados.
 - **Arquivos compartilhados:** `etc/core.dat`, `subscr/subscr.dat` e as salas presentes nos dois discos precisam ficar **idênticos byte a byte** no Disco 1 e no Disco 2. `st5/*` existe só no Disco 2.
 
@@ -89,17 +89,21 @@ Termos proibidos (o validador e a auditoria procuram): `Ça`, `LAs`, `ÇEles`, `
 
 ## 5. Fluxo de Trabalho
 
-- **ISOs locais (`corrigido/` e `dist/`):** **não é necessário regerar as ISOs após cada alteração ou commit.** Rode `build_isos.py`, `validate_isos.py` e o teste com `apply_patch.py` apenas quando precisar validar um lote de mudanças ou gerar builds para teste/release.
-- **Patches binários:** sempre que houver alteração em **gráficos ou assets binários**, é ideal atualizar `patch/re1_ptbr_assets.patch` (`create_patch.py`) e o SHA-256 em `patch/README.md`. Para mudanças apenas de texto, não é necessário regerar o `.patch`, pois os textos são compilados de `texts/` na hora da aplicação.
+- **ISOs locais (`patched/` e `dist/`):** **não é necessário regerar as ISOs após cada alteração ou commit.** Rode `apply_patch.py` e a validação apenas quando precisar validar um lote de mudanças ou gerar builds para teste/release.
+- **Patches binários:** o arquivo `patch/re1_ptbr_assets.patch` fica ignorado pelo Git (`patch/*.patch`) e é distribuído via **GitHub Releases** (tag definida em `patch/assets_meta.json`, empacotado automaticamente pelo workflow `.github/workflows/release.yml`). Sempre que houver alteração em **gráficos ou assets binários**, gere o novo `.patch` (`create_patch.py`), suba na nova release de assets (`assets-vN`) e atualize `patch/assets_meta.json` e `patch/README.md`. Para mudanças apenas de texto, não é necessário regerar o `.patch`, pois os textos são compilados de `texts/` na hora da aplicação.
 
 ```bash
-# Validação completa (quando necessário, ex.: antes de release ou após lote de mudanças):
-python scripts/deep_linguistic_audit.py        # revise os achados (alguns são falsos positivos conhecidos, ver abaixo)
-python scripts/build_isos.py                   # precisa de tradFans/ -> gera corrigido/
-python scripts/validate_isos.py                # PRECISA terminar com "ALL QUALITY GATES PASSED WITH 0 ERRORS!"
+# Validação offline rápida (sempre após editar texts/*.json):
+python scripts/validate_texts.py               # PRECISA terminar com "ALL OFFLINE TEXT QUALITY GATES PASSED WITH 0 ERRORS!"
+python scripts/deep_linguistic_audit.py        # PRECISA terminar com 0 achados suspeitos (use --all para ver falsos positivos conhecidos)
+
+# Validação completa com ISOs (antes de release ou após lote grande de mudanças):
 python scripts/apply_patch.py --disc1 original/"Resident Evil (USA) (Disc 1).ciso" \
                               --disc2 original/"Resident Evil (USA) (Disc 2).ciso" --out-dir dist
-# confirme que dist/ fica idêntico arquivo a arquivo a corrigido/ (1.940 arquivos no D1, 1.706 no D2) e apague dist/
+python scripts/validate_isos.py --patched-disc1 dist/"Resident Evil (PT-BR) (Disc 1).iso" \
+                                --patched-disc2 dist/"Resident Evil (PT-BR) (Disc 2).iso"
+# apague dist/ após validar
+python scripts/generate_review_viewer.py       # atualiza docs/revisao_visual.html
 python scripts/generate_changelog_diff.py      # atualiza docs/DIFF_COMPLETO.md
 ```
 - Falsos positivos conhecidos da auditoria: `E você?` / `E a minha família?` (conjunção "E", correta), `reservatório` em `st4/r407` e `st5/r500` (uso literal, correto) e `:\n{VAR}?` em `subscr_items[23,26]` (o `?` vem depois de uma variável).
