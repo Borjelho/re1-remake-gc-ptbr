@@ -28,7 +28,7 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 - Revisão manual adicional em `texts/subscr_docs.json`, `texts/subscr_items.json` e `texts/core.json` (polimento de documentos, diários, textos de menu e consistência geral).
 - Buffers fixos de `subscr/subscr.dat`: Tabela 1 ocupando **`25.184 / 25.344 bytes`** (160 B livres); Tabela 2 ocupando **`51.744 / 55.360 bytes`** (3.616 B livres).
 - Validador offline `scripts/validate_texts.py` (sem dependência de ISOs), `scripts/validate_isos.py` desacoplado de `tradFans/` (validando diretamente contra ISOs USA + `re1_ptbr_assets.patch`), `LICENSE` (MIT) e `CONTRIBUTING.md`.
-- Distribuição de `re1_ptbr_assets.patch` movida para **GitHub Releases** com workflow automatizado (`.github/workflows/release.yml`) e suporte a `--download-patch` em `scripts/apply_patch.py`.
+- Distribuição pública padronizada em **`.xdelta`** (compatível com **Delta Patcher** no PC e **UniPatcher** no Android sobre as ISOs Redump USA `GBIE08`), com pipeline automatizado de geração e verificação *round-trip* em `scripts/create_xdelta.py`.
 
 ### Revisão Integral das Legendas de Cutscenes (187 entradas)
 

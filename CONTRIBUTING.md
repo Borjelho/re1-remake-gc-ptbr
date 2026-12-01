@@ -95,11 +95,11 @@ python scripts/deep_linguistic_audit.py
 
 Ambos devem terminar com **0 erros** (código de saída `0`).
 
-### Teste completo em emulador/console (opcional, usando suas próprias ISOs USA `GBIE08`)
-Se você possui dumps originais USA (`GBIE08`), pode gerar as ISOs patcheadas e rodar a validação binária ponta a ponta:
+### Teste completo em emulador/console (opcional, usando suas próprias ISOs Redump USA `GBIE08`)
+Se você possui dumps Redump originais USA (`GBIE08` em formato `.iso`), pode compilar as ISOs PT-BR para testar no Dolphin/console e rodar a validação binária ponta a ponta:
 
 ```bash
-# 1. Gera as ISOs PT-BR (baixa re1_ptbr_assets.patch da Release automaticamente se ainda não tiver)
+# 1. Gera as ISOs PT-BR (baixa re1_ptbr_assets.patch da release assets-v1 automaticamente na 1ª vez)
 python scripts/apply_patch.py --download-patch \
   --disc1 "caminho/Resident Evil (USA) (Disc 1).iso" \
   --disc2 "caminho/Resident Evil (USA) (Disc 2).iso" \

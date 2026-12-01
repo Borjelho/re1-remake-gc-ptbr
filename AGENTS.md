@@ -17,8 +17,9 @@ Instruções para agentes (IA ou humanos) que forem trabalhar na **revisão da t
 | :--- | :--- |
 | `texts/*.json` | **Fonte da verdade dos textos** (2.140 entradas). Edite apenas o campo `text_pt`. |
 | `scripts/re1_codec.py` | Codec 16-bit BE, tabelas de ponteiros, repack `.dat`/`subscr.dat`, `DiscReader` (`.iso`/`.ciso`) e `rebuild_gc_iso`. |
-| `scripts/apply_patch.py` | Patcher universal: ISO USA + `patch/re1_ptbr_assets.patch` + `texts/` → ISOs PT-BR (usuário final e testes). |
-| `scripts/create_patch.py` | Regenera o patch de assets (deltas XOR+LZMA com SHA-256 de origem e destino). |
+| `scripts/apply_patch.py` | Motor de build: ISO USA Redump + `patch/re1_ptbr_assets.patch` + `texts/` → ISOs PT-BR. |
+| `scripts/create_xdelta.py` | Gera os patches `.xdelta` oficiais (Redump USA), testa round-trip e empacota o `.zip` de Release. |
+| `scripts/create_patch.py` | Regenera o patch interno de assets gráficos (deltas XOR+LZMA com SHA-256 de origem e destino). |
 | `scripts/validate_texts.py` | Validador offline (sem ISOs) de codec 16-bit, buffers `subscr.dat`, opcodes e layout (gate obrigatório). |
 | `scripts/validate_isos.py` | Validador independente ponta a ponta das ISOs geradas contra ISOs USA + `re1_ptbr_assets.patch`. |
 | `scripts/deep_linguistic_audit.py` | Auditoria de ortografia, glossário e resíduos FR/EN. |
@@ -26,8 +27,8 @@ Instruções para agentes (IA ou humanos) que forem trabalhar na **revisão da t
 | `scripts/generate_changelog_diff.py` | Regenera `docs/DIFF_COMPLETO.md`. |
 
 As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório ou em `RE1_WORK_DIR`:
-`original/` (ISOs USA `.ciso`), `tradFans/` (`game.iso` e `disc2.iso` da tradução fã), `corrigido/` (saída) e `extracted/`.
-**Nunca escreva em `original/` nem em `tradFans/`.**
+`original/` (ISOs Redump USA `.iso` / `.rvz`), `patched/` e `release_xdelta/` (saída).
+**Nunca escreva em `original/`.**
 
 ### Formato de cada entrada JSON
 
@@ -89,20 +90,18 @@ Termos proibidos (o validador e a auditoria procuram): `Ça`, `LAs`, `ÇEles`, `
 
 ## 5. Fluxo de Trabalho
 
-- **ISOs locais (`patched/` e `dist/`):** **não é necessário regerar as ISOs após cada alteração ou commit.** Rode `apply_patch.py` e a validação apenas quando precisar validar um lote de mudanças ou gerar builds para teste/release.
-- **Patches binários:** o arquivo `patch/re1_ptbr_assets.patch` fica ignorado pelo Git (`patch/*.patch`) e é distribuído via **GitHub Releases** (tag definida em `patch/assets_meta.json`, empacotado automaticamente pelo workflow `.github/workflows/release.yml`). Sempre que houver alteração em **gráficos ou assets binários**, gere o novo `.patch` (`create_patch.py`), suba na nova release de assets (`assets-vN`) e atualize `patch/assets_meta.json` e `patch/README.md`. Para mudanças apenas de texto, não é necessário regerar o `.patch`, pois os textos são compilados de `texts/` na hora da aplicação.
+- **ISOs locais e releases `.xdelta`:** **não é necessário regerar as ISOs ou os `.xdelta` após cada alteração ou commit.** Rode `validate_texts.py` e `deep_linguistic_audit.py` após editar textos, e use `create_xdelta.py` apenas para gerar/validar builds de release.
+- **Patches binários:** os jogadores recebem apenas os patches **`.xdelta`** (Disco 1 e Disco 2 Redump USA) gerados por `create_xdelta.py` e anexados manualmente na aba **Releases**. O arquivo interno `patch/re1_ptbr_assets.patch` fica ignorado pelo Git (`patch/*.patch`) e arquivado na release base `assets-v1` (definida em `patch/assets_meta.json`). Sempre que houver alteração em **gráficos ou assets binários**, gere o novo `re1_ptbr_assets.patch` (`create_patch.py`), suba na nova release `assets-vN` e atualize `patch/assets_meta.json` e `patch/README.md`.
 
 ```bash
 # Validação offline rápida (sempre após editar texts/*.json):
 python scripts/validate_texts.py               # PRECISA terminar com "ALL OFFLINE TEXT QUALITY GATES PASSED WITH 0 ERRORS!"
 python scripts/deep_linguistic_audit.py        # PRECISA terminar com 0 achados suspeitos (use --all para ver falsos positivos conhecidos)
 
-# Validação completa com ISOs (antes de release ou após lote grande de mudanças):
-python scripts/apply_patch.py --disc1 original/"Resident Evil (USA) (Disc 1).ciso" \
-                              --disc2 original/"Resident Evil (USA) (Disc 2).ciso" --out-dir dist
-python scripts/validate_isos.py --patched-disc1 dist/"Resident Evil (PT-BR) (Disc 1).iso" \
-                                --patched-disc2 dist/"Resident Evil (PT-BR) (Disc 2).iso"
-# apague dist/ após validar
+# Gerar e validar os patches .xdelta oficiais de release (requer ISOs Redump USA em original/ e xdelta3):
+python scripts/create_xdelta.py --version v1.1.0
+
+# Atualizar documentação gerada:
 python scripts/generate_review_viewer.py       # atualiza docs/revisao_visual.html
 python scripts/generate_changelog_diff.py      # atualiza docs/DIFF_COMPLETO.md
 ```

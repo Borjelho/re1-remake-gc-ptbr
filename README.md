@@ -1,9 +1,42 @@
-# Resident Evil Remake (GameCube) — Patch de Tradução PT-BR Revisada
+# Resident Evil Remake (GameCube) — Tradução PT-BR Revisada
 
-Revisão completa e correção integral da tradução em Português do Brasil (PT-BR) de **Resident Evil Remake** (*Biohazard* / `GBIE08` — Nintendo GameCube, **Discos 1 e 2**), distribuída em formato de **patch universal** para aplicação sobre as ISOs originais em inglês (**USA**).
+Revisão completa e correção integral da tradução em Português do Brasil (PT-BR) de **Resident Evil Remake** (*Biohazard* / `GBIE08` — Nintendo GameCube, **Discos 1 e 2**), distribuída em formato **`.xdelta`** para aplicação com **Delta Patcher** (PC) ou **UniPatcher** (Android) sobre as ISOs originais em inglês (**USA / Redump**).
+
+> **[⬇️ Baixar a última versão do patch (.xdelta)](https://github.com/Borjelho/re1-remake-gc-ptbr/releases/latest)**
 
 > [!IMPORTANT]
-> **Aviso Legal:** Este repositório **não contém** ISOs, ROMs, executáveis ou arquivos proprietários da Capcom. O projeto distribui apenas scripts Python de código aberto, bancos de texto revisados e deltas binários (`XOR + LZMA`) que exigem a cópia original legítima em inglês do jogo para funcionar.
+> **Aviso Legal:** Este repositório **não contém** ISOs, ROMs, executáveis ou arquivos proprietários da Capcom. O projeto distribui apenas scripts Python de código aberto, bancos de texto revisados e patches diferenciais (`.xdelta`) que exigem as cópias originais legítimas em inglês do jogo para funcionar.
+
+---
+
+## Como Aplicar o Patch (3 passos)
+
+### Pré-requisitos
+- **ISOs originais em inglês — USA (`GBIE08`, formato `.iso` Redump):**
+  - **Disco 1:** `1.459.978.240 bytes` · CRC32 `24519740` · SHA-1 `a176666f7d48dde2f464788ea8f2cef28c182537`
+  - **Disco 2:** `1.459.978.240 bytes` · CRC32 `8e5597c1` · SHA-1 `a44bcc7dc3ab10f68727d0ecf722c80a2be41156`
+  - *(Se seus arquivos estiverem em **`.rvz`** do Dolphin, converta antes para **`.iso`**: no Dolphin, clique com o botão direito no jogo → **Converter arquivo…** → formato **ISO**.)*
+- **Aplicador `.xdelta`:**
+  - **PC (Windows / Linux / macOS):** [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
+  - **Android:** [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher)
+
+### Passo a passo
+1. **Baixe o pacote de patches** na aba **[Releases](https://github.com/Borjelho/re1-remake-gc-ptbr/releases/latest)** (`RE1-Remake-GC-PTBR-v*-xdelta.zip`) e extraia o arquivo `.zip`.
+2. **Abra o Delta Patcher** (PC) ou **UniPatcher** (Android).
+3. **Aplique cada `.xdelta` no disco correspondente:**
+   - **Original file:** `Resident Evil (USA) (Disc 1).iso` + **XDelta patch:** `... (Disc 1) - PT-BR.xdelta` → **Apply patch**
+   - **Original file:** `Resident Evil (USA) (Disc 2).iso` + **XDelta patch:** `... (Disc 2) - PT-BR.xdelta` → **Apply patch**
+
+*(Recomendação: clique na engrenagem do Delta Patcher e marque **"Backup original file"** ou salve em outra pasta para manter suas ISOs originais intactas.)*
+
+### Como jogar
+- **PC / Android (Dolphin Emulator):** abra diretamente os arquivos `.iso` gerados (se quiser economizar espaço depois, pode reconverter para `.rvz` no próprio Dolphin).
+- **Nintendo Wii (Nintendont):** renomeie o Disco 1 para `game.iso` e o Disco 2 para `disc2.iso` dentro da pasta `games/Resident Evil [GBIE08]/` no seu SD/USB.
+- **Nintendo GameCube (Swiss / PicoBoot / SD2SP2):** copie as `.iso` geradas para o cartão SD normalmente.
+
+### Dúvidas frequentes
+- **Funciona na versão Europeia (PAL / `GBIP08`) ou Japonesa (`GBIJ08`)?** Não — apenas na versão **Americana (USA / `GBIE08`)**.
+- **Deu erro de checksum no Delta Patcher / UniPatcher (`XD3_INVALID_INPUT`)?** Sua ISO não corresponde ao dump Redump USA exato (ex.: está em `.rvz`, `.ciso`, `.nkit.iso` ou é a versão PAL). Converta `.rvz → .iso` no Dolphin ou confira o SHA-1/CRC32 acima.
 
 ---
 
@@ -22,79 +55,31 @@ Leia o registro completo em **[CHANGELOG.md](CHANGELOG.md)** ou consulte todas a
 
 ---
 
-## Como Aplicar o Patch (Passo a Passo)
-
-O aplicador (`scripts/apply_patch.py`) é escrito em **Python 3 puro** (não exige `xdelta3`, Delta Patcher nem bibliotecas externas) e funciona diretamente em **qualquer dump íntegro da versão USA (`GBIE08`)** — seja **Redump `.iso`/`.gcm`** ou **`.ciso`**.
-
-### Pré-requisitos
-- **Python 3.8 ou superior** instalado ([python.org](https://www.python.org/downloads/))
-- Suas cópias originais em inglês (**USA / `GBIE08`**):
-  - `Resident Evil (USA) (Disc 1).iso` (ou `.ciso` / `.gcm`)
-  - `Resident Evil (USA) (Disc 2).iso` (ou `.ciso` / `.gcm`)
-
-### Passo a passo
-
-1. **Baixe o pacote pronto (recomendado):**
-   - Acesse a aba **[Releases](https://github.com/Borjelho/re1-remake-gc-ptbr/releases)** e baixe o arquivo `re1-remake-gc-ptbr-v*.zip` mais recente (já inclui os scripts, os textos e o `patch/re1_ptbr_assets.patch`).
-   - Extraia o `.zip` e abra o terminal dentro da pasta extraída.
-   - *(Opcional — via Git)*: se preferir clonar o repositório, passe `--download-patch` na primeira execução para baixar automaticamente o `re1_ptbr_assets.patch` da aba Releases com verificação SHA-256:
-     ```bash
-     git clone https://github.com/Borjelho/re1-remake-gc-ptbr.git
-     cd re1-remake-gc-ptbr
-     ```
-
-2. **Execute o patcher informando o caminho dos seus discos originais USA:**
-   ```bash
-   python scripts/apply_patch.py \
-     --disc1 "caminho/para/Resident Evil (USA) (Disc 1).iso" \
-     --disc2 "caminho/para/Resident Evil (USA) (Disc 2).iso" \
-     --out-dir ./patched
-   ```
-   > Se clonou via Git (sem o `.zip` da Release), adicione `--download-patch` ao comando acima na primeira vez.
-   >
-   > No Windows (PowerShell), você pode rodar em uma linha só:
-   > ```powershell
-   > python scripts\apply_patch.py --disc1 "C:\jogos\Resident Evil (USA) (Disc 1).ciso" --disc2 "C:\jogos\Resident Evil (USA) (Disc 2).ciso" --out-dir .\patched
-   > ```
-   > Também é possível aplicar em apenas um disco por vez passando somente `--disc1` ou `--disc2`.
-
-3. **Pronto!** Em ~3 segundos por disco, serão geradas as ISOs finais em `patched/`:
-   - `patched/Resident Evil (PT-BR) (Disc 1).iso` (`1.459.978.240 bytes`)
-   - `patched/Resident Evil (PT-BR) (Disc 2).iso` (`1.459.978.240 bytes`)
-
-### Como jogar
-- **PC / Android (Dolphin Emulator):** abra diretamente os arquivos `.iso` gerados.
-- **Nintendo Wii (Nintendont):** renomeie o Disco 1 para `game.iso` e o Disco 2 para `disc2.iso` dentro da pasta `games/Resident Evil [GBIE08]/` no seu SD/USB.
-- **Nintendo GameCube (Swiss / PicoBoot / SD2SP2):** copie as `.iso` para o cartão SD normalmente.
-
----
-
-## Estrutura do Repositório
+## Estrutura do Repositório (Para Contribuidores)
 
 ```text
 re1-remake-gc-ptbr/
-├── README.md                    # Documentação principal e guia de uso
+├── README.md                    # Documentação principal e guia de uso (.xdelta)
 ├── CHANGELOG.md                 # Resumo detalhado das correções por categoria
 ├── CONTRIBUTING.md              # Guia para reportar erros, editar textos e validar
 ├── LICENSE                      # Licença MIT para os scripts e ferramentas
-├── .github/workflows/
-│   └── release.yml              # Empacotamento e publicação automática das Releases
 ├── docs/
 │   ├── DIFF_COMPLETO.md         # Tabela completa com todas as alterações
 │   └── revisao_visual.html      # Revisor visual interativo offline (Original × Fã × Atual)
 ├── patch/
-│   ├── README.md                # Detalhes técnicos, SHA-256 e instruções de download do patch
-│   └── assets_meta.json         # Metadados e SHA-256 do re1_ptbr_assets.patch (distribuído via Releases)
+│   ├── README.md                # Metadados dos deltas gráficos internos (build)
+│   └── assets_meta.json         # SHA-256 e URL do re1_ptbr_assets.patch (release assets-v1)
 ├── texts/                       # 8 bancos JSON com 100% dos textos revisados (2.140 entradas)
 │   ├── core.json                # etc/core.dat (219 entradas)
 │   ├── subscr_items.json        # subscr/subscr.dat Tabela 1 (376 entradas)
 │   ├── subscr_docs.json         # subscr/subscr.dat Tabela 2 (44 entradas)
 │   └── rooms_st1.json..st5.json # 112 salas do jogo (1.501 entradas)
-└── scripts/                     # Suíte Python de patch, revisão e validação
-    ├── README.md                # Guia técnico para editar textos e testar
+└── scripts/                     # Ferramentas de desenvolvimento, validação e build dos .xdelta
+    ├── README.md                # Guia técnico das ferramentas
     ├── re1_codec.py             # Codec 16-bit Big-Endian, empacotador .dat e construtor ISO
-    ├── apply_patch.py           # Aplicador universal de patch (usuário final e testes)
-    ├── create_patch.py          # Gerador do pacote de deltas binários (manutenção gráfica)
+    ├── apply_patch.py           # Motor de build das ISOs PT-BR a partir das ISOs Redump USA
+    ├── create_xdelta.py         # Gera e valida os patches .xdelta oficiais + .zip de Release
+    ├── create_patch.py          # Regenera re1_ptbr_assets.patch (manutenção gráfica)
     ├── validate_texts.py        # Validador offline de textos, codec 16-bit e limites (sem ISOs)
     ├── validate_isos.py         # Validador independente ponta a ponta das ISOs geradas
     ├── deep_linguistic_audit.py # Auditoria linguística e de glossário
@@ -119,8 +104,8 @@ Este projeto só foi possível graças ao trabalho pioneiro da comunidade brasil
 - **Tradução Fã Original para Nintendo GameCube (Base Gráfica, Menus, `main.dol`, Texturas TPL e Sincronia de Legendas):**
   - **Lobo Nintendista** e **Valclark Junior** — responsáveis pela tradução e adaptação original de *Resident Evil Remake* para o GameCube, incluindo telas de título, menus, avisos, texturas do computador ROPLS e sincronização base das legendas `{W:...}` preservados integralmente neste patch.
   - *(Caso algum outro colaborador da tradução original de GameCube não esteja listado aqui, sinta-se à vontade para abrir uma Issue ou Pull Request para incluirmos os devidos créditos.)*
-- **Revisão Integral PT-BR, Engenharia Reversa do Codec 16-bit / `.dat` e Patcher Universal:**
-  - Revisão completa das 2.140 entradas textuais contra o roteiro original em inglês (`GBIE08`), desenvolvimento da suíte em Python (`re1_codec.py`, `apply_patch.py`, `validate_texts.py`, `validate_isos.py`) e empacotamento do patch universal.
+- **Revisão Integral PT-BR, Engenharia Reversa do Codec 16-bit / `.dat` e Suíte de Validação:**
+  - Revisão completa das 2.140 entradas textuais contra o roteiro original em inglês (`GBIE08`), desenvolvimento da suíte em Python (`re1_codec.py`, `validate_texts.py`, `validate_isos.py`, `create_xdelta.py`) e empacotamento dos patches `.xdelta`.
 - **Jogo Original:**
   - *Resident Evil* (*Biohazard*) © **Capcom Co., Ltd.** Todos os direitos sobre o jogo original pertencem à Capcom.
 
