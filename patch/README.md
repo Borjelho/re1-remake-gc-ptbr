@@ -1,6 +1,6 @@
 # Patch Interno de Assets Gráficos (`re1_ptbr_assets.patch`)
 
-Este diretório armazena os metadados do pacote interno de deltas binários **`re1_ptbr_assets.patch`** ([`assets_meta.json`](assets_meta.json)), usado pelas ferramentas de desenvolvimento ([`../scripts/apply_patch.py`](../scripts/apply_patch.py) e [`../scripts/create_xdelta.py`](../scripts/create_xdelta.py)) junto com os textos em [`../texts/`](../texts/) para gerar as ISOs PT-BR e compilar os patches **`.xdelta`** distribuídos aos jogadores.
+Este diretório armazena os metadados do pacote interno de deltas binários **`re1_ptbr_assets.patch`** ([`assets_meta.json`](assets_meta.json)), usado pelo [`../scripts/build_release.py`](../scripts/build_release.py) junto com os textos em [`../texts/`](../texts/) para gerar as ISOs PT-BR e compilar os patches **`.xdelta`** distribuídos aos jogadores.
 
 > [!NOTE]
 > **Jogadores finais não precisam deste arquivo** — basta baixar o `.zip` com os patches `.xdelta` na aba **[Releases](https://github.com/Borjelho/re1-remake-gc-ptbr/releases/latest)** e aplicar com Delta Patcher ou UniPatcher.
@@ -10,7 +10,7 @@ Este diretório armazena os metadados do pacote interno de deltas binários **`r
 Para manter o repositório Git leve, o binário `re1_ptbr_assets.patch` (`7,91 MB`) **não é versionado no Git** — ele fica anexado na release base `assets-v1`. Para baixá-lo e validar o SHA-256 automaticamente:
 
 ```bash
-python scripts/apply_patch.py --download-patch
+python scripts/build_release.py --download-patch
 ```
 
 ## Integridade e Conteúdo

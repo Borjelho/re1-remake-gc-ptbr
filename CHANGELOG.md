@@ -2,8 +2,6 @@
 
 Este documento registra todas as correções textuais, de gameplay, de *lore*, de sincronia e de integridade binária aplicadas sobre a tradução fã original de **Resident Evil Remake** (*Biohazard* / `GBIE08` — Nintendo GameCube, Discos 1 e 2).
 
-> Para consultar **todas as 1.977 entradas modificadas linha por linha** (Original USA × Tradução Fã × Revisada), acesse [docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md).
-
 ---
 
 ## Resumo Estatístico
@@ -27,8 +25,8 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
 ### Polimento de Documentos, Diários, Itens e Menus
 - Revisão manual adicional em `texts/subscr_docs.json`, `texts/subscr_items.json` e `texts/core.json` (polimento de documentos, diários, textos de menu e consistência geral).
 - Buffers fixos de `subscr/subscr.dat`: Tabela 1 ocupando **`25.184 / 25.344 bytes`** (160 B livres); Tabela 2 ocupando **`51.744 / 55.360 bytes`** (3.616 B livres).
-- Validador offline `scripts/validate_texts.py` (sem dependência de ISOs), `scripts/validate_isos.py` desacoplado de `tradFans/` (validando diretamente contra ISOs USA + `re1_ptbr_assets.patch`), `LICENSE` (MIT) e `CONTRIBUTING.md`.
-- Distribuição pública padronizada em **`.xdelta`** (compatível com **Delta Patcher** no PC e **UniPatcher** no Android sobre as ISOs Redump USA `GBIE08`), com pipeline automatizado de geração e verificação *round-trip* em `scripts/create_xdelta.py`.
+- Validador técnico unificado `scripts/validate.py` (validação offline de codec/buffers/opcodes/layout sem ISOs e validação ponta a ponta com `--isos` diretamente contra ISOs USA + `re1_ptbr_assets.patch`), `LICENSE` (MIT) e `CONTRIBUTING.md`.
+- Distribuição pública padronizada em **`.xdelta`** (compatível com **Delta Patcher** no PC e **UniPatcher** no Android sobre as ISOs Redump USA `GBIE08`), com build/release unificados e verificação *round-trip* em `scripts/build_release.py`.
 
 ### Revisão Integral das Legendas de Cutscenes (187 entradas)
 
@@ -36,7 +34,7 @@ Este documento registra todas as correções textuais, de gameplay, de *lore*, d
   - **Falas ausentes restauradas:** 3 falas de Wesker atrás da porta na Residência (`st4/r405.dat:s12[14, 16, 18]`), `"Ah, Jill."` (`st1/r106.dat:s12[85]`) e `"Hm?"` (`st3/r303.dat:s12[15]`).
   - **Sentido, timing e duplicações corrigidos:** `st1/r10f.dat:s12[22]` (*"Você ficou bem lá dentro?"*), realinhamento de `"Eu sou um homem justo."` em `st5/r513.dat:s12[41..42]`, remoção de falas duplicadas/cortadas em `st5/r501.dat:s12[26..27]`, `st3/r30a.dat:s12[7..8]`, `st2/r20d.dat:s12[33]` e `st2/r20e.dat:s12[4]`.
   - **Fidelidade ao roteiro EN e consistência:** correções em `core[153–180]`, `st1/r100` (*"Não faça nada que eu não faria."* alinhado a `st2/r20e[12..13]`), `st2/r20d[21]`, `st4/r408[5, 13]` (*"preparar algo útil"*), `st5/r50c[3]`, `st5/r513` e unificação de termos/tom em todas as transmissões de rádio e cenas finais.
-- Atualizados `docs/DIFF_COMPLETO.md` e `docs/revisao_visual.html` (validação completa `validate_isos.py` com **0 erros**).
+- Validação completa `validate.py --isos` aprovada com **0 erros**.
 
 ### Menu da Tela de Título (`etc/title.dat`)
 

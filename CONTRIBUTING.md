@@ -9,13 +9,10 @@ Obrigado pelo interesse em melhorar a tradução PT-BR de **Resident Evil Remake
 
 ## 1. Reportando erros sem programar
 
-Se você encontrou um erro de digitação, concordância, quebra de linha ou tradução estranha jogando:
-
-1. Abra uma **Issue** informando:
-   - **Onde aparece** (nome do item, documento, sala/cutscene ou screenshot);
-   - **Texto atual** exibido no jogo;
-   - **Sugestão de correção** (se possível, explicando o contexto ou comparando com o inglês original).
-2. **Dica — Revisor Visual Offline:** se quiser revisar vários textos de uma vez, gere ou abra [`docs/revisao_visual.html`](docs/revisao_visual.html) no navegador (`python scripts/generate_review_viewer.py`). Nele você compara *Original (EN) × Tradução Fã × Versão Atual*, marca entradas com ✅/⚠️/❌, adiciona notas e clica em **Exportar Relatório (.md)** para colar diretamente em uma Issue.
+Se você encontrou um erro de digitação, concordância, quebra de linha ou tradução estranha jogando, abra uma **Issue** informando:
+- **Onde aparece** (nome do item, documento, sala/cutscene ou screenshot);
+- **Texto atual** exibido no jogo;
+- **Sugestão de correção** (se possível, explicando o contexto ou comparando com o inglês original).
 
 ---
 
@@ -86,27 +83,26 @@ Além disso, `subscr/subscr.dat` possui **buffers fixos** que não podem ser ult
 ## 4. Validando suas alterações localmente
 
 ### Validação rápida (não precisa de ISOs)
-Antes de abrir o Pull Request, rode obrigatoriamente os dois comandos abaixo (Python 3.8+, sem dependências externas):
+Antes de abrir o Pull Request, rode obrigatoriamente o validador técnico offline (Python 3.8+, sem dependências externas):
 
 ```bash
-python scripts/validate_texts.py
-python scripts/deep_linguistic_audit.py
+python scripts/validate.py
 ```
 
-Ambos devem terminar com **0 erros** (código de saída `0`).
+Ele verifica codec 16-bit, buffers fixos de `subscr.dat`, encadeamentos 60Hz/documentos, opcodes estruturais e limites visuais de tela, e deve terminar com **0 erros** (código de saída `0`).
 
 ### Teste completo em emulador/console (opcional, usando suas próprias ISOs Redump USA `GBIE08`)
 Se você possui dumps Redump originais USA (`GBIE08` em formato `.iso`), pode compilar as ISOs PT-BR para testar no Dolphin/console e rodar a validação binária ponta a ponta:
 
 ```bash
 # 1. Gera as ISOs PT-BR (baixa re1_ptbr_assets.patch da release assets-v1 automaticamente na 1ª vez)
-python scripts/apply_patch.py --download-patch \
+python scripts/build_release.py --download-patch \
   --disc1 "caminho/Resident Evil (USA) (Disc 1).iso" \
   --disc2 "caminho/Resident Evil (USA) (Disc 2).iso" \
   --out-dir ./patched
 
 # 2. Valida FST, alinhamento 32B, SHA-256 dos assets gráficos, sincronia D1/D2 e todos os textos
-python scripts/validate_isos.py \
+python scripts/validate.py --isos \
   --orig-disc1 "caminho/Resident Evil (USA) (Disc 1).iso" \
   --orig-disc2 "caminho/Resident Evil (USA) (Disc 2).iso"
 ```
@@ -117,4 +113,3 @@ python scripts/validate_isos.py \
 
 - Escreva mensagens de commit em **PT-BR** seguindo o padrão *Conventional Commits* (`fix:`, `feat:`, `docs:`, `chore:`).
 - Descreva no PR quais trechos foram corrigidos e o motivo (ex.: fidelidade ao original EN, concordância, quebra de linha).
-- Não é necessário regenerar `docs/DIFF_COMPLETO.md` ou `docs/revisao_visual.html` em PRs pequenos — os mantenedores atualizam esses arquivos gerados antes das releases.

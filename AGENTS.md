@@ -17,14 +17,8 @@ Instruções para agentes (IA ou humanos) que forem trabalhar na **revisão da t
 | :--- | :--- |
 | `texts/*.json` | **Fonte da verdade dos textos** (2.140 entradas). Edite apenas o campo `text_pt`. |
 | `scripts/re1_codec.py` | Codec 16-bit BE, tabelas de ponteiros, repack `.dat`/`subscr.dat`, `DiscReader` (`.iso`/`.ciso`) e `rebuild_gc_iso`. |
-| `scripts/apply_patch.py` | Motor de build: ISO USA Redump + `patch/re1_ptbr_assets.patch` + `texts/` → ISOs PT-BR. |
-| `scripts/create_xdelta.py` | Gera os patches `.xdelta` oficiais (Redump USA), testa round-trip e empacota o `.zip` de Release. |
-| `scripts/create_patch.py` | Regenera o patch interno de assets gráficos (deltas XOR+LZMA com SHA-256 de origem e destino). |
-| `scripts/validate_texts.py` | Validador offline (sem ISOs) de codec 16-bit, buffers `subscr.dat`, opcodes e layout (gate obrigatório). |
-| `scripts/validate_isos.py` | Validador independente ponta a ponta das ISOs geradas contra ISOs USA + `re1_ptbr_assets.patch`. |
-| `scripts/deep_linguistic_audit.py` | Auditoria de ortografia, glossário e resíduos FR/EN. |
-| `scripts/generate_review_viewer.py` | Regenera `docs/revisao_visual.html` (revisor visual offline). |
-| `scripts/generate_changelog_diff.py` | Regenera `docs/DIFF_COMPLETO.md`. |
+| `scripts/build_release.py` | Build unificado: compila ISOs PT-BR (teste) e com `--xdelta --version <tag>` gera/valida os `.xdelta` + `.zip` de Release. |
+| `scripts/validate.py` | Validador técnico unificado: modo offline (`validate.py`, sem ISOs) e ponta a ponta (`validate.py --isos`). |
 
 As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório ou em `RE1_WORK_DIR`:
 `original/` (ISOs Redump USA `.iso` / `.rvz`), `patched/` e `release_xdelta/` (saída).
@@ -86,26 +80,20 @@ As pastas de trabalho locais (ignoradas pelo Git) ficam na raiz do repositório 
 | Death Mask | Máscara da Morte (examinadas: Máscara sem os Três / sem Olhos / sem Nariz / sem Boca) | Máscara sem traços |
 | Itchy. Tasty. | Coceira. Gostoso. | — |
 
-Termos proibidos (o validador e a auditoria procuram): `Ça`, `LAs`, `ÇEles`, `morceau`, `Dernier`, `maman`, `Item o`, `mai 1998`, `Grimório`, `Doze`, `preços de atacado`.
+Evite reintroduzir termos legados da tradução fã/FR: `Ça`, `LAs`, `ÇEles`, `morceau`, `Dernier`, `maman`, `Item o`, `mai 1998`, `Grimório`, `Doze`, `preços de atacado`.
 
 ## 5. Fluxo de Trabalho
 
-- **ISOs locais e releases `.xdelta`:** **não é necessário regerar as ISOs ou os `.xdelta` após cada alteração ou commit.** Rode `validate_texts.py` e `deep_linguistic_audit.py` após editar textos, e use `create_xdelta.py` apenas para gerar/validar builds de release.
-- **Patches binários:** os jogadores recebem apenas os patches **`.xdelta`** (Disco 1 e Disco 2 Redump USA) gerados por `create_xdelta.py` e anexados manualmente na aba **Releases**. O arquivo interno `patch/re1_ptbr_assets.patch` fica ignorado pelo Git (`patch/*.patch`) e arquivado na release base `assets-v1` (definida em `patch/assets_meta.json`). Sempre que houver alteração em **gráficos ou assets binários**, gere o novo `re1_ptbr_assets.patch` (`create_patch.py`), suba na nova release `assets-vN` e atualize `patch/assets_meta.json` e `patch/README.md`.
+- **ISOs locais e releases `.xdelta`:** **não é necessário regerar as ISOs ou os `.xdelta` após cada alteração ou commit.** Rode `validate.py` após editar textos, e use `build_release.py --xdelta` apenas para gerar/validar builds de release.
+- **Patches binários:** os jogadores recebem apenas os patches **`.xdelta`** (Disco 1 e Disco 2 Redump USA) gerados por `build_release.py --xdelta` e anexados manualmente na aba **Releases**. O arquivo interno `patch/re1_ptbr_assets.patch` fica ignorado pelo Git (`patch/*.patch`) e arquivado na release base `assets-v1` (definida em `patch/assets_meta.json`).
 
 ```bash
-# Validação offline rápida (sempre após editar texts/*.json):
-python scripts/validate_texts.py               # PRECISA terminar com "ALL OFFLINE TEXT QUALITY GATES PASSED WITH 0 ERRORS!"
-python scripts/deep_linguistic_audit.py        # PRECISA terminar com 0 achados suspeitos (use --all para ver falsos positivos conhecidos)
+# Validação técnica offline rápida (sempre após editar texts/*.json):
+python scripts/validate.py                     # PRECISA terminar com "ALL OFFLINE QUALITY GATES PASSED WITH 0 ERRORS!"
 
 # Gerar e validar os patches .xdelta oficiais de release (requer ISOs Redump USA em original/ e xdelta3):
-python scripts/create_xdelta.py --version v1.1.0
-
-# Atualizar documentação gerada:
-python scripts/generate_review_viewer.py       # atualiza docs/revisao_visual.html
-python scripts/generate_changelog_diff.py      # atualiza docs/DIFF_COMPLETO.md
+python scripts/build_release.py --xdelta --version v1.1.0
 ```
-- Falsos positivos conhecidos da auditoria: `E você?` / `E a minha família?` (conjunção "E", correta), `reservatório` em `st4/r407` e `st5/r500` (uso literal, correto) e `:\n{VAR}?` em `subscr_items[23,26]` (o `?` vem depois de uma variável).
 - Atualize o `CHANGELOG.md` quando houver mudanças relevantes.
 
 ## 6. Armadilhas Já Encontradas (não repita)

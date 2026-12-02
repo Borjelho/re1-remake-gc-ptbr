@@ -51,7 +51,7 @@ Esta revisão auditou e corrigiu **1.977 de 2.140 entradas textuais (92,4% do jo
 - **Menu da tela de título e cutscenes revisados:** 9 sprites do menu inicial (`etc/title.dat`) refeitos com tipografia proporcional fiel ao original (`NOVO JOGO`, `CARREGAR JOGO`, `SOBREVIVÊNCIA REAL`, `INIMIGO INVISÍVEL`) e revisão integral de 187 legendas de cutscenes contra o roteiro inglês.
 - **Integridade técnica 100% validada:** zero opcodes truncados, sincronia 60Hz das legendas de abertura preservada, concordância de gênero de Jill/Rebecca e Chris/Barry/Wesker ajustada, e alinhamento estrito de 32 bytes em todos os arquivos `.dat`.
 
-Leia o registro completo em **[CHANGELOG.md](CHANGELOG.md)** ou consulte todas as 1.977 alterações linha por linha em **[docs/DIFF_COMPLETO.md](docs/DIFF_COMPLETO.md)**.
+Leia o registro completo das alterações em **[CHANGELOG.md](CHANGELOG.md)**.
 
 ---
 
@@ -63,9 +63,6 @@ re1-remake-gc-ptbr/
 ├── CHANGELOG.md                 # Resumo detalhado das correções por categoria
 ├── CONTRIBUTING.md              # Guia para reportar erros, editar textos e validar
 ├── LICENSE                      # Licença MIT para os scripts e ferramentas
-├── docs/
-│   ├── DIFF_COMPLETO.md         # Tabela completa com todas as alterações
-│   └── revisao_visual.html      # Revisor visual interativo offline (Original × Fã × Atual)
 ├── patch/
 │   ├── README.md                # Metadados dos deltas gráficos internos (build)
 │   └── assets_meta.json         # SHA-256 e URL do re1_ptbr_assets.patch (release assets-v1)
@@ -77,21 +74,15 @@ re1-remake-gc-ptbr/
 └── scripts/                     # Ferramentas de desenvolvimento, validação e build dos .xdelta
     ├── README.md                # Guia técnico das ferramentas
     ├── re1_codec.py             # Codec 16-bit Big-Endian, empacotador .dat e construtor ISO
-    ├── apply_patch.py           # Motor de build das ISOs PT-BR a partir das ISOs Redump USA
-    ├── create_xdelta.py         # Gera e valida os patches .xdelta oficiais + .zip de Release
-    ├── create_patch.py          # Regenera re1_ptbr_assets.patch (manutenção gráfica)
-    ├── validate_texts.py        # Validador offline de textos, codec 16-bit e limites (sem ISOs)
-    ├── validate_isos.py         # Validador independente ponta a ponta das ISOs geradas
-    ├── deep_linguistic_audit.py # Auditoria linguística e de glossário
-    ├── generate_review_viewer.py # Gerador do docs/revisao_visual.html
-    └── generate_changelog_diff.py # Gerador automático do docs/DIFF_COMPLETO.md
+    ├── build_release.py         # Compila ISOs PT-BR para teste e gera os .xdelta + .zip de Release
+    └── validate.py              # Validador técnico unificado (offline sem ISOs ou ponta a ponta com --isos)
 ```
 
 ---
 
 ## Como Contribuir
 
-Encontrou algum erro de tradução, concordância ou quebra de linha? Você pode abrir uma **Issue** (inclusive usando [`docs/revisao_visual.html`](docs/revisao_visual.html) para revisar lado a lado e exportar o relatório pronto) ou enviar um **Pull Request** editando os arquivos em `texts/`.
+Encontrou algum erro de tradução, concordância ou quebra de linha? Você pode abrir uma **Issue** ou enviar um **Pull Request** editando os arquivos em `texts/`.
 
 Consulte o guia completo, o glossário canônico e os comandos de validação em **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 
@@ -105,7 +96,7 @@ Este projeto só foi possível graças ao trabalho pioneiro da comunidade brasil
   - **Lobo Nintendista** e **Valclark Junior** — responsáveis pela tradução e adaptação original de *Resident Evil Remake* para o GameCube, incluindo telas de título, menus, avisos, texturas do computador ROPLS e sincronização base das legendas `{W:...}` preservados integralmente neste patch.
   - *(Caso algum outro colaborador da tradução original de GameCube não esteja listado aqui, sinta-se à vontade para abrir uma Issue ou Pull Request para incluirmos os devidos créditos.)*
 - **Revisão Integral PT-BR, Engenharia Reversa do Codec 16-bit / `.dat` e Suíte de Validação:**
-  - Revisão completa das 2.140 entradas textuais contra o roteiro original em inglês (`GBIE08`), desenvolvimento da suíte em Python (`re1_codec.py`, `validate_texts.py`, `validate_isos.py`, `create_xdelta.py`) e empacotamento dos patches `.xdelta`.
+  - Revisão completa das 2.140 entradas textuais contra o roteiro original em inglês (`GBIE08`), desenvolvimento da suíte em Python (`re1_codec.py`, `build_release.py`, `validate.py`) e empacotamento dos patches `.xdelta`.
 - **Jogo Original:**
   - *Resident Evil* (*Biohazard*) © **Capcom Co., Ltd.** Todos os direitos sobre o jogo original pertencem à Capcom.
 
